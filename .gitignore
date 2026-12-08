@@ -1,0 +1,16 @@
+/.cache/
+/.cache-*/
+/.venv/
+/venv/
+/outputs/
+/models/
+/weights/
+__pycache__/
+*.py[cod]
+.ruff_cache/
+.env
+.env.*
+*.pem
+*.key
+*.safetensors
+*.gguf

@@ -1,0 +1,12 @@
+{
+  "cmd": [
+    "powercfg.exe",
+    "/getactivescheme"
+  ],
+  "exit": 0,
+  "stdout": "电源方案 GUID: 381b4222-f694-41f0-9685-ff5bb260df2e  (平衡)",
+  "sysfs": {
+    "/sys/class/power_supply/AC1/online": "1",
+    "/sys/class/power_supply/BAT1/status": "Full"
+  }
+}

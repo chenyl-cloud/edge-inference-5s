@@ -1,0 +1,25 @@
+{
+  "transformers": {
+    "version": "4.57.6",
+    "source_sha256": {
+      "transformers/cache_utils.py": "f4e11caf14c75bdefa5e3003b93ef0e8b97fb6103375705ad944b0b344d7da8a",
+      "transformers/models/qwen2/modeling_qwen2.py": "a59fa06524227361fb401baf4d177124a27aec146bc01ec931235a9abbab17cb",
+      "transformers/integrations/sdpa_attention.py": "dc5abe49a98dec3b9026739dfbf2e9a8f3e5272b2916b3c2d404727ac931a013"
+    }
+  },
+  "hqq": {
+    "version": "0.2.8.post1",
+    "source_sha256": {
+      "hqq/core/quantize.py": "a76a054ba4382d9552f563c468296771cddf53dcd9f4ce6655f94fe18e653daa",
+      "hqq/core/optimize.py": "79d70a5da6820710f0befbfd7678954f2c1e4d5aaa49f4d6b975e2fcdf91d7ab",
+      "hqq/core/bitpack.py": "19499f1c72e5f2422e7c90d83ab370e006bbbbad0ede3020b7e356688d99fca8"
+    }
+  },
+  "torch": {
+    "version": "2.8.0+cu128",
+    "source_sha256": {
+      "torch/version.py": "ba23e699ea8931779f14ccfcb3ed6dc67a14452d5e49ebd91875d418dba2a7f1",
+      "torch/nn/attention/__init__.py": "b8d074e27b25965b0203c63fa79f2c0366736ad0de8078a920f2a3ca05bc47bf"
+    }
+  }
+}

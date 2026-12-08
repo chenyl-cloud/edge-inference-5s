@@ -1,0 +1,103 @@
+{
+  "started": "2026-12-08T19:07:34.175752+08:00",
+  "cwd": "<replay-root>",
+  "argv": [
+    "g1/run_pair.py",
+    "--out",
+    "replay-plain",
+    "--model",
+    ".cache/model"
+  ],
+  "environment": {
+    "CUDA_VISIBLE_DEVICES": "0",
+    "PYTHONDONTWRITEBYTECODE": "1",
+    "PYTHONNOUSERSITE": "1",
+    "HF_HUB_OFFLINE": "1",
+    "TOKENIZERS_PARALLELISM": "false",
+    "HF_HOME": "<replay-root>/.cache/huggingface",
+    "XDG_CACHE_HOME": "<replay-root>/.cache",
+    "CUDA_CACHE_PATH": "<replay-root>/.cache/cuda",
+    "TMPDIR": "<replay-root>/.cache/tmp"
+  },
+  "code_sha256": {
+    "g1/config.json": "fd67af3d996ab3865c87470ae772453ba4a186fe3c51217021ab51eae5a0145d",
+    "g1/probe.py": "21adb6b5a7e2452af95b04a44a0cad1482b237530b7463a930699e0e3ac5cb25",
+    "g1/audit.py": "e8b6a108e274cd9084a0fffb7b99ef7a22f5b7375ca55c95c1d763f45b24c735",
+    "<replay-root>/g1/run_pair.py": "4fda94fecacd3457d4c39811ee963c4ac9e407bb1420169e422dfac575256677"
+  },
+  "model_sha256": {
+    "README.md": "d26d26ddb518fee60c6c6bf7a708bd751b1619d93a4944f188143693d956c77f",
+    "LICENSE": "1c8f573e830ca9b3ebfeb7ace1823146e22b66f99ee223840e7637c9e745e1c7",
+    "config.json": "37bd455e9679d2959536270fed49d25cc7c290a64f6e52abb97c71345a9cee41",
+    "generation_config.json": "72cbec1015da9ed03ad025483005cbf6481403abf947adfd54e504d1a66a2126",
+    "tokenizer.json": "88145e3c3249adc2546ede277e9819d6e405e19072456e4b521cbc724bd60773",
+    "tokenizer_config.json": "8ac8c85fb242563c2260baec0909debd69d718af6a0b3d90e6cab62b4d341cd5",
+    "model.safetensors": "58858233513d76b8703e72eed6ce16807b523328188e13329257fb9594462945"
+  },
+  "paths": {
+    "bf16": {
+      "probe": [
+        ".venv/bin/python",
+        "-B",
+        "-u",
+        "g1/probe.py",
+        "--mode",
+        "bf16",
+        "--config",
+        "g1/config.json",
+        "--model",
+        ".cache/model",
+        "--out",
+        "replay-plain/bf16"
+      ],
+      "nvidia_smi": [
+        "/usr/lib/wsl/lib/nvidia-smi",
+        "--query-gpu=timestamp,index,memory.used,memory.total,temperature.gpu,clocks.current.sm,clocks.current.memory,pstate,power.draw,utilization.gpu",
+        "--format=csv,nounits",
+        "-lms",
+        "200"
+      ],
+      "power_start": {
+        "AC1/online": "1",
+        "BAT1/status": "Full"
+      },
+      "exit": 0,
+      "power_end": {
+        "AC1/online": "1",
+        "BAT1/status": "Full"
+      }
+    },
+    "hqq4": {
+      "probe": [
+        ".venv/bin/python",
+        "-B",
+        "-u",
+        "g1/probe.py",
+        "--mode",
+        "hqq4",
+        "--config",
+        "g1/config.json",
+        "--model",
+        ".cache/model",
+        "--out",
+        "replay-plain/hqq4"
+      ],
+      "nvidia_smi": [
+        "/usr/lib/wsl/lib/nvidia-smi",
+        "--query-gpu=timestamp,index,memory.used,memory.total,temperature.gpu,clocks.current.sm,clocks.current.memory,pstate,power.draw,utilization.gpu",
+        "--format=csv,nounits",
+        "-lms",
+        "200"
+      ],
+      "power_start": {
+        "AC1/online": "1",
+        "BAT1/status": "Full"
+      },
+      "exit": 0,
+      "power_end": {
+        "AC1/online": "1",
+        "BAT1/status": "Full"
+      }
+    }
+  }
+}

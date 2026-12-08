@@ -1,0 +1,14 @@
+['.venv/bin/python', '-B', '-u', 'g2/run.py', 'dev', 'runs/G2-20261208/dev-01']
+Token indices sequence length is longer than the specified maximum sequence length for this model (32706 > 16384). Running this sequence through the model will result in indexing errors
+block 1/12 complete
+block 2/12 complete
+block 3/12 complete
+block 4/12 complete
+block 5/12 complete
+block 6/12 complete
+block 7/12 complete
+block 8/12 complete
+block 9/12 complete
+block 10/12 complete
+block 11/12 complete
+block 12/12 complete

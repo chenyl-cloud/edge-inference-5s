@@ -1,0 +1,122 @@
+[
+  {
+    "qid": "capacity-32768-middle-0",
+    "cap": 32768,
+    "modes": [
+      "full_bf16",
+      "full_hqq4",
+      "bm25_hqq4",
+      "bm25_bf16"
+    ]
+  },
+  {
+    "qid": "dev-1024-front-0",
+    "cap": 4096,
+    "modes": [
+      "full_hqq4",
+      "bm25_bf16",
+      "full_bf16",
+      "bm25_hqq4"
+    ]
+  },
+  {
+    "qid": "dev-4096-middle-0",
+    "cap": 4096,
+    "modes": [
+      "bm25_bf16",
+      "bm25_hqq4",
+      "full_hqq4",
+      "full_bf16"
+    ]
+  },
+  {
+    "qid": "dev-1024-middle-0",
+    "cap": 4096,
+    "modes": [
+      "bm25_hqq4",
+      "full_bf16",
+      "bm25_bf16",
+      "full_hqq4"
+    ]
+  },
+  {
+    "qid": "dev-4096-back-0",
+    "cap": 4096,
+    "modes": [
+      "full_bf16",
+      "full_hqq4",
+      "bm25_hqq4",
+      "bm25_bf16"
+    ]
+  },
+  {
+    "qid": "dev-2048-middle-0",
+    "cap": 4096,
+    "modes": [
+      "full_hqq4",
+      "bm25_bf16",
+      "full_bf16",
+      "bm25_hqq4"
+    ]
+  },
+  {
+    "qid": "capacity-8192-middle-0",
+    "cap": 32768,
+    "modes": [
+      "bm25_bf16",
+      "bm25_hqq4",
+      "full_hqq4",
+      "full_bf16"
+    ]
+  },
+  {
+    "qid": "dev-1024-back-0",
+    "cap": 4096,
+    "modes": [
+      "bm25_hqq4",
+      "full_bf16",
+      "bm25_bf16",
+      "full_hqq4"
+    ]
+  },
+  {
+    "qid": "dev-4096-front-0",
+    "cap": 4096,
+    "modes": [
+      "full_bf16",
+      "full_hqq4",
+      "bm25_hqq4",
+      "bm25_bf16"
+    ]
+  },
+  {
+    "qid": "capacity-16384-middle-0",
+    "cap": 32768,
+    "modes": [
+      "full_hqq4",
+      "bm25_bf16",
+      "full_bf16",
+      "bm25_hqq4"
+    ]
+  },
+  {
+    "qid": "dev-2048-back-0",
+    "cap": 4096,
+    "modes": [
+      "bm25_bf16",
+      "bm25_hqq4",
+      "full_hqq4",
+      "full_bf16"
+    ]
+  },
+  {
+    "qid": "dev-2048-front-0",
+    "cap": 4096,
+    "modes": [
+      "bm25_hqq4",
+      "full_bf16",
+      "bm25_bf16",
+      "full_hqq4"
+    ]
+  }
+]

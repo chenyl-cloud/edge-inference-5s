@@ -1,0 +1,4 @@
+Selected top_k 1 extension candidates []
+8192 [('bm25_bf16', 121, 'complete', 188, True), ('bm25_hqq4', 121, 'complete', 959, True), ('full_hqq4', 8135, 'complete', 2106, True), ('full_bf16', 8135, 'complete', 1206, True)]
+16384 [('full_hqq4', 16320, 'complete', 3390, True), ('bm25_bf16', 122, 'complete', 205, True), ('full_bf16', 16320, 'complete', 2606, True), ('bm25_hqq4', 122, 'complete', 960, True)]
+32768 [('full_bf16', 32706, 'timeout', 5034, True), ('full_hqq4', 32706, 'timeout', 5006, True), ('bm25_hqq4', 123, 'complete', 869, True), ('bm25_bf16', 123, 'complete', 190, True)]

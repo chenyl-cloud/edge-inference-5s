@@ -1,0 +1,9 @@
+2.8.0+cu128 12.8 a1cb3cc05d46d198467bebbb6e8fba50a325d4e7 _CudaDeviceProperties(name='NVIDIA GeForce RTX 5060 Laptop GPU', major=12, minor=0, total_memory=8123MB, multi_processor_count=26, uuid=ee1cd231-04b4-7d6a-989f-e6206cf63bb2, pci_bus_id=2, pci_device_id=0, pci_domain_id=0, L2_cache_size=32MB) ['sm_70', 'sm_75', 'sm_80', 'sm_86', 'sm_90', 'sm_100', 'sm_120']
+4.57.6 0.2.8.post1 {<ProfilerActivity.CPU: 0>, <ProfilerActivity.CUDA: 2>}
+WARNING:2026-12-08 18:23:48 10936:10936 init.cpp:107] function cbapi->getCuptiStatus() failed with error CUPTI_ERROR_INVALID_DEVICE (2)
+WARNING:2026-12-08 18:23:48 10936:10936 init.cpp:108] CUPTI initialization failed - CUDA profiler activities will be missing
+INFO:2026-12-08 18:23:48 10936:10936 init.cpp:110] If you see CUPTI_ERROR_INSUFFICIENT_PRIVILEGES, refer to https://developer.nvidia.com/nvidia-development-tools-solutions-err-nvgpuctrperm-cupti
+CUPTI device kernels []
+checks 32.0
+
+exit=0

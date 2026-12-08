@@ -1,0 +1,54 @@
+{
+ "versions": {
+  "torch": "2.8.0+cu128",
+  "transformers": "4.57.6",
+  "hqq": "0.2.8.post1"
+ },
+ "torch_git": "a1cb3cc05d46d198467bebbb6e8fba50a325d4e7",
+ "cuda_build": "12.8",
+ "gpu": "NVIDIA GeForce RTX 5060 Laptop GPU",
+ "capability": [
+  12,
+  0
+ ],
+ "cuda_allocator": "native",
+ "seed": 20261208,
+ "batch": 1,
+ "model_class": "Qwen2ForCausalLM",
+ "revision": "ad9f0ae0864d7fbcd1cd905e3c6c5b069cc8b562",
+ "device_map": {
+  "": "cuda:0"
+ },
+ "weights_dtype": "torch.bfloat16",
+ "tokenizer": "LlamaTokenizerFast",
+ "original_model_context": 131072,
+ "configured_context": 4096,
+ "oversized_request_check": "requested input plus output exceeds shared context cap",
+ "attention": "sdpa",
+ "sdpa_backends_allowed": [
+  "FLASH_ATTENTION"
+ ],
+ "cache_class": "QuantizedCache",
+ "cache_offloading": false,
+ "request": {
+  "implementation": "QuantizedCache",
+  "backend": "hqq",
+  "nbits": 4,
+  "axis_key": 1,
+  "axis_value": 1,
+  "q_group_size": 64,
+  "residual_length": 128
+ },
+ "trace": true,
+ "num_layers": 28,
+ "kv_heads": 2,
+ "head_dim": 128,
+ "allocator_after_load": {
+  "allocated": 3554176512,
+  "reserved": 3600809984,
+  "peak_allocated": 3554176512,
+  "peak_reserved": 3600809984,
+  "driver_free": 3773825024,
+  "driver_total": 8518041600
+ }
+}

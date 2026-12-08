@@ -1,0 +1,10 @@
+{
+  "pypi": "https://pypi.org/project/wonderwords/2.2.0/",
+  "version": "2.2.0",
+  "license": "UNKNOWN",
+  "files": {
+    "wonderwords-2.2.0.dist-info/LICENSE": "0b6f4f54ceec859091f79f73dfa5ada923f4e26463d95c832aa9cdb22912ee86",
+    "wonderwords/assets/adjectivelist.txt": "66814d46b7e292c83e839d12fe2fa083c8f66779b14b294e1be4e1342c5d4131",
+    "wonderwords/assets/nounlist.txt": "0778f51872f2aa89e0745c0cc37471a13e3d2161a79fcfdc03b6390b10604a55"
+  }
+}

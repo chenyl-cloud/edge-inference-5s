@@ -1,0 +1,24 @@
+name: Reproducibility report
+description: Record a discrepancy when replaying a published research result.
+title: "[Reproduction] "
+body:
+  - type: input
+    id: version
+    attributes:
+      label: Release tag or commit
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment and commands
+      description: Include relevant toolchain versions and the command that produced the discrepancy.
+    validations:
+      required: true
+  - type: textarea
+    id: observations
+    attributes:
+      label: Expected and observed result
+      description: Include the first affected file, case, or metric and the relevant diagnostic output.
+    validations:
+      required: true

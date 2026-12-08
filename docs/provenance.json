@@ -1,0 +1,199 @@
+{
+  "acquisition_date": "2026-12-08",
+  "acquisition_git_commits": {
+    "hardware_evidence": "dd583e23ce7eeac0f480d6070168759a1554c5b7",
+    "frozen_design": "7c539388d33cdf3da630b2a1b872e4322a68721a",
+    "benchmark_evidence": "4ab89650ac00fe78be2e350ab3072d2dd399e1cf"
+  },
+  "acquisition_formal_seal_sha256": "6c62aa997adbe14568b1a38adf433ea9c7370b799671edb7b26ef413f9286425",
+  "acquisition_manifests": {
+    "hardware_sha256": "9eae8f2396f7df7cc74ba883ed92fc44c017bb7bcb3010df983287f095f28753",
+    "benchmark_sha256": "fdef652572607283acb255692b35f9fd4d534d992927fee9fab45f4b164cd745"
+  },
+  "published_acquisition_files": {
+    "total": 588,
+    "byte_identical": 552
+  },
+  "documented_transformations": {
+    "g1/audit.py": {
+      "acquisition_sha256": "e8b6a108e274cd9084a0fffb7b99ef7a22f5b7375ca55c95c1d763f45b24c735",
+      "distribution_sha256": "f19612679ddf95f569b79d3c9c9ea410f03057b61b46d96f2aaeb9e7a7dbdad6",
+      "reason": "release portability and source formatting"
+    },
+    "g1/probe.py": {
+      "acquisition_sha256": "21adb6b5a7e2452af95b04a44a0cad1482b237530b7463a930699e0e3ac5cb25",
+      "distribution_sha256": "84b6fb9c1a40d067f99fcc936492dfc2f1ab0e8453a7100aa3f22ea85c1c10cb",
+      "reason": "release portability and source formatting"
+    },
+    "g1/run_pair.py": {
+      "acquisition_sha256": "4fda94fecacd3457d4c39811ee963c4ac9e407bb1420169e422dfac575256677",
+      "distribution_sha256": "0aef68b8929079512a322014837f4707d1d3dfc08b61af01a160252de89c00a1",
+      "reason": "release portability and source formatting"
+    },
+    "g1/verify.py": {
+      "acquisition_sha256": "99a72a5f56468ea78808eb37f1e89b8ee98662ce2032303713bd7c4a1a6ed8b8",
+      "distribution_sha256": "7b16be019730e03b7a3f37acc742b3b92eecfa3b26085c47c0b7152594b6ed19",
+      "reason": "release portability and source formatting"
+    },
+    "g2/analysis-plan.md": {
+      "acquisition_sha256": "b2accfc13f016fe8c92120565c10c7a9438d69bc571e699a28758ea09d563ac5",
+      "distribution_sha256": "b88feb0eb69ae061d2d30d40ae3f594c95c37994d1d1046076f005f1bc330e76",
+      "reason": "research-facing documentation"
+    },
+    "g2/common.py": {
+      "acquisition_sha256": "e45293dcce63046c564385fa08bbad63f3362753858d725dc3fb7ee20f0edb0e",
+      "distribution_sha256": "c9c6db104969dc893ce91b97fe4f9926e49daf4f6db44280afb6f7e73c5be0c3",
+      "reason": "release portability and source formatting"
+    },
+    "g2/design.py": {
+      "acquisition_sha256": "5ab875d53e1ba4d26da09fadf7441b714573a4bbc3e0a66ea12444fbf4042a77",
+      "distribution_sha256": "70d2f0fdfe6117f0457d2ae547159d92318d90e9b72237f65e6d72f0d6669073",
+      "reason": "release portability and source formatting"
+    },
+    "g2/engine.py": {
+      "acquisition_sha256": "46ebb7b57a7fe49196d894c0cd33ab983446693b774000e06c43cc5e5332ed0b",
+      "distribution_sha256": "7c6d05fe4baa1a74bbcd81f50c0c5a04d302494d5bf452142c13a3ccd89c34a9",
+      "reason": "release portability and source formatting"
+    },
+    "g2/fetch_source.py": {
+      "acquisition_sha256": "5c34b803f21adf89e1d48046308f2b74cebeeb2cc1870b4a2febf338e7ba0813",
+      "distribution_sha256": "3253e61604bbde1acf6e49571506ffdd53d775579961b19c6dea45d7f46eac96",
+      "reason": "release portability and source formatting"
+    },
+    "g2/freeze.py": {
+      "acquisition_sha256": "cd9b39674b517e4e6a977e08ea6e2c95f091834d562172301330cc78efb94608",
+      "distribution_sha256": "e15ce7bc2678b490cc5ed3591c81c59411d68189d8f07ca82eeca213ee01cc98",
+      "reason": "release portability and source formatting"
+    },
+    "g2/plot.py": {
+      "acquisition_sha256": "6631f97e7706deed39ce5fedf6b765e802f22d92a91ef4f120573e4c77e2fb53",
+      "distribution_sha256": "4941b5f603a52a00b482314fe5583cac716ee505de24aa827fd00bab03a2b998",
+      "reason": "release portability and source formatting"
+    },
+    "g2/run.py": {
+      "acquisition_sha256": "790c22272e6c055bf4f714f076f31a4983e617c723555c05f46953bf7c72ab9b",
+      "distribution_sha256": "4d385be891dbb76f0f03fd2ca046a2515ddef9d0038db5c6e6b908b9d6f1f529",
+      "reason": "release portability and source formatting"
+    },
+    "g2/score.py": {
+      "acquisition_sha256": "f3b9907764e29b1ab1711c2713aad8869f16e9ffefe4cdcd171d286b62b3ef91",
+      "distribution_sha256": "fcb5a8e5f8180f4f63b961f5b6f3b2d14844ed25d0c12cd1ace2df9b84c38f29",
+      "reason": "release portability and source formatting"
+    },
+    "g2/telemetry.py": {
+      "acquisition_sha256": "dd6a08de65688f711f104c91ff9dc65164f9d56e38e3c441dfe17635a675bbfe",
+      "distribution_sha256": "9646004808fbb629e475cbe4f97d5c5a4abfc18eb33b29892193dbadae5fe5a7",
+      "reason": "release portability and source formatting"
+    },
+    "runs/G1-20261208/REPORT.md": {
+      "acquisition_sha256": "593f22535f63a7138a9e16ca1405be14f3e673a68e31b0087a6f283637ad747a",
+      "distribution_sha256": "7a83f15e327c281355f6cc8ba4102a47fc7b4180cc134edceb500e7a73a4b683",
+      "reason": "research-facing documentation"
+    },
+    "runs/G1-20261208/REPRODUCE.md": {
+      "acquisition_sha256": "1e54a4efd07e79fd6c7c714e628b7d6d15044cc8af34df86d9c2512c4c2d48da",
+      "distribution_sha256": "1a6dc5b61fa0415fb73856e3bae0f04a95595a76e3555eea3a903cb7c3338903",
+      "reason": "research-facing documentation"
+    },
+    "runs/G1-20261208/SHA256SUMS": {
+      "acquisition_sha256": "9eae8f2396f7df7cc74ba883ed92fc44c017bb7bcb3010df983287f095f28753",
+      "distribution_sha256": "ea21a739c276599ebadf0b07427c7f246bb97fccf60a993824f08bcc379efe88",
+      "reason": "SHA-256 manifest of the distribution files"
+    },
+    "runs/G1-20261208/checks.json": {
+      "acquisition_sha256": "95e4384888fd0609bffb2daa06463e12d78ed955016a24bc1c9250ec98c804d3",
+      "distribution_sha256": "8b722316ba3530d4f813c7853a2abf4705701bf8771d154e8e745361d2fae3fd",
+      "reason": "validation metadata terminology"
+    },
+    "runs/G1-20261208/environment.json": {
+      "acquisition_sha256": "17f97d5887b321658c521d094a9646a18bdd10a6ec5a6c449cb0ba7f3999e165",
+      "distribution_sha256": "8acd6249db7da7f4719b725154c0cef488a7c9ab5965947304f9c2b2aacd7ce7",
+      "reason": "host-path normalization"
+    },
+    "runs/G1-20261208/model-sources.json": {
+      "acquisition_sha256": "d389cf817776878981479d48d0d2107b1a82407b065015436e529d23d374621e",
+      "distribution_sha256": "60437bd16ce0d1303dc63cef53d1c1cbfdfc6581cd73b2f0691b8826fe2f5582",
+      "reason": "host-path normalization"
+    },
+    "runs/G1-20261208/plain-01/launch.json": {
+      "acquisition_sha256": "b3b5a160bc0cd121c5cab0d5c55d636dc84ae5f851bdfd7d73277bf764a5d26a",
+      "distribution_sha256": "5d10f602c004a1817cf45e8d1b18fdfe7ad0a7a029d759d27e36ad5a5c961dbc",
+      "reason": "host-path normalization"
+    },
+    "runs/G1-20261208/setup-01.log": {
+      "acquisition_sha256": "9d1e44ee8cc62024108c5cf6d801c6d2eb538ff1650c4ae0609493c92d7b9013",
+      "distribution_sha256": "ff4da40cee4affa1a4db95d40b53ddb1e9fb02ee152793c9b7b320d214106b6d",
+      "reason": "host-path normalization"
+    },
+    "runs/G1-20261208/trace-01/launch.json": {
+      "acquisition_sha256": "3ea345a90e5467ef8efb03dba1b7e45a06cebf376d0e02c88846a87c086fb52b",
+      "distribution_sha256": "d96bca925473de256c664de49b06c1a75b5527957c6e5c2fc40e65bce232e9df",
+      "reason": "host-path normalization"
+    },
+    "runs/G2-20261208/REPORT.md": {
+      "acquisition_sha256": "4fffd4fe5967365c45b4e6ddf0822753086e41f8c286599c865e9f33b350948f",
+      "distribution_sha256": "8c11cb8edd2752553094b87a950f8cb1c459d0d09f13cac05df4354a81e3c799",
+      "reason": "research-facing documentation"
+    },
+    "runs/G2-20261208/REPRODUCE.md": {
+      "acquisition_sha256": "28225bc34df1c071c764ba13de97de17f8cbe3554a47ca339bb7a10cfba7f382",
+      "distribution_sha256": "2eeeb6cbd38340b87417039d5cd1129324dfc71eb10b9a44f965f3e057cb71e4",
+      "reason": "research-facing documentation"
+    },
+    "runs/G2-20261208/SHA256SUMS": {
+      "acquisition_sha256": "fdef652572607283acb255692b35f9fd4d534d992927fee9fab45f4b164cd745",
+      "distribution_sha256": "f54ec582162cf28d6f6556a2b5018547ec0ac560e359187d1735bb3b78931cd4",
+      "reason": "SHA-256 manifest of the distribution files"
+    },
+    "runs/G2-20261208/formal-seal.json": {
+      "acquisition_sha256": "6c62aa997adbe14568b1a38adf433ea9c7370b799671edb7b26ef413f9286425",
+      "distribution_sha256": "9d2f8fee18d1dfc3a4ded3473a33f782166f593042cfb555d6092d6456bb90f6",
+      "reason": "SHA-256 manifest of the distribution files"
+    },
+    "runs/G2-20261208/scored/summary.json": {
+      "acquisition_sha256": "c2c75953efa0bb4b715db879ed82a1804268b181a9b30e0a6e732b5bb05625e6",
+      "distribution_sha256": "8bd4c02cd215978a1e0ba380c13dc8e2941acb6485dd1e46069564a4cbd05a2e",
+      "reason": "validation metadata terminology"
+    },
+    "validation/audit_benchmark.py": {
+      "acquisition_sha256": "0ce5ea48dfab43255b6b3206e90fcb912f7167c7c28ef67cbd291e0922f61f1c",
+      "distribution_sha256": "718a48de2c615052d3dc3b8191158c47c4c970f7ddc41093ae36da95dca7f847",
+      "reason": "release portability and source formatting"
+    },
+    "validation/audit_hardware.py": {
+      "acquisition_sha256": "3ce4ac16a58b6cf3d902ff60e99ec80311a3e023946217d7f40d5ef4717b34f3",
+      "distribution_sha256": "b42143bb2df59872b6f1e12242ee89989f8e4648db8e82a68f3c4c665599e768",
+      "reason": "release portability and source formatting"
+    },
+    "validation/compare_hardware_replay.py": {
+      "acquisition_sha256": "94970ec62540cb206dfaaddbc0b6d325adfedf30ba34c1055b31df87adec4983",
+      "distribution_sha256": "d0987c1128e88eeb5676a21f451bcf8148c2ca7e6d57e1027d778dff8b68e61f",
+      "reason": "release portability and source formatting"
+    },
+    "validation/diagnose_hardware.py": {
+      "acquisition_sha256": "05c841b1c83015d03a0d4cb60cb694cea6451a2b02c612fc3bc91763f2eaa4cf",
+      "distribution_sha256": "d2ae7b5598dc9762c53367fe6b6f40c99031cadff10e6e2f534a6779ca02fec0",
+      "reason": "release portability and source formatting"
+    },
+    "validation/records/hardware-audit.json": {
+      "acquisition_sha256": "ae721438c901b71c6b49d8d5e49f7fd1da75567938b3213dd7e5250b6b2246e7",
+      "distribution_sha256": "5211e939b15c354cb9a725e7d37895adaa0dfae6c7ab95019e1ebcfae077c7cc",
+      "reason": "host-path normalization"
+    },
+    "validation/records/hardware-replay/replay-plain/launch.json": {
+      "acquisition_sha256": "11887a07fecb8432243f6b5843f1223c30c96c0932ab054c477b846e89cecafc",
+      "distribution_sha256": "04120d6e36bd25f20cb8181b6c48c80f62855bb592a2d69561eab2c87f783a3c",
+      "reason": "host-path normalization"
+    },
+    "validation/records/hardware-replay/replay-trace/launch.json": {
+      "acquisition_sha256": "758faa75e2599f7c1c2b53c2c20d2581ee9a9cc5fd68b1b300c51cced8b110fd",
+      "distribution_sha256": "7f4096ca4f3bb0ed888283ec9de4474e5e92fc0b02b2c5afe6966c7b6a816f52",
+      "reason": "host-path normalization"
+    },
+    "validation/replay_benchmark.py": {
+      "acquisition_sha256": "912717251603df6c1b0c191577857a1582a138cb70581a1ad00db8d4a41d1729",
+      "distribution_sha256": "895e4e40cad4f47aa579bbb6f70ddda74f21a0a41ec74b0767e78718ae7bcdfa",
+      "reason": "release portability and source formatting"
+    }
+  }
+}

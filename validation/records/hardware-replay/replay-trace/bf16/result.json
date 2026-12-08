@@ -1,0 +1,91 @@
+{
+ "steps": [
+  {
+   "phase": "prefill",
+   "start_unix_ns": 1796728074581503865,
+   "end_unix_ns": 1796728075424715939,
+   "kv_tokens": 4092,
+   "allocator": {
+    "allocated": 3680423936,
+    "reserved": 4068474880,
+    "peak_allocated": 3953079808,
+    "peak_reserved": 4068474880,
+    "driver_free": 3272605696,
+    "driver_total": 8518041600
+   }
+  },
+  {
+   "phase": "decode_1",
+   "start_unix_ns": 1796728075468409816,
+   "end_unix_ns": 1796728075592005667,
+   "kv_tokens": 4093,
+   "allocator": {
+    "allocated": 3680440832,
+    "reserved": 4068474880,
+    "peak_allocated": 3953079808,
+    "peak_reserved": 4068474880,
+    "driver_free": 3270508544,
+    "driver_total": 8518041600
+   }
+  },
+  {
+   "phase": "decode_2",
+   "start_unix_ns": 1796728075593134913,
+   "end_unix_ns": 1796728075645704822,
+   "kv_tokens": 4094,
+   "allocator": {
+    "allocated": 3680386048,
+    "reserved": 4068474880,
+    "peak_allocated": 3953079808,
+    "peak_reserved": 4068474880,
+    "driver_free": 3270508544,
+    "driver_total": 8518041600
+   }
+  },
+  {
+   "phase": "decode_3",
+   "start_unix_ns": 1796728075646263910,
+   "end_unix_ns": 1796728075697562121,
+   "kv_tokens": 4095,
+   "allocator": {
+    "allocated": 3680450048,
+    "reserved": 4068474880,
+    "peak_allocated": 3953079808,
+    "peak_reserved": 4068474880,
+    "driver_free": 3270508544,
+    "driver_total": 8518041600
+   }
+  },
+  {
+   "phase": "boundary",
+   "start_unix_ns": 1796728075698118072,
+   "end_unix_ns": 1796728075748437298,
+   "kv_tokens": 4096,
+   "allocator": {
+    "allocated": 3680461824,
+    "reserved": 4068474880,
+    "peak_allocated": 3953079808,
+    "peak_reserved": 4068474880,
+    "driver_free": 3270508544,
+    "driver_total": 8518041600
+   }
+  }
+ ],
+ "output_ids": [
+  18010,
+  13,
+  220,
+  785
+ ],
+ "output_text": " desk. The",
+ "final_kv_tokens": 4096,
+ "model_input_sha256": "49cf32aff2c60d6782aa88dcb579d156bd879414c07c43eec61eb97989f47975",
+ "allocator_at_completion": {
+  "allocated": 3680461824,
+  "reserved": 4068474880,
+  "peak_allocated": 3953079808,
+  "peak_reserved": 4068474880,
+  "driver_free": 3270508544,
+  "driver_total": 8518041600
+ }
+}

@@ -1,0 +1,6522 @@
+{
+ "parameters": {
+  "model.embed_tokens.weight": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    151936,
+    1536
+   ],
+   "stride": [
+    1536,
+    1
+   ],
+   "numel": 233373696,
+   "element_bytes": 2,
+   "storage_bytes": 466747392,
+   "storage_ptr": "0x721b20000",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.0.self_attn.q_proj.weight": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    1536,
+    1536
+   ],
+   "stride": [
+    1536,
+    1
+   ],
+   "numel": 2359296,
+   "element_bytes": 2,
+   "storage_bytes": 4718592,
+   "storage_ptr": "0x742b80000",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.0.self_attn.q_proj.bias": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    1536
+   ],
+   "stride": [
+    1
+   ],
+   "numel": 1536,
+   "element_bytes": 2,
+   "storage_bytes": 3072,
+   "storage_ptr": "0x7be0c1a00",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.0.self_attn.k_proj.weight": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    256,
+    1536
+   ],
+   "stride": [
+    1536,
+    1
+   ],
+   "numel": 393216,
+   "element_bytes": 2,
+   "storage_bytes": 786432,
+   "storage_ptr": "0x7be001a00",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.0.self_attn.k_proj.bias": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    256
+   ],
+   "stride": [
+    1
+   ],
+   "numel": 256,
+   "element_bytes": 2,
+   "storage_bytes": 512,
+   "storage_ptr": "0x7be001800",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.0.self_attn.v_proj.weight": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    256,
+    1536
+   ],
+   "stride": [
+    1536,
+    1
+   ],
+   "numel": 393216,
+   "element_bytes": 2,
+   "storage_bytes": 786432,
+   "storage_ptr": "0x7be0c2800",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.0.self_attn.v_proj.bias": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    256
+   ],
+   "stride": [
+    1
+   ],
+   "numel": 256,
+   "element_bytes": 2,
+   "storage_bytes": 512,
+   "storage_ptr": "0x7be0c2600",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.0.self_attn.o_proj.weight": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    1536,
+    1536
+   ],
+   "stride": [
+    1536,
+    1
+   ],
+   "numel": 2359296,
+   "element_bytes": 2,
+   "storage_bytes": 4718592,
+   "storage_ptr": "0x742700000",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.0.mlp.gate_proj.weight": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    8960,
+    1536
+   ],
+   "stride": [
+    1536,
+    1
+   ],
+   "numel": 13762560,
+   "element_bytes": 2,
+   "storage_bytes": 27525120,
+   "storage_ptr": "0x73f280000",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.0.mlp.up_proj.weight": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    8960,
+    1536
+   ],
+   "stride": [
+    1536,
+    1
+   ],
+   "numel": 13762560,
+   "element_bytes": 2,
+   "storage_bytes": 27525120,
+   "storage_ptr": "0x740cc0000",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.0.mlp.down_proj.weight": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    1536,
+    8960
+   ],
+   "stride": [
+    8960,
+    1
+   ],
+   "numel": 13762560,
+   "element_bytes": 2,
+   "storage_bytes": 27525120,
+   "storage_ptr": "0x73d840000",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.0.input_layernorm.weight": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    1536
+   ],
+   "stride": [
+    1
+   ],
+   "numel": 1536,
+   "element_bytes": 2,
+   "storage_bytes": 3072,
+   "storage_ptr": "0x7be000000",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.0.post_attention_layernorm.weight": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    1536
+   ],
+   "stride": [
+    1
+   ],
+   "numel": 1536,
+   "element_bytes": 2,
+   "storage_bytes": 3072,
+   "storage_ptr": "0x7be000c00",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.1.self_attn.q_proj.weight": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    1536,
+    1536
+   ],
+   "stride": [
+    1536,
+    1
+   ],
+   "numel": 2359296,
+   "element_bytes": 2,
+   "storage_bytes": 4718592,
+   "storage_ptr": "0x748340000",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.1.self_attn.q_proj.bias": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    1536
+   ],
+   "stride": [
+    1
+   ],
+   "numel": 1536,
+   "element_bytes": 2,
+   "storage_bytes": 3072,
+   "storage_ptr": "0x7be184200",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.1.self_attn.k_proj.weight": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    256,
+    1536
+   ],
+   "stride": [
+    1536,
+    1
+   ],
+   "numel": 393216,
+   "element_bytes": 2,
+   "storage_bytes": 786432,
+   "storage_ptr": "0x7be200000",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.1.self_attn.k_proj.bias": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    256
+   ],
+   "stride": [
+    1
+   ],
+   "numel": 256,
+   "element_bytes": 2,
+   "storage_bytes": 512,
+   "storage_ptr": "0x7be184000",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.1.self_attn.v_proj.weight": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    256,
+    1536
+   ],
+   "stride": [
+    1536,
+    1
+   ],
+   "numel": 393216,
+   "element_bytes": 2,
+   "storage_bytes": 786432,
+   "storage_ptr": "0x7be2c0000",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.1.self_attn.v_proj.bias": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    256
+   ],
+   "stride": [
+    1
+   ],
+   "numel": 256,
+   "element_bytes": 2,
+   "storage_bytes": 512,
+   "storage_ptr": "0x7be184e00",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.1.self_attn.o_proj.weight": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    1536,
+    1536
+   ],
+   "stride": [
+    1536,
+    1
+   ],
+   "numel": 2359296,
+   "element_bytes": 2,
+   "storage_bytes": 4718592,
+   "storage_ptr": "0x747ec0000",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.1.mlp.gate_proj.weight": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    8960,
+    1536
+   ],
+   "stride": [
+    1536,
+    1
+   ],
+   "numel": 13762560,
+   "element_bytes": 2,
+   "storage_bytes": 27525120,
+   "storage_ptr": "0x744a40000",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.1.mlp.up_proj.weight": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    8960,
+    1536
+   ],
+   "stride": [
+    1536,
+    1
+   ],
+   "numel": 13762560,
+   "element_bytes": 2,
+   "storage_bytes": 27525120,
+   "storage_ptr": "0x746480000",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.1.mlp.down_proj.weight": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    1536,
+    8960
+   ],
+   "stride": [
+    8960,
+    1
+   ],
+   "numel": 13762560,
+   "element_bytes": 2,
+   "storage_bytes": 27525120,
+   "storage_ptr": "0x743000000",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.1.input_layernorm.weight": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    1536
+   ],
+   "stride": [
+    1
+   ],
+   "numel": 1536,
+   "element_bytes": 2,
+   "storage_bytes": 3072,
+   "storage_ptr": "0x7be182800",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.1.post_attention_layernorm.weight": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    1536
+   ],
+   "stride": [
+    1
+   ],
+   "numel": 1536,
+   "element_bytes": 2,
+   "storage_bytes": 3072,
+   "storage_ptr": "0x7be183400",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.2.self_attn.q_proj.weight": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    1536,
+    1536
+   ],
+   "stride": [
+    1536,
+    1
+   ],
+   "numel": 2359296,
+   "element_bytes": 2,
+   "storage_bytes": 4718592,
+   "storage_ptr": "0x784880000",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.2.self_attn.q_proj.bias": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    1536
+   ],
+   "stride": [
+    1
+   ],
+   "numel": 1536,
+   "element_bytes": 2,
+   "storage_bytes": 3072,
+   "storage_ptr": "0x7be19fa00",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.2.self_attn.k_proj.weight": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    256,
+    1536
+   ],
+   "stride": [
+    1536,
+    1
+   ],
+   "numel": 393216,
+   "element_bytes": 2,
+   "storage_bytes": 786432,
+   "storage_ptr": "0x7bf800000",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.2.self_attn.k_proj.bias": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    256
+   ],
+   "stride": [
+    1
+   ],
+   "numel": 256,
+   "element_bytes": 2,
+   "storage_bytes": 512,
+   "storage_ptr": "0x7be19f800",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.2.self_attn.v_proj.weight": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    256,
+    1536
+   ],
+   "stride": [
+    1536,
+    1
+   ],
+   "numel": 393216,
+   "element_bytes": 2,
+   "storage_bytes": 786432,
+   "storage_ptr": "0x7bf8c0000",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.2.self_attn.v_proj.bias": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    256
+   ],
+   "stride": [
+    1
+   ],
+   "numel": 256,
+   "element_bytes": 2,
+   "storage_bytes": 512,
+   "storage_ptr": "0x7be1a0600",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.2.self_attn.o_proj.weight": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    1536,
+    1536
+   ],
+   "stride": [
+    1536,
+    1
+   ],
+   "numel": 2359296,
+   "element_bytes": 2,
+   "storage_bytes": 4718592,
+   "storage_ptr": "0x784400000",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.2.mlp.gate_proj.weight": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    8960,
+    1536
+   ],
+   "stride": [
+    1536,
+    1
+   ],
+   "numel": 13762560,
+   "element_bytes": 2,
+   "storage_bytes": 27525120,
+   "storage_ptr": "0x780f80000",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.2.mlp.up_proj.weight": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    8960,
+    1536
+   ],
+   "stride": [
+    1536,
+    1
+   ],
+   "numel": 13762560,
+   "element_bytes": 2,
+   "storage_bytes": 27525120,
+   "storage_ptr": "0x7829c0000",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.2.mlp.down_proj.weight": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    1536,
+    8960
+   ],
+   "stride": [
+    8960,
+    1
+   ],
+   "numel": 13762560,
+   "element_bytes": 2,
+   "storage_bytes": 27525120,
+   "storage_ptr": "0x77f540000",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.2.input_layernorm.weight": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    1536
+   ],
+   "stride": [
+    1
+   ],
+   "numel": 1536,
+   "element_bytes": 2,
+   "storage_bytes": 3072,
+   "storage_ptr": "0x7be19e000",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.2.post_attention_layernorm.weight": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    1536
+   ],
+   "stride": [
+    1
+   ],
+   "numel": 1536,
+   "element_bytes": 2,
+   "storage_bytes": 3072,
+   "storage_ptr": "0x7be19ec00",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.3.self_attn.q_proj.weight": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    1536,
+    1536
+   ],
+   "stride": [
+    1536,
+    1
+   ],
+   "numel": 2359296,
+   "element_bytes": 2,
+   "storage_bytes": 4718592,
+   "storage_ptr": "0x7b5e40000",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.3.self_attn.q_proj.bias": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    1536
+   ],
+   "stride": [
+    1
+   ],
+   "numel": 1536,
+   "element_bytes": 2,
+   "storage_bytes": 3072,
+   "storage_ptr": "0x7be1b6200",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.3.self_attn.k_proj.weight": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    256,
+    1536
+   ],
+   "stride": [
+    1536,
+    1
+   ],
+   "numel": 393216,
+   "element_bytes": 2,
+   "storage_bytes": 786432,
+   "storage_ptr": "0x7c0a00000",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.3.self_attn.k_proj.bias": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    256
+   ],
+   "stride": [
+    1
+   ],
+   "numel": 256,
+   "element_bytes": 2,
+   "storage_bytes": 512,
+   "storage_ptr": "0x7be1b6000",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.3.self_attn.v_proj.weight": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    256,
+    1536
+   ],
+   "stride": [
+    1536,
+    1
+   ],
+   "numel": 393216,
+   "element_bytes": 2,
+   "storage_bytes": 786432,
+   "storage_ptr": "0x7c0ac0000",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.3.self_attn.v_proj.bias": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    256
+   ],
+   "stride": [
+    1
+   ],
+   "numel": 256,
+   "element_bytes": 2,
+   "storage_bytes": 512,
+   "storage_ptr": "0x7be1b6e00",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.3.self_attn.o_proj.weight": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    1536,
+    1536
+   ],
+   "stride": [
+    1536,
+    1
+   ],
+   "numel": 2359296,
+   "element_bytes": 2,
+   "storage_bytes": 4718592,
+   "storage_ptr": "0x7b59c0000",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.3.mlp.gate_proj.weight": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    8960,
+    1536
+   ],
+   "stride": [
+    1536,
+    1
+   ],
+   "numel": 13762560,
+   "element_bytes": 2,
+   "storage_bytes": 27525120,
+   "storage_ptr": "0x7b2540000",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.3.mlp.up_proj.weight": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    8960,
+    1536
+   ],
+   "stride": [
+    1536,
+    1
+   ],
+   "numel": 13762560,
+   "element_bytes": 2,
+   "storage_bytes": 27525120,
+   "storage_ptr": "0x7b3f80000",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.3.mlp.down_proj.weight": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    1536,
+    8960
+   ],
+   "stride": [
+    8960,
+    1
+   ],
+   "numel": 13762560,
+   "element_bytes": 2,
+   "storage_bytes": 27525120,
+   "storage_ptr": "0x7b0b00000",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.3.input_layernorm.weight": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    1536
+   ],
+   "stride": [
+    1
+   ],
+   "numel": 1536,
+   "element_bytes": 2,
+   "storage_bytes": 3072,
+   "storage_ptr": "0x7be1b4800",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.3.post_attention_layernorm.weight": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    1536
+   ],
+   "stride": [
+    1
+   ],
+   "numel": 1536,
+   "element_bytes": 2,
+   "storage_bytes": 3072,
+   "storage_ptr": "0x7be1b5400",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.4.self_attn.q_proj.weight": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    1536,
+    1536
+   ],
+   "stride": [
+    1536,
+    1
+   ],
+   "numel": 2359296,
+   "element_bytes": 2,
+   "storage_bytes": 4718592,
+   "storage_ptr": "0x7bb600000",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.4.self_attn.q_proj.bias": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    1536
+   ],
+   "stride": [
+    1
+   ],
+   "numel": 1536,
+   "element_bytes": 2,
+   "storage_bytes": 3072,
+   "storage_ptr": "0x7be1b8a00",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.4.self_attn.k_proj.weight": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    256,
+    1536
+   ],
+   "stride": [
+    1536,
+    1
+   ],
+   "numel": 393216,
+   "element_bytes": 2,
+   "storage_bytes": 786432,
+   "storage_ptr": "0x7c0c00000",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.4.self_attn.k_proj.bias": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    256
+   ],
+   "stride": [
+    1
+   ],
+   "numel": 256,
+   "element_bytes": 2,
+   "storage_bytes": 512,
+   "storage_ptr": "0x7be1b8800",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.4.self_attn.v_proj.weight": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    256,
+    1536
+   ],
+   "stride": [
+    1536,
+    1
+   ],
+   "numel": 393216,
+   "element_bytes": 2,
+   "storage_bytes": 786432,
+   "storage_ptr": "0x7c0cc0000",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.4.self_attn.v_proj.bias": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    256
+   ],
+   "stride": [
+    1
+   ],
+   "numel": 256,
+   "element_bytes": 2,
+   "storage_bytes": 512,
+   "storage_ptr": "0x7be1b9600",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.4.self_attn.o_proj.weight": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    1536,
+    1536
+   ],
+   "stride": [
+    1536,
+    1
+   ],
+   "numel": 2359296,
+   "element_bytes": 2,
+   "storage_bytes": 4718592,
+   "storage_ptr": "0x7bb180000",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.4.mlp.gate_proj.weight": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    8960,
+    1536
+   ],
+   "stride": [
+    1536,
+    1
+   ],
+   "numel": 13762560,
+   "element_bytes": 2,
+   "storage_bytes": 27525120,
+   "storage_ptr": "0x7b7d00000",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.4.mlp.up_proj.weight": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    8960,
+    1536
+   ],
+   "stride": [
+    1536,
+    1
+   ],
+   "numel": 13762560,
+   "element_bytes": 2,
+   "storage_bytes": 27525120,
+   "storage_ptr": "0x7b9740000",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.4.mlp.down_proj.weight": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    1536,
+    8960
+   ],
+   "stride": [
+    8960,
+    1
+   ],
+   "numel": 13762560,
+   "element_bytes": 2,
+   "storage_bytes": 27525120,
+   "storage_ptr": "0x7b62c0000",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.4.input_layernorm.weight": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    1536
+   ],
+   "stride": [
+    1
+   ],
+   "numel": 1536,
+   "element_bytes": 2,
+   "storage_bytes": 3072,
+   "storage_ptr": "0x7be1b7000",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.4.post_attention_layernorm.weight": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    1536
+   ],
+   "stride": [
+    1
+   ],
+   "numel": 1536,
+   "element_bytes": 2,
+   "storage_bytes": 3072,
+   "storage_ptr": "0x7be1b7c00",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.5.self_attn.q_proj.weight": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    1536,
+    1536
+   ],
+   "stride": [
+    1536,
+    1
+   ],
+   "numel": 2359296,
+   "element_bytes": 2,
+   "storage_bytes": 4718592,
+   "storage_ptr": "0x7bd940000",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.5.self_attn.q_proj.bias": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    1536
+   ],
+   "stride": [
+    1
+   ],
+   "numel": 1536,
+   "element_bytes": 2,
+   "storage_bytes": 3072,
+   "storage_ptr": "0x7be1bb200",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.5.self_attn.k_proj.weight": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    256,
+    1536
+   ],
+   "stride": [
+    1536,
+    1
+   ],
+   "numel": 393216,
+   "element_bytes": 2,
+   "storage_bytes": 786432,
+   "storage_ptr": "0x7c4600000",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.5.self_attn.k_proj.bias": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    256
+   ],
+   "stride": [
+    1
+   ],
+   "numel": 256,
+   "element_bytes": 2,
+   "storage_bytes": 512,
+   "storage_ptr": "0x7be1bb000",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.5.self_attn.v_proj.weight": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    256,
+    1536
+   ],
+   "stride": [
+    1536,
+    1
+   ],
+   "numel": 393216,
+   "element_bytes": 2,
+   "storage_bytes": 786432,
+   "storage_ptr": "0x7c46c0000",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.5.self_attn.v_proj.bias": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    256
+   ],
+   "stride": [
+    1
+   ],
+   "numel": 256,
+   "element_bytes": 2,
+   "storage_bytes": 512,
+   "storage_ptr": "0x7be1bbe00",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.5.self_attn.o_proj.weight": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    1536,
+    1536
+   ],
+   "stride": [
+    1536,
+    1
+   ],
+   "numel": 2359296,
+   "element_bytes": 2,
+   "storage_bytes": 4718592,
+   "storage_ptr": "0x7bd4c0000",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.5.mlp.gate_proj.weight": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    8960,
+    1536
+   ],
+   "stride": [
+    1536,
+    1
+   ],
+   "numel": 13762560,
+   "element_bytes": 2,
+   "storage_bytes": 27525120,
+   "storage_ptr": "0x7c0e00000",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.5.mlp.up_proj.weight": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    8960,
+    1536
+   ],
+   "stride": [
+    1536,
+    1
+   ],
+   "numel": 13762560,
+   "element_bytes": 2,
+   "storage_bytes": 27525120,
+   "storage_ptr": "0x7c2a00000",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.5.mlp.down_proj.weight": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    1536,
+    8960
+   ],
+   "stride": [
+    8960,
+    1
+   ],
+   "numel": 13762560,
+   "element_bytes": 2,
+   "storage_bytes": 27525120,
+   "storage_ptr": "0x7bba80000",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.5.input_layernorm.weight": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    1536
+   ],
+   "stride": [
+    1
+   ],
+   "numel": 1536,
+   "element_bytes": 2,
+   "storage_bytes": 3072,
+   "storage_ptr": "0x7be1b9800",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.5.post_attention_layernorm.weight": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    1536
+   ],
+   "stride": [
+    1
+   ],
+   "numel": 1536,
+   "element_bytes": 2,
+   "storage_bytes": 3072,
+   "storage_ptr": "0x7be1ba400",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.6.self_attn.q_proj.weight": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    1536,
+    1536
+   ],
+   "stride": [
+    1536,
+    1
+   ],
+   "numel": 2359296,
+   "element_bytes": 2,
+   "storage_bytes": 4718592,
+   "storage_ptr": "0x7ca280000",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.6.self_attn.q_proj.bias": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    1536
+   ],
+   "stride": [
+    1
+   ],
+   "numel": 1536,
+   "element_bytes": 2,
+   "storage_bytes": 3072,
+   "storage_ptr": "0x7be1bda00",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.6.self_attn.k_proj.weight": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    256,
+    1536
+   ],
+   "stride": [
+    1536,
+    1
+   ],
+   "numel": 393216,
+   "element_bytes": 2,
+   "storage_bytes": 786432,
+   "storage_ptr": "0x7c9c00000",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.6.self_attn.k_proj.bias": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    256
+   ],
+   "stride": [
+    1
+   ],
+   "numel": 256,
+   "element_bytes": 2,
+   "storage_bytes": 512,
+   "storage_ptr": "0x7be1bd800",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.6.self_attn.v_proj.weight": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    256,
+    1536
+   ],
+   "stride": [
+    1536,
+    1
+   ],
+   "numel": 393216,
+   "element_bytes": 2,
+   "storage_bytes": 786432,
+   "storage_ptr": "0x7c9cc0000",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.6.self_attn.v_proj.bias": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    256
+   ],
+   "stride": [
+    1
+   ],
+   "numel": 256,
+   "element_bytes": 2,
+   "storage_bytes": 512,
+   "storage_ptr": "0x7be1be600",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.6.self_attn.o_proj.weight": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    1536,
+    1536
+   ],
+   "stride": [
+    1536,
+    1
+   ],
+   "numel": 2359296,
+   "element_bytes": 2,
+   "storage_bytes": 4718592,
+   "storage_ptr": "0x7c9e00000",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.6.mlp.gate_proj.weight": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    8960,
+    1536
+   ],
+   "stride": [
+    1536,
+    1
+   ],
+   "numel": 13762560,
+   "element_bytes": 2,
+   "storage_bytes": 27525120,
+   "storage_ptr": "0x7c6400000",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.6.mlp.up_proj.weight": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    8960,
+    1536
+   ],
+   "stride": [
+    1536,
+    1
+   ],
+   "numel": 13762560,
+   "element_bytes": 2,
+   "storage_bytes": 27525120,
+   "storage_ptr": "0x7c8000000",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.6.mlp.down_proj.weight": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    1536,
+    8960
+   ],
+   "stride": [
+    8960,
+    1
+   ],
+   "numel": 13762560,
+   "element_bytes": 2,
+   "storage_bytes": 27525120,
+   "storage_ptr": "0x7c4800000",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.6.input_layernorm.weight": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    1536
+   ],
+   "stride": [
+    1
+   ],
+   "numel": 1536,
+   "element_bytes": 2,
+   "storage_bytes": 3072,
+   "storage_ptr": "0x7be1bc000",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.6.post_attention_layernorm.weight": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    1536
+   ],
+   "stride": [
+    1
+   ],
+   "numel": 1536,
+   "element_bytes": 2,
+   "storage_bytes": 3072,
+   "storage_ptr": "0x7be1bcc00",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.7.self_attn.q_proj.weight": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    1536,
+    1536
+   ],
+   "stride": [
+    1536,
+    1
+   ],
+   "numel": 2359296,
+   "element_bytes": 2,
+   "storage_bytes": 4718592,
+   "storage_ptr": "0x7cab80000",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.7.self_attn.q_proj.bias": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    1536
+   ],
+   "stride": [
+    1
+   ],
+   "numel": 1536,
+   "element_bytes": 2,
+   "storage_bytes": 3072,
+   "storage_ptr": "0x7be1c0200",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.7.self_attn.k_proj.weight": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    256,
+    1536
+   ],
+   "stride": [
+    1536,
+    1
+   ],
+   "numel": 393216,
+   "element_bytes": 2,
+   "storage_bytes": 786432,
+   "storage_ptr": "0x7d0600000",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.7.self_attn.k_proj.bias": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    256
+   ],
+   "stride": [
+    1
+   ],
+   "numel": 256,
+   "element_bytes": 2,
+   "storage_bytes": 512,
+   "storage_ptr": "0x7be1c0000",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.7.self_attn.v_proj.weight": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    256,
+    1536
+   ],
+   "stride": [
+    1536,
+    1
+   ],
+   "numel": 393216,
+   "element_bytes": 2,
+   "storage_bytes": 786432,
+   "storage_ptr": "0x7d06c0000",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.7.self_attn.v_proj.bias": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    256
+   ],
+   "stride": [
+    1
+   ],
+   "numel": 256,
+   "element_bytes": 2,
+   "storage_bytes": 512,
+   "storage_ptr": "0x7be1c0e00",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.7.self_attn.o_proj.weight": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    1536,
+    1536
+   ],
+   "stride": [
+    1536,
+    1
+   ],
+   "numel": 2359296,
+   "element_bytes": 2,
+   "storage_bytes": 4718592,
+   "storage_ptr": "0x7ca700000",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.7.mlp.gate_proj.weight": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    8960,
+    1536
+   ],
+   "stride": [
+    1536,
+    1
+   ],
+   "numel": 13762560,
+   "element_bytes": 2,
+   "storage_bytes": 27525120,
+   "storage_ptr": "0x7cce00000",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.7.mlp.up_proj.weight": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    8960,
+    1536
+   ],
+   "stride": [
+    1536,
+    1
+   ],
+   "numel": 13762560,
+   "element_bytes": 2,
+   "storage_bytes": 27525120,
+   "storage_ptr": "0x7cea00000",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.7.mlp.down_proj.weight": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    1536,
+    8960
+   ],
+   "stride": [
+    8960,
+    1
+   ],
+   "numel": 13762560,
+   "element_bytes": 2,
+   "storage_bytes": 27525120,
+   "storage_ptr": "0x7cb200000",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.7.input_layernorm.weight": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    1536
+   ],
+   "stride": [
+    1
+   ],
+   "numel": 1536,
+   "element_bytes": 2,
+   "storage_bytes": 3072,
+   "storage_ptr": "0x7be1be800",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.7.post_attention_layernorm.weight": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    1536
+   ],
+   "stride": [
+    1
+   ],
+   "numel": 1536,
+   "element_bytes": 2,
+   "storage_bytes": 3072,
+   "storage_ptr": "0x7be1bf400",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.8.self_attn.q_proj.weight": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    1536,
+    1536
+   ],
+   "stride": [
+    1536,
+    1
+   ],
+   "numel": 2359296,
+   "element_bytes": 2,
+   "storage_bytes": 4718592,
+   "storage_ptr": "0x7d6280000",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.8.self_attn.q_proj.bias": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    1536
+   ],
+   "stride": [
+    1
+   ],
+   "numel": 1536,
+   "element_bytes": 2,
+   "storage_bytes": 3072,
+   "storage_ptr": "0x7be1c2a00",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.8.self_attn.k_proj.weight": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    256,
+    1536
+   ],
+   "stride": [
+    1536,
+    1
+   ],
+   "numel": 393216,
+   "element_bytes": 2,
+   "storage_bytes": 786432,
+   "storage_ptr": "0x7d5c00000",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.8.self_attn.k_proj.bias": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    256
+   ],
+   "stride": [
+    1
+   ],
+   "numel": 256,
+   "element_bytes": 2,
+   "storage_bytes": 512,
+   "storage_ptr": "0x7be1c2800",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.8.self_attn.v_proj.weight": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    256,
+    1536
+   ],
+   "stride": [
+    1536,
+    1
+   ],
+   "numel": 393216,
+   "element_bytes": 2,
+   "storage_bytes": 786432,
+   "storage_ptr": "0x7d5cc0000",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.8.self_attn.v_proj.bias": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    256
+   ],
+   "stride": [
+    1
+   ],
+   "numel": 256,
+   "element_bytes": 2,
+   "storage_bytes": 512,
+   "storage_ptr": "0x7be1c3600",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.8.self_attn.o_proj.weight": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    1536,
+    1536
+   ],
+   "stride": [
+    1536,
+    1
+   ],
+   "numel": 2359296,
+   "element_bytes": 2,
+   "storage_bytes": 4718592,
+   "storage_ptr": "0x7d5e00000",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.8.mlp.gate_proj.weight": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    8960,
+    1536
+   ],
+   "stride": [
+    1536,
+    1
+   ],
+   "numel": 13762560,
+   "element_bytes": 2,
+   "storage_bytes": 27525120,
+   "storage_ptr": "0x7d2400000",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.8.mlp.up_proj.weight": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    8960,
+    1536
+   ],
+   "stride": [
+    1536,
+    1
+   ],
+   "numel": 13762560,
+   "element_bytes": 2,
+   "storage_bytes": 27525120,
+   "storage_ptr": "0x7d4000000",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.8.mlp.down_proj.weight": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    1536,
+    8960
+   ],
+   "stride": [
+    8960,
+    1
+   ],
+   "numel": 13762560,
+   "element_bytes": 2,
+   "storage_bytes": 27525120,
+   "storage_ptr": "0x7d0800000",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.8.input_layernorm.weight": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    1536
+   ],
+   "stride": [
+    1
+   ],
+   "numel": 1536,
+   "element_bytes": 2,
+   "storage_bytes": 3072,
+   "storage_ptr": "0x7be1c1000",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.8.post_attention_layernorm.weight": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    1536
+   ],
+   "stride": [
+    1
+   ],
+   "numel": 1536,
+   "element_bytes": 2,
+   "storage_bytes": 3072,
+   "storage_ptr": "0x7be1c1c00",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.9.self_attn.q_proj.weight": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    1536,
+    1536
+   ],
+   "stride": [
+    1536,
+    1
+   ],
+   "numel": 2359296,
+   "element_bytes": 2,
+   "storage_bytes": 4718592,
+   "storage_ptr": "0x7d6b80000",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.9.self_attn.q_proj.bias": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    1536
+   ],
+   "stride": [
+    1
+   ],
+   "numel": 1536,
+   "element_bytes": 2,
+   "storage_bytes": 3072,
+   "storage_ptr": "0x7be1c5200",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.9.self_attn.k_proj.weight": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    256,
+    1536
+   ],
+   "stride": [
+    1536,
+    1
+   ],
+   "numel": 393216,
+   "element_bytes": 2,
+   "storage_bytes": 786432,
+   "storage_ptr": "0x7dc600000",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.9.self_attn.k_proj.bias": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    256
+   ],
+   "stride": [
+    1
+   ],
+   "numel": 256,
+   "element_bytes": 2,
+   "storage_bytes": 512,
+   "storage_ptr": "0x7be1c5000",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.9.self_attn.v_proj.weight": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    256,
+    1536
+   ],
+   "stride": [
+    1536,
+    1
+   ],
+   "numel": 393216,
+   "element_bytes": 2,
+   "storage_bytes": 786432,
+   "storage_ptr": "0x7dc6c0000",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.9.self_attn.v_proj.bias": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    256
+   ],
+   "stride": [
+    1
+   ],
+   "numel": 256,
+   "element_bytes": 2,
+   "storage_bytes": 512,
+   "storage_ptr": "0x7be1c5e00",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.9.self_attn.o_proj.weight": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    1536,
+    1536
+   ],
+   "stride": [
+    1536,
+    1
+   ],
+   "numel": 2359296,
+   "element_bytes": 2,
+   "storage_bytes": 4718592,
+   "storage_ptr": "0x7d6700000",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.9.mlp.gate_proj.weight": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    8960,
+    1536
+   ],
+   "stride": [
+    1536,
+    1
+   ],
+   "numel": 13762560,
+   "element_bytes": 2,
+   "storage_bytes": 27525120,
+   "storage_ptr": "0x7d8e00000",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.9.mlp.up_proj.weight": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    8960,
+    1536
+   ],
+   "stride": [
+    1536,
+    1
+   ],
+   "numel": 13762560,
+   "element_bytes": 2,
+   "storage_bytes": 27525120,
+   "storage_ptr": "0x7daa00000",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.9.mlp.down_proj.weight": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    1536,
+    8960
+   ],
+   "stride": [
+    8960,
+    1
+   ],
+   "numel": 13762560,
+   "element_bytes": 2,
+   "storage_bytes": 27525120,
+   "storage_ptr": "0x7d7200000",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.9.input_layernorm.weight": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    1536
+   ],
+   "stride": [
+    1
+   ],
+   "numel": 1536,
+   "element_bytes": 2,
+   "storage_bytes": 3072,
+   "storage_ptr": "0x7be1c3800",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.9.post_attention_layernorm.weight": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    1536
+   ],
+   "stride": [
+    1
+   ],
+   "numel": 1536,
+   "element_bytes": 2,
+   "storage_bytes": 3072,
+   "storage_ptr": "0x7be1c4400",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.10.self_attn.q_proj.weight": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    1536,
+    1536
+   ],
+   "stride": [
+    1536,
+    1
+   ],
+   "numel": 2359296,
+   "element_bytes": 2,
+   "storage_bytes": 4718592,
+   "storage_ptr": "0x74db00000",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.10.self_attn.q_proj.bias": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    1536
+   ],
+   "stride": [
+    1
+   ],
+   "numel": 1536,
+   "element_bytes": 2,
+   "storage_bytes": 3072,
+   "storage_ptr": "0x7be186a00",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.10.self_attn.k_proj.weight": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    256,
+    1536
+   ],
+   "stride": [
+    1536,
+    1
+   ],
+   "numel": 393216,
+   "element_bytes": 2,
+   "storage_bytes": 786432,
+   "storage_ptr": "0x7be400000",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.10.self_attn.k_proj.bias": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    256
+   ],
+   "stride": [
+    1
+   ],
+   "numel": 256,
+   "element_bytes": 2,
+   "storage_bytes": 512,
+   "storage_ptr": "0x7be186800",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.10.self_attn.v_proj.weight": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    256,
+    1536
+   ],
+   "stride": [
+    1536,
+    1
+   ],
+   "numel": 393216,
+   "element_bytes": 2,
+   "storage_bytes": 786432,
+   "storage_ptr": "0x7be4c0000",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.10.self_attn.v_proj.bias": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    256
+   ],
+   "stride": [
+    1
+   ],
+   "numel": 256,
+   "element_bytes": 2,
+   "storage_bytes": 512,
+   "storage_ptr": "0x7be187600",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.10.self_attn.o_proj.weight": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    1536,
+    1536
+   ],
+   "stride": [
+    1536,
+    1
+   ],
+   "numel": 2359296,
+   "element_bytes": 2,
+   "storage_bytes": 4718592,
+   "storage_ptr": "0x74d680000",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.10.mlp.gate_proj.weight": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    8960,
+    1536
+   ],
+   "stride": [
+    1536,
+    1
+   ],
+   "numel": 13762560,
+   "element_bytes": 2,
+   "storage_bytes": 27525120,
+   "storage_ptr": "0x74a200000",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.10.mlp.up_proj.weight": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    8960,
+    1536
+   ],
+   "stride": [
+    1536,
+    1
+   ],
+   "numel": 13762560,
+   "element_bytes": 2,
+   "storage_bytes": 27525120,
+   "storage_ptr": "0x74bc40000",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.10.mlp.down_proj.weight": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    1536,
+    8960
+   ],
+   "stride": [
+    8960,
+    1
+   ],
+   "numel": 13762560,
+   "element_bytes": 2,
+   "storage_bytes": 27525120,
+   "storage_ptr": "0x7487c0000",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.10.input_layernorm.weight": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    1536
+   ],
+   "stride": [
+    1
+   ],
+   "numel": 1536,
+   "element_bytes": 2,
+   "storage_bytes": 3072,
+   "storage_ptr": "0x7be185000",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.10.post_attention_layernorm.weight": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    1536
+   ],
+   "stride": [
+    1
+   ],
+   "numel": 1536,
+   "element_bytes": 2,
+   "storage_bytes": 3072,
+   "storage_ptr": "0x7be185c00",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.11.self_attn.q_proj.weight": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    1536,
+    1536
+   ],
+   "stride": [
+    1536,
+    1
+   ],
+   "numel": 2359296,
+   "element_bytes": 2,
+   "storage_bytes": 4718592,
+   "storage_ptr": "0x7532c0000",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.11.self_attn.q_proj.bias": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    1536
+   ],
+   "stride": [
+    1
+   ],
+   "numel": 1536,
+   "element_bytes": 2,
+   "storage_bytes": 3072,
+   "storage_ptr": "0x7be189200",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.11.self_attn.k_proj.weight": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    256,
+    1536
+   ],
+   "stride": [
+    1536,
+    1
+   ],
+   "numel": 393216,
+   "element_bytes": 2,
+   "storage_bytes": 786432,
+   "storage_ptr": "0x7be600000",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.11.self_attn.k_proj.bias": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    256
+   ],
+   "stride": [
+    1
+   ],
+   "numel": 256,
+   "element_bytes": 2,
+   "storage_bytes": 512,
+   "storage_ptr": "0x7be189000",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.11.self_attn.v_proj.weight": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    256,
+    1536
+   ],
+   "stride": [
+    1536,
+    1
+   ],
+   "numel": 393216,
+   "element_bytes": 2,
+   "storage_bytes": 786432,
+   "storage_ptr": "0x7be6c0000",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.11.self_attn.v_proj.bias": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    256
+   ],
+   "stride": [
+    1
+   ],
+   "numel": 256,
+   "element_bytes": 2,
+   "storage_bytes": 512,
+   "storage_ptr": "0x7be189e00",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.11.self_attn.o_proj.weight": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    1536,
+    1536
+   ],
+   "stride": [
+    1536,
+    1
+   ],
+   "numel": 2359296,
+   "element_bytes": 2,
+   "storage_bytes": 4718592,
+   "storage_ptr": "0x752e40000",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.11.mlp.gate_proj.weight": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    8960,
+    1536
+   ],
+   "stride": [
+    1536,
+    1
+   ],
+   "numel": 13762560,
+   "element_bytes": 2,
+   "storage_bytes": 27525120,
+   "storage_ptr": "0x74f9c0000",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.11.mlp.up_proj.weight": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    8960,
+    1536
+   ],
+   "stride": [
+    1536,
+    1
+   ],
+   "numel": 13762560,
+   "element_bytes": 2,
+   "storage_bytes": 27525120,
+   "storage_ptr": "0x751400000",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.11.mlp.down_proj.weight": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    1536,
+    8960
+   ],
+   "stride": [
+    8960,
+    1
+   ],
+   "numel": 13762560,
+   "element_bytes": 2,
+   "storage_bytes": 27525120,
+   "storage_ptr": "0x74df80000",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.11.input_layernorm.weight": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    1536
+   ],
+   "stride": [
+    1
+   ],
+   "numel": 1536,
+   "element_bytes": 2,
+   "storage_bytes": 3072,
+   "storage_ptr": "0x7be187800",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.11.post_attention_layernorm.weight": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    1536
+   ],
+   "stride": [
+    1
+   ],
+   "numel": 1536,
+   "element_bytes": 2,
+   "storage_bytes": 3072,
+   "storage_ptr": "0x7be188400",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.12.self_attn.q_proj.weight": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    1536,
+    1536
+   ],
+   "stride": [
+    1536,
+    1
+   ],
+   "numel": 2359296,
+   "element_bytes": 2,
+   "storage_bytes": 4718592,
+   "storage_ptr": "0x758a80000",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.12.self_attn.q_proj.bias": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    1536
+   ],
+   "stride": [
+    1
+   ],
+   "numel": 1536,
+   "element_bytes": 2,
+   "storage_bytes": 3072,
+   "storage_ptr": "0x7be18ba00",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.12.self_attn.k_proj.weight": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    256,
+    1536
+   ],
+   "stride": [
+    1536,
+    1
+   ],
+   "numel": 393216,
+   "element_bytes": 2,
+   "storage_bytes": 786432,
+   "storage_ptr": "0x7be800000",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.12.self_attn.k_proj.bias": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    256
+   ],
+   "stride": [
+    1
+   ],
+   "numel": 256,
+   "element_bytes": 2,
+   "storage_bytes": 512,
+   "storage_ptr": "0x7be18b800",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.12.self_attn.v_proj.weight": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    256,
+    1536
+   ],
+   "stride": [
+    1536,
+    1
+   ],
+   "numel": 393216,
+   "element_bytes": 2,
+   "storage_bytes": 786432,
+   "storage_ptr": "0x7be8c0000",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.12.self_attn.v_proj.bias": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    256
+   ],
+   "stride": [
+    1
+   ],
+   "numel": 256,
+   "element_bytes": 2,
+   "storage_bytes": 512,
+   "storage_ptr": "0x7be18c600",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.12.self_attn.o_proj.weight": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    1536,
+    1536
+   ],
+   "stride": [
+    1536,
+    1
+   ],
+   "numel": 2359296,
+   "element_bytes": 2,
+   "storage_bytes": 4718592,
+   "storage_ptr": "0x758600000",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.12.mlp.gate_proj.weight": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    8960,
+    1536
+   ],
+   "stride": [
+    1536,
+    1
+   ],
+   "numel": 13762560,
+   "element_bytes": 2,
+   "storage_bytes": 27525120,
+   "storage_ptr": "0x755180000",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.12.mlp.up_proj.weight": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    8960,
+    1536
+   ],
+   "stride": [
+    1536,
+    1
+   ],
+   "numel": 13762560,
+   "element_bytes": 2,
+   "storage_bytes": 27525120,
+   "storage_ptr": "0x756bc0000",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.12.mlp.down_proj.weight": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    1536,
+    8960
+   ],
+   "stride": [
+    8960,
+    1
+   ],
+   "numel": 13762560,
+   "element_bytes": 2,
+   "storage_bytes": 27525120,
+   "storage_ptr": "0x753740000",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.12.input_layernorm.weight": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    1536
+   ],
+   "stride": [
+    1
+   ],
+   "numel": 1536,
+   "element_bytes": 2,
+   "storage_bytes": 3072,
+   "storage_ptr": "0x7be18a000",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.12.post_attention_layernorm.weight": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    1536
+   ],
+   "stride": [
+    1
+   ],
+   "numel": 1536,
+   "element_bytes": 2,
+   "storage_bytes": 3072,
+   "storage_ptr": "0x7be18ac00",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.13.self_attn.q_proj.weight": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    1536,
+    1536
+   ],
+   "stride": [
+    1536,
+    1
+   ],
+   "numel": 2359296,
+   "element_bytes": 2,
+   "storage_bytes": 4718592,
+   "storage_ptr": "0x75e240000",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.13.self_attn.q_proj.bias": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    1536
+   ],
+   "stride": [
+    1
+   ],
+   "numel": 1536,
+   "element_bytes": 2,
+   "storage_bytes": 3072,
+   "storage_ptr": "0x7be18e200",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.13.self_attn.k_proj.weight": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    256,
+    1536
+   ],
+   "stride": [
+    1536,
+    1
+   ],
+   "numel": 393216,
+   "element_bytes": 2,
+   "storage_bytes": 786432,
+   "storage_ptr": "0x7bea00000",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.13.self_attn.k_proj.bias": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    256
+   ],
+   "stride": [
+    1
+   ],
+   "numel": 256,
+   "element_bytes": 2,
+   "storage_bytes": 512,
+   "storage_ptr": "0x7be18e000",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.13.self_attn.v_proj.weight": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    256,
+    1536
+   ],
+   "stride": [
+    1536,
+    1
+   ],
+   "numel": 393216,
+   "element_bytes": 2,
+   "storage_bytes": 786432,
+   "storage_ptr": "0x7beac0000",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.13.self_attn.v_proj.bias": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    256
+   ],
+   "stride": [
+    1
+   ],
+   "numel": 256,
+   "element_bytes": 2,
+   "storage_bytes": 512,
+   "storage_ptr": "0x7be18ee00",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.13.self_attn.o_proj.weight": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    1536,
+    1536
+   ],
+   "stride": [
+    1536,
+    1
+   ],
+   "numel": 2359296,
+   "element_bytes": 2,
+   "storage_bytes": 4718592,
+   "storage_ptr": "0x75ddc0000",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.13.mlp.gate_proj.weight": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    8960,
+    1536
+   ],
+   "stride": [
+    1536,
+    1
+   ],
+   "numel": 13762560,
+   "element_bytes": 2,
+   "storage_bytes": 27525120,
+   "storage_ptr": "0x75a940000",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.13.mlp.up_proj.weight": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    8960,
+    1536
+   ],
+   "stride": [
+    1536,
+    1
+   ],
+   "numel": 13762560,
+   "element_bytes": 2,
+   "storage_bytes": 27525120,
+   "storage_ptr": "0x75c380000",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.13.mlp.down_proj.weight": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    1536,
+    8960
+   ],
+   "stride": [
+    8960,
+    1
+   ],
+   "numel": 13762560,
+   "element_bytes": 2,
+   "storage_bytes": 27525120,
+   "storage_ptr": "0x758f00000",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.13.input_layernorm.weight": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    1536
+   ],
+   "stride": [
+    1
+   ],
+   "numel": 1536,
+   "element_bytes": 2,
+   "storage_bytes": 3072,
+   "storage_ptr": "0x7be18c800",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.13.post_attention_layernorm.weight": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    1536
+   ],
+   "stride": [
+    1
+   ],
+   "numel": 1536,
+   "element_bytes": 2,
+   "storage_bytes": 3072,
+   "storage_ptr": "0x7be18d400",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.14.self_attn.q_proj.weight": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    1536,
+    1536
+   ],
+   "stride": [
+    1536,
+    1
+   ],
+   "numel": 2359296,
+   "element_bytes": 2,
+   "storage_bytes": 4718592,
+   "storage_ptr": "0x763a00000",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.14.self_attn.q_proj.bias": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    1536
+   ],
+   "stride": [
+    1
+   ],
+   "numel": 1536,
+   "element_bytes": 2,
+   "storage_bytes": 3072,
+   "storage_ptr": "0x7be190a00",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.14.self_attn.k_proj.weight": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    256,
+    1536
+   ],
+   "stride": [
+    1536,
+    1
+   ],
+   "numel": 393216,
+   "element_bytes": 2,
+   "storage_bytes": 786432,
+   "storage_ptr": "0x7bec00000",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.14.self_attn.k_proj.bias": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    256
+   ],
+   "stride": [
+    1
+   ],
+   "numel": 256,
+   "element_bytes": 2,
+   "storage_bytes": 512,
+   "storage_ptr": "0x7be190800",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.14.self_attn.v_proj.weight": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    256,
+    1536
+   ],
+   "stride": [
+    1536,
+    1
+   ],
+   "numel": 393216,
+   "element_bytes": 2,
+   "storage_bytes": 786432,
+   "storage_ptr": "0x7becc0000",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.14.self_attn.v_proj.bias": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    256
+   ],
+   "stride": [
+    1
+   ],
+   "numel": 256,
+   "element_bytes": 2,
+   "storage_bytes": 512,
+   "storage_ptr": "0x7be191600",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.14.self_attn.o_proj.weight": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    1536,
+    1536
+   ],
+   "stride": [
+    1536,
+    1
+   ],
+   "numel": 2359296,
+   "element_bytes": 2,
+   "storage_bytes": 4718592,
+   "storage_ptr": "0x763580000",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.14.mlp.gate_proj.weight": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    8960,
+    1536
+   ],
+   "stride": [
+    1536,
+    1
+   ],
+   "numel": 13762560,
+   "element_bytes": 2,
+   "storage_bytes": 27525120,
+   "storage_ptr": "0x760100000",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.14.mlp.up_proj.weight": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    8960,
+    1536
+   ],
+   "stride": [
+    1536,
+    1
+   ],
+   "numel": 13762560,
+   "element_bytes": 2,
+   "storage_bytes": 27525120,
+   "storage_ptr": "0x761b40000",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.14.mlp.down_proj.weight": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    1536,
+    8960
+   ],
+   "stride": [
+    8960,
+    1
+   ],
+   "numel": 13762560,
+   "element_bytes": 2,
+   "storage_bytes": 27525120,
+   "storage_ptr": "0x75e6c0000",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.14.input_layernorm.weight": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    1536
+   ],
+   "stride": [
+    1
+   ],
+   "numel": 1536,
+   "element_bytes": 2,
+   "storage_bytes": 3072,
+   "storage_ptr": "0x7be18f000",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.14.post_attention_layernorm.weight": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    1536
+   ],
+   "stride": [
+    1
+   ],
+   "numel": 1536,
+   "element_bytes": 2,
+   "storage_bytes": 3072,
+   "storage_ptr": "0x7be18fc00",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.15.self_attn.q_proj.weight": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    1536,
+    1536
+   ],
+   "stride": [
+    1536,
+    1
+   ],
+   "numel": 2359296,
+   "element_bytes": 2,
+   "storage_bytes": 4718592,
+   "storage_ptr": "0x7691c0000",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.15.self_attn.q_proj.bias": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    1536
+   ],
+   "stride": [
+    1
+   ],
+   "numel": 1536,
+   "element_bytes": 2,
+   "storage_bytes": 3072,
+   "storage_ptr": "0x7be193200",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.15.self_attn.k_proj.weight": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    256,
+    1536
+   ],
+   "stride": [
+    1536,
+    1
+   ],
+   "numel": 393216,
+   "element_bytes": 2,
+   "storage_bytes": 786432,
+   "storage_ptr": "0x7bee00000",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.15.self_attn.k_proj.bias": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    256
+   ],
+   "stride": [
+    1
+   ],
+   "numel": 256,
+   "element_bytes": 2,
+   "storage_bytes": 512,
+   "storage_ptr": "0x7be193000",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.15.self_attn.v_proj.weight": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    256,
+    1536
+   ],
+   "stride": [
+    1536,
+    1
+   ],
+   "numel": 393216,
+   "element_bytes": 2,
+   "storage_bytes": 786432,
+   "storage_ptr": "0x7beec0000",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.15.self_attn.v_proj.bias": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    256
+   ],
+   "stride": [
+    1
+   ],
+   "numel": 256,
+   "element_bytes": 2,
+   "storage_bytes": 512,
+   "storage_ptr": "0x7be193e00",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.15.self_attn.o_proj.weight": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    1536,
+    1536
+   ],
+   "stride": [
+    1536,
+    1
+   ],
+   "numel": 2359296,
+   "element_bytes": 2,
+   "storage_bytes": 4718592,
+   "storage_ptr": "0x768d40000",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.15.mlp.gate_proj.weight": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    8960,
+    1536
+   ],
+   "stride": [
+    1536,
+    1
+   ],
+   "numel": 13762560,
+   "element_bytes": 2,
+   "storage_bytes": 27525120,
+   "storage_ptr": "0x7658c0000",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.15.mlp.up_proj.weight": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    8960,
+    1536
+   ],
+   "stride": [
+    1536,
+    1
+   ],
+   "numel": 13762560,
+   "element_bytes": 2,
+   "storage_bytes": 27525120,
+   "storage_ptr": "0x767300000",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.15.mlp.down_proj.weight": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    1536,
+    8960
+   ],
+   "stride": [
+    8960,
+    1
+   ],
+   "numel": 13762560,
+   "element_bytes": 2,
+   "storage_bytes": 27525120,
+   "storage_ptr": "0x763e80000",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.15.input_layernorm.weight": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    1536
+   ],
+   "stride": [
+    1
+   ],
+   "numel": 1536,
+   "element_bytes": 2,
+   "storage_bytes": 3072,
+   "storage_ptr": "0x7be191800",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.15.post_attention_layernorm.weight": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    1536
+   ],
+   "stride": [
+    1
+   ],
+   "numel": 1536,
+   "element_bytes": 2,
+   "storage_bytes": 3072,
+   "storage_ptr": "0x7be192400",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.16.self_attn.q_proj.weight": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    1536,
+    1536
+   ],
+   "stride": [
+    1536,
+    1
+   ],
+   "numel": 2359296,
+   "element_bytes": 2,
+   "storage_bytes": 4718592,
+   "storage_ptr": "0x76e980000",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.16.self_attn.q_proj.bias": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    1536
+   ],
+   "stride": [
+    1
+   ],
+   "numel": 1536,
+   "element_bytes": 2,
+   "storage_bytes": 3072,
+   "storage_ptr": "0x7be195a00",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.16.self_attn.k_proj.weight": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    256,
+    1536
+   ],
+   "stride": [
+    1536,
+    1
+   ],
+   "numel": 393216,
+   "element_bytes": 2,
+   "storage_bytes": 786432,
+   "storage_ptr": "0x7bf000000",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.16.self_attn.k_proj.bias": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    256
+   ],
+   "stride": [
+    1
+   ],
+   "numel": 256,
+   "element_bytes": 2,
+   "storage_bytes": 512,
+   "storage_ptr": "0x7be195800",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.16.self_attn.v_proj.weight": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    256,
+    1536
+   ],
+   "stride": [
+    1536,
+    1
+   ],
+   "numel": 393216,
+   "element_bytes": 2,
+   "storage_bytes": 786432,
+   "storage_ptr": "0x7bf0c0000",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.16.self_attn.v_proj.bias": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    256
+   ],
+   "stride": [
+    1
+   ],
+   "numel": 256,
+   "element_bytes": 2,
+   "storage_bytes": 512,
+   "storage_ptr": "0x7be196600",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.16.self_attn.o_proj.weight": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    1536,
+    1536
+   ],
+   "stride": [
+    1536,
+    1
+   ],
+   "numel": 2359296,
+   "element_bytes": 2,
+   "storage_bytes": 4718592,
+   "storage_ptr": "0x76e500000",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.16.mlp.gate_proj.weight": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    8960,
+    1536
+   ],
+   "stride": [
+    1536,
+    1
+   ],
+   "numel": 13762560,
+   "element_bytes": 2,
+   "storage_bytes": 27525120,
+   "storage_ptr": "0x76b080000",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.16.mlp.up_proj.weight": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    8960,
+    1536
+   ],
+   "stride": [
+    1536,
+    1
+   ],
+   "numel": 13762560,
+   "element_bytes": 2,
+   "storage_bytes": 27525120,
+   "storage_ptr": "0x76cac0000",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.16.mlp.down_proj.weight": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    1536,
+    8960
+   ],
+   "stride": [
+    8960,
+    1
+   ],
+   "numel": 13762560,
+   "element_bytes": 2,
+   "storage_bytes": 27525120,
+   "storage_ptr": "0x769640000",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.16.input_layernorm.weight": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    1536
+   ],
+   "stride": [
+    1
+   ],
+   "numel": 1536,
+   "element_bytes": 2,
+   "storage_bytes": 3072,
+   "storage_ptr": "0x7be194000",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.16.post_attention_layernorm.weight": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    1536
+   ],
+   "stride": [
+    1
+   ],
+   "numel": 1536,
+   "element_bytes": 2,
+   "storage_bytes": 3072,
+   "storage_ptr": "0x7be194c00",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.17.self_attn.q_proj.weight": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    1536,
+    1536
+   ],
+   "stride": [
+    1536,
+    1
+   ],
+   "numel": 2359296,
+   "element_bytes": 2,
+   "storage_bytes": 4718592,
+   "storage_ptr": "0x774140000",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.17.self_attn.q_proj.bias": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    1536
+   ],
+   "stride": [
+    1
+   ],
+   "numel": 1536,
+   "element_bytes": 2,
+   "storage_bytes": 3072,
+   "storage_ptr": "0x7be198200",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.17.self_attn.k_proj.weight": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    256,
+    1536
+   ],
+   "stride": [
+    1536,
+    1
+   ],
+   "numel": 393216,
+   "element_bytes": 2,
+   "storage_bytes": 786432,
+   "storage_ptr": "0x7bf200000",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.17.self_attn.k_proj.bias": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    256
+   ],
+   "stride": [
+    1
+   ],
+   "numel": 256,
+   "element_bytes": 2,
+   "storage_bytes": 512,
+   "storage_ptr": "0x7be198000",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.17.self_attn.v_proj.weight": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    256,
+    1536
+   ],
+   "stride": [
+    1536,
+    1
+   ],
+   "numel": 393216,
+   "element_bytes": 2,
+   "storage_bytes": 786432,
+   "storage_ptr": "0x7bf2c0000",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.17.self_attn.v_proj.bias": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    256
+   ],
+   "stride": [
+    1
+   ],
+   "numel": 256,
+   "element_bytes": 2,
+   "storage_bytes": 512,
+   "storage_ptr": "0x7be198e00",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.17.self_attn.o_proj.weight": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    1536,
+    1536
+   ],
+   "stride": [
+    1536,
+    1
+   ],
+   "numel": 2359296,
+   "element_bytes": 2,
+   "storage_bytes": 4718592,
+   "storage_ptr": "0x773cc0000",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.17.mlp.gate_proj.weight": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    8960,
+    1536
+   ],
+   "stride": [
+    1536,
+    1
+   ],
+   "numel": 13762560,
+   "element_bytes": 2,
+   "storage_bytes": 27525120,
+   "storage_ptr": "0x770840000",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.17.mlp.up_proj.weight": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    8960,
+    1536
+   ],
+   "stride": [
+    1536,
+    1
+   ],
+   "numel": 13762560,
+   "element_bytes": 2,
+   "storage_bytes": 27525120,
+   "storage_ptr": "0x772280000",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.17.mlp.down_proj.weight": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    1536,
+    8960
+   ],
+   "stride": [
+    8960,
+    1
+   ],
+   "numel": 13762560,
+   "element_bytes": 2,
+   "storage_bytes": 27525120,
+   "storage_ptr": "0x76ee00000",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.17.input_layernorm.weight": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    1536
+   ],
+   "stride": [
+    1
+   ],
+   "numel": 1536,
+   "element_bytes": 2,
+   "storage_bytes": 3072,
+   "storage_ptr": "0x7be196800",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.17.post_attention_layernorm.weight": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    1536
+   ],
+   "stride": [
+    1
+   ],
+   "numel": 1536,
+   "element_bytes": 2,
+   "storage_bytes": 3072,
+   "storage_ptr": "0x7be197400",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.18.self_attn.q_proj.weight": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    1536,
+    1536
+   ],
+   "stride": [
+    1536,
+    1
+   ],
+   "numel": 2359296,
+   "element_bytes": 2,
+   "storage_bytes": 4718592,
+   "storage_ptr": "0x779900000",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.18.self_attn.q_proj.bias": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    1536
+   ],
+   "stride": [
+    1
+   ],
+   "numel": 1536,
+   "element_bytes": 2,
+   "storage_bytes": 3072,
+   "storage_ptr": "0x7be19aa00",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.18.self_attn.k_proj.weight": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    256,
+    1536
+   ],
+   "stride": [
+    1536,
+    1
+   ],
+   "numel": 393216,
+   "element_bytes": 2,
+   "storage_bytes": 786432,
+   "storage_ptr": "0x7bf400000",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.18.self_attn.k_proj.bias": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    256
+   ],
+   "stride": [
+    1
+   ],
+   "numel": 256,
+   "element_bytes": 2,
+   "storage_bytes": 512,
+   "storage_ptr": "0x7be19a800",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.18.self_attn.v_proj.weight": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    256,
+    1536
+   ],
+   "stride": [
+    1536,
+    1
+   ],
+   "numel": 393216,
+   "element_bytes": 2,
+   "storage_bytes": 786432,
+   "storage_ptr": "0x7bf4c0000",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.18.self_attn.v_proj.bias": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    256
+   ],
+   "stride": [
+    1
+   ],
+   "numel": 256,
+   "element_bytes": 2,
+   "storage_bytes": 512,
+   "storage_ptr": "0x7be19b600",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.18.self_attn.o_proj.weight": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    1536,
+    1536
+   ],
+   "stride": [
+    1536,
+    1
+   ],
+   "numel": 2359296,
+   "element_bytes": 2,
+   "storage_bytes": 4718592,
+   "storage_ptr": "0x779480000",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.18.mlp.gate_proj.weight": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    8960,
+    1536
+   ],
+   "stride": [
+    1536,
+    1
+   ],
+   "numel": 13762560,
+   "element_bytes": 2,
+   "storage_bytes": 27525120,
+   "storage_ptr": "0x776000000",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.18.mlp.up_proj.weight": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    8960,
+    1536
+   ],
+   "stride": [
+    1536,
+    1
+   ],
+   "numel": 13762560,
+   "element_bytes": 2,
+   "storage_bytes": 27525120,
+   "storage_ptr": "0x777a40000",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.18.mlp.down_proj.weight": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    1536,
+    8960
+   ],
+   "stride": [
+    8960,
+    1
+   ],
+   "numel": 13762560,
+   "element_bytes": 2,
+   "storage_bytes": 27525120,
+   "storage_ptr": "0x7745c0000",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.18.input_layernorm.weight": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    1536
+   ],
+   "stride": [
+    1
+   ],
+   "numel": 1536,
+   "element_bytes": 2,
+   "storage_bytes": 3072,
+   "storage_ptr": "0x7be199000",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.18.post_attention_layernorm.weight": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    1536
+   ],
+   "stride": [
+    1
+   ],
+   "numel": 1536,
+   "element_bytes": 2,
+   "storage_bytes": 3072,
+   "storage_ptr": "0x7be199c00",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.19.self_attn.q_proj.weight": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    1536,
+    1536
+   ],
+   "stride": [
+    1536,
+    1
+   ],
+   "numel": 2359296,
+   "element_bytes": 2,
+   "storage_bytes": 4718592,
+   "storage_ptr": "0x77f0c0000",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.19.self_attn.q_proj.bias": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    1536
+   ],
+   "stride": [
+    1
+   ],
+   "numel": 1536,
+   "element_bytes": 2,
+   "storage_bytes": 3072,
+   "storage_ptr": "0x7be19d200",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.19.self_attn.k_proj.weight": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    256,
+    1536
+   ],
+   "stride": [
+    1536,
+    1
+   ],
+   "numel": 393216,
+   "element_bytes": 2,
+   "storage_bytes": 786432,
+   "storage_ptr": "0x7bf600000",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.19.self_attn.k_proj.bias": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    256
+   ],
+   "stride": [
+    1
+   ],
+   "numel": 256,
+   "element_bytes": 2,
+   "storage_bytes": 512,
+   "storage_ptr": "0x7be19d000",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.19.self_attn.v_proj.weight": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    256,
+    1536
+   ],
+   "stride": [
+    1536,
+    1
+   ],
+   "numel": 393216,
+   "element_bytes": 2,
+   "storage_bytes": 786432,
+   "storage_ptr": "0x7bf6c0000",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.19.self_attn.v_proj.bias": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    256
+   ],
+   "stride": [
+    1
+   ],
+   "numel": 256,
+   "element_bytes": 2,
+   "storage_bytes": 512,
+   "storage_ptr": "0x7be19de00",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.19.self_attn.o_proj.weight": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    1536,
+    1536
+   ],
+   "stride": [
+    1536,
+    1
+   ],
+   "numel": 2359296,
+   "element_bytes": 2,
+   "storage_bytes": 4718592,
+   "storage_ptr": "0x77ec40000",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.19.mlp.gate_proj.weight": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    8960,
+    1536
+   ],
+   "stride": [
+    1536,
+    1
+   ],
+   "numel": 13762560,
+   "element_bytes": 2,
+   "storage_bytes": 27525120,
+   "storage_ptr": "0x77b7c0000",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.19.mlp.up_proj.weight": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    8960,
+    1536
+   ],
+   "stride": [
+    1536,
+    1
+   ],
+   "numel": 13762560,
+   "element_bytes": 2,
+   "storage_bytes": 27525120,
+   "storage_ptr": "0x77d200000",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.19.mlp.down_proj.weight": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    1536,
+    8960
+   ],
+   "stride": [
+    8960,
+    1
+   ],
+   "numel": 13762560,
+   "element_bytes": 2,
+   "storage_bytes": 27525120,
+   "storage_ptr": "0x779d80000",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.19.input_layernorm.weight": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    1536
+   ],
+   "stride": [
+    1
+   ],
+   "numel": 1536,
+   "element_bytes": 2,
+   "storage_bytes": 3072,
+   "storage_ptr": "0x7be19b800",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.19.post_attention_layernorm.weight": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    1536
+   ],
+   "stride": [
+    1
+   ],
+   "numel": 1536,
+   "element_bytes": 2,
+   "storage_bytes": 3072,
+   "storage_ptr": "0x7be19c400",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.20.self_attn.q_proj.weight": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    1536,
+    1536
+   ],
+   "stride": [
+    1536,
+    1
+   ],
+   "numel": 2359296,
+   "element_bytes": 2,
+   "storage_bytes": 4718592,
+   "storage_ptr": "0x78a040000",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.20.self_attn.q_proj.bias": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    1536
+   ],
+   "stride": [
+    1
+   ],
+   "numel": 1536,
+   "element_bytes": 2,
+   "storage_bytes": 3072,
+   "storage_ptr": "0x7be1a2200",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.20.self_attn.k_proj.weight": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    256,
+    1536
+   ],
+   "stride": [
+    1536,
+    1
+   ],
+   "numel": 393216,
+   "element_bytes": 2,
+   "storage_bytes": 786432,
+   "storage_ptr": "0x7bfa00000",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.20.self_attn.k_proj.bias": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    256
+   ],
+   "stride": [
+    1
+   ],
+   "numel": 256,
+   "element_bytes": 2,
+   "storage_bytes": 512,
+   "storage_ptr": "0x7be1a2000",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.20.self_attn.v_proj.weight": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    256,
+    1536
+   ],
+   "stride": [
+    1536,
+    1
+   ],
+   "numel": 393216,
+   "element_bytes": 2,
+   "storage_bytes": 786432,
+   "storage_ptr": "0x7bfac0000",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.20.self_attn.v_proj.bias": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    256
+   ],
+   "stride": [
+    1
+   ],
+   "numel": 256,
+   "element_bytes": 2,
+   "storage_bytes": 512,
+   "storage_ptr": "0x7be1a2e00",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.20.self_attn.o_proj.weight": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    1536,
+    1536
+   ],
+   "stride": [
+    1536,
+    1
+   ],
+   "numel": 2359296,
+   "element_bytes": 2,
+   "storage_bytes": 4718592,
+   "storage_ptr": "0x789bc0000",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.20.mlp.gate_proj.weight": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    8960,
+    1536
+   ],
+   "stride": [
+    1536,
+    1
+   ],
+   "numel": 13762560,
+   "element_bytes": 2,
+   "storage_bytes": 27525120,
+   "storage_ptr": "0x786740000",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.20.mlp.up_proj.weight": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    8960,
+    1536
+   ],
+   "stride": [
+    1536,
+    1
+   ],
+   "numel": 13762560,
+   "element_bytes": 2,
+   "storage_bytes": 27525120,
+   "storage_ptr": "0x788180000",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.20.mlp.down_proj.weight": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    1536,
+    8960
+   ],
+   "stride": [
+    8960,
+    1
+   ],
+   "numel": 13762560,
+   "element_bytes": 2,
+   "storage_bytes": 27525120,
+   "storage_ptr": "0x784d00000",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.20.input_layernorm.weight": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    1536
+   ],
+   "stride": [
+    1
+   ],
+   "numel": 1536,
+   "element_bytes": 2,
+   "storage_bytes": 3072,
+   "storage_ptr": "0x7be1a0800",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.20.post_attention_layernorm.weight": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    1536
+   ],
+   "stride": [
+    1
+   ],
+   "numel": 1536,
+   "element_bytes": 2,
+   "storage_bytes": 3072,
+   "storage_ptr": "0x7be1a1400",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.21.self_attn.q_proj.weight": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    1536,
+    1536
+   ],
+   "stride": [
+    1536,
+    1
+   ],
+   "numel": 2359296,
+   "element_bytes": 2,
+   "storage_bytes": 4718592,
+   "storage_ptr": "0x78f800000",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.21.self_attn.q_proj.bias": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    1536
+   ],
+   "stride": [
+    1
+   ],
+   "numel": 1536,
+   "element_bytes": 2,
+   "storage_bytes": 3072,
+   "storage_ptr": "0x7be1a4a00",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.21.self_attn.k_proj.weight": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    256,
+    1536
+   ],
+   "stride": [
+    1536,
+    1
+   ],
+   "numel": 393216,
+   "element_bytes": 2,
+   "storage_bytes": 786432,
+   "storage_ptr": "0x7bfc00000",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.21.self_attn.k_proj.bias": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    256
+   ],
+   "stride": [
+    1
+   ],
+   "numel": 256,
+   "element_bytes": 2,
+   "storage_bytes": 512,
+   "storage_ptr": "0x7be1a4800",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.21.self_attn.v_proj.weight": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    256,
+    1536
+   ],
+   "stride": [
+    1536,
+    1
+   ],
+   "numel": 393216,
+   "element_bytes": 2,
+   "storage_bytes": 786432,
+   "storage_ptr": "0x7bfcc0000",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.21.self_attn.v_proj.bias": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    256
+   ],
+   "stride": [
+    1
+   ],
+   "numel": 256,
+   "element_bytes": 2,
+   "storage_bytes": 512,
+   "storage_ptr": "0x7be1a5600",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.21.self_attn.o_proj.weight": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    1536,
+    1536
+   ],
+   "stride": [
+    1536,
+    1
+   ],
+   "numel": 2359296,
+   "element_bytes": 2,
+   "storage_bytes": 4718592,
+   "storage_ptr": "0x78f380000",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.21.mlp.gate_proj.weight": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    8960,
+    1536
+   ],
+   "stride": [
+    1536,
+    1
+   ],
+   "numel": 13762560,
+   "element_bytes": 2,
+   "storage_bytes": 27525120,
+   "storage_ptr": "0x78bf00000",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.21.mlp.up_proj.weight": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    8960,
+    1536
+   ],
+   "stride": [
+    1536,
+    1
+   ],
+   "numel": 13762560,
+   "element_bytes": 2,
+   "storage_bytes": 27525120,
+   "storage_ptr": "0x78d940000",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.21.mlp.down_proj.weight": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    1536,
+    8960
+   ],
+   "stride": [
+    8960,
+    1
+   ],
+   "numel": 13762560,
+   "element_bytes": 2,
+   "storage_bytes": 27525120,
+   "storage_ptr": "0x78a4c0000",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.21.input_layernorm.weight": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    1536
+   ],
+   "stride": [
+    1
+   ],
+   "numel": 1536,
+   "element_bytes": 2,
+   "storage_bytes": 3072,
+   "storage_ptr": "0x7be1a3000",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.21.post_attention_layernorm.weight": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    1536
+   ],
+   "stride": [
+    1
+   ],
+   "numel": 1536,
+   "element_bytes": 2,
+   "storage_bytes": 3072,
+   "storage_ptr": "0x7be1a3c00",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.22.self_attn.q_proj.weight": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    1536,
+    1536
+   ],
+   "stride": [
+    1536,
+    1
+   ],
+   "numel": 2359296,
+   "element_bytes": 2,
+   "storage_bytes": 4718592,
+   "storage_ptr": "0x794fc0000",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.22.self_attn.q_proj.bias": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    1536
+   ],
+   "stride": [
+    1
+   ],
+   "numel": 1536,
+   "element_bytes": 2,
+   "storage_bytes": 3072,
+   "storage_ptr": "0x7be1a7200",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.22.self_attn.k_proj.weight": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    256,
+    1536
+   ],
+   "stride": [
+    1536,
+    1
+   ],
+   "numel": 393216,
+   "element_bytes": 2,
+   "storage_bytes": 786432,
+   "storage_ptr": "0x7bfe00000",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.22.self_attn.k_proj.bias": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    256
+   ],
+   "stride": [
+    1
+   ],
+   "numel": 256,
+   "element_bytes": 2,
+   "storage_bytes": 512,
+   "storage_ptr": "0x7be1a7000",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.22.self_attn.v_proj.weight": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    256,
+    1536
+   ],
+   "stride": [
+    1536,
+    1
+   ],
+   "numel": 393216,
+   "element_bytes": 2,
+   "storage_bytes": 786432,
+   "storage_ptr": "0x7bfec0000",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.22.self_attn.v_proj.bias": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    256
+   ],
+   "stride": [
+    1
+   ],
+   "numel": 256,
+   "element_bytes": 2,
+   "storage_bytes": 512,
+   "storage_ptr": "0x7be1a7e00",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.22.self_attn.o_proj.weight": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    1536,
+    1536
+   ],
+   "stride": [
+    1536,
+    1
+   ],
+   "numel": 2359296,
+   "element_bytes": 2,
+   "storage_bytes": 4718592,
+   "storage_ptr": "0x794b40000",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.22.mlp.gate_proj.weight": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    8960,
+    1536
+   ],
+   "stride": [
+    1536,
+    1
+   ],
+   "numel": 13762560,
+   "element_bytes": 2,
+   "storage_bytes": 27525120,
+   "storage_ptr": "0x7916c0000",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.22.mlp.up_proj.weight": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    8960,
+    1536
+   ],
+   "stride": [
+    1536,
+    1
+   ],
+   "numel": 13762560,
+   "element_bytes": 2,
+   "storage_bytes": 27525120,
+   "storage_ptr": "0x793100000",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.22.mlp.down_proj.weight": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    1536,
+    8960
+   ],
+   "stride": [
+    8960,
+    1
+   ],
+   "numel": 13762560,
+   "element_bytes": 2,
+   "storage_bytes": 27525120,
+   "storage_ptr": "0x78fc80000",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.22.input_layernorm.weight": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    1536
+   ],
+   "stride": [
+    1
+   ],
+   "numel": 1536,
+   "element_bytes": 2,
+   "storage_bytes": 3072,
+   "storage_ptr": "0x7be1a5800",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.22.post_attention_layernorm.weight": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    1536
+   ],
+   "stride": [
+    1
+   ],
+   "numel": 1536,
+   "element_bytes": 2,
+   "storage_bytes": 3072,
+   "storage_ptr": "0x7be1a6400",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.23.self_attn.q_proj.weight": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    1536,
+    1536
+   ],
+   "stride": [
+    1536,
+    1
+   ],
+   "numel": 2359296,
+   "element_bytes": 2,
+   "storage_bytes": 4718592,
+   "storage_ptr": "0x79a780000",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.23.self_attn.q_proj.bias": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    1536
+   ],
+   "stride": [
+    1
+   ],
+   "numel": 1536,
+   "element_bytes": 2,
+   "storage_bytes": 3072,
+   "storage_ptr": "0x7be1a9a00",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.23.self_attn.k_proj.weight": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    256,
+    1536
+   ],
+   "stride": [
+    1536,
+    1
+   ],
+   "numel": 393216,
+   "element_bytes": 2,
+   "storage_bytes": 786432,
+   "storage_ptr": "0x7c0000000",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.23.self_attn.k_proj.bias": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    256
+   ],
+   "stride": [
+    1
+   ],
+   "numel": 256,
+   "element_bytes": 2,
+   "storage_bytes": 512,
+   "storage_ptr": "0x7be1a9800",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.23.self_attn.v_proj.weight": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    256,
+    1536
+   ],
+   "stride": [
+    1536,
+    1
+   ],
+   "numel": 393216,
+   "element_bytes": 2,
+   "storage_bytes": 786432,
+   "storage_ptr": "0x7c00c0000",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.23.self_attn.v_proj.bias": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    256
+   ],
+   "stride": [
+    1
+   ],
+   "numel": 256,
+   "element_bytes": 2,
+   "storage_bytes": 512,
+   "storage_ptr": "0x7be1aa600",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.23.self_attn.o_proj.weight": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    1536,
+    1536
+   ],
+   "stride": [
+    1536,
+    1
+   ],
+   "numel": 2359296,
+   "element_bytes": 2,
+   "storage_bytes": 4718592,
+   "storage_ptr": "0x79a300000",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.23.mlp.gate_proj.weight": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    8960,
+    1536
+   ],
+   "stride": [
+    1536,
+    1
+   ],
+   "numel": 13762560,
+   "element_bytes": 2,
+   "storage_bytes": 27525120,
+   "storage_ptr": "0x796e80000",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.23.mlp.up_proj.weight": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    8960,
+    1536
+   ],
+   "stride": [
+    1536,
+    1
+   ],
+   "numel": 13762560,
+   "element_bytes": 2,
+   "storage_bytes": 27525120,
+   "storage_ptr": "0x7988c0000",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.23.mlp.down_proj.weight": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    1536,
+    8960
+   ],
+   "stride": [
+    8960,
+    1
+   ],
+   "numel": 13762560,
+   "element_bytes": 2,
+   "storage_bytes": 27525120,
+   "storage_ptr": "0x795440000",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.23.input_layernorm.weight": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    1536
+   ],
+   "stride": [
+    1
+   ],
+   "numel": 1536,
+   "element_bytes": 2,
+   "storage_bytes": 3072,
+   "storage_ptr": "0x7be1a8000",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.23.post_attention_layernorm.weight": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    1536
+   ],
+   "stride": [
+    1
+   ],
+   "numel": 1536,
+   "element_bytes": 2,
+   "storage_bytes": 3072,
+   "storage_ptr": "0x7be1a8c00",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.24.self_attn.q_proj.weight": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    1536,
+    1536
+   ],
+   "stride": [
+    1536,
+    1
+   ],
+   "numel": 2359296,
+   "element_bytes": 2,
+   "storage_bytes": 4718592,
+   "storage_ptr": "0x79ff40000",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.24.self_attn.q_proj.bias": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    1536
+   ],
+   "stride": [
+    1
+   ],
+   "numel": 1536,
+   "element_bytes": 2,
+   "storage_bytes": 3072,
+   "storage_ptr": "0x7be1ac200",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.24.self_attn.k_proj.weight": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    256,
+    1536
+   ],
+   "stride": [
+    1536,
+    1
+   ],
+   "numel": 393216,
+   "element_bytes": 2,
+   "storage_bytes": 786432,
+   "storage_ptr": "0x7c0200000",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.24.self_attn.k_proj.bias": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    256
+   ],
+   "stride": [
+    1
+   ],
+   "numel": 256,
+   "element_bytes": 2,
+   "storage_bytes": 512,
+   "storage_ptr": "0x7be1ac000",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.24.self_attn.v_proj.weight": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    256,
+    1536
+   ],
+   "stride": [
+    1536,
+    1
+   ],
+   "numel": 393216,
+   "element_bytes": 2,
+   "storage_bytes": 786432,
+   "storage_ptr": "0x7c02c0000",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.24.self_attn.v_proj.bias": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    256
+   ],
+   "stride": [
+    1
+   ],
+   "numel": 256,
+   "element_bytes": 2,
+   "storage_bytes": 512,
+   "storage_ptr": "0x7be1ace00",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.24.self_attn.o_proj.weight": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    1536,
+    1536
+   ],
+   "stride": [
+    1536,
+    1
+   ],
+   "numel": 2359296,
+   "element_bytes": 2,
+   "storage_bytes": 4718592,
+   "storage_ptr": "0x79fac0000",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.24.mlp.gate_proj.weight": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    8960,
+    1536
+   ],
+   "stride": [
+    1536,
+    1
+   ],
+   "numel": 13762560,
+   "element_bytes": 2,
+   "storage_bytes": 27525120,
+   "storage_ptr": "0x79c640000",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.24.mlp.up_proj.weight": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    8960,
+    1536
+   ],
+   "stride": [
+    1536,
+    1
+   ],
+   "numel": 13762560,
+   "element_bytes": 2,
+   "storage_bytes": 27525120,
+   "storage_ptr": "0x79e080000",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.24.mlp.down_proj.weight": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    1536,
+    8960
+   ],
+   "stride": [
+    8960,
+    1
+   ],
+   "numel": 13762560,
+   "element_bytes": 2,
+   "storage_bytes": 27525120,
+   "storage_ptr": "0x79ac00000",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.24.input_layernorm.weight": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    1536
+   ],
+   "stride": [
+    1
+   ],
+   "numel": 1536,
+   "element_bytes": 2,
+   "storage_bytes": 3072,
+   "storage_ptr": "0x7be1aa800",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.24.post_attention_layernorm.weight": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    1536
+   ],
+   "stride": [
+    1
+   ],
+   "numel": 1536,
+   "element_bytes": 2,
+   "storage_bytes": 3072,
+   "storage_ptr": "0x7be1ab400",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.25.self_attn.q_proj.weight": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    1536,
+    1536
+   ],
+   "stride": [
+    1536,
+    1
+   ],
+   "numel": 2359296,
+   "element_bytes": 2,
+   "storage_bytes": 4718592,
+   "storage_ptr": "0x7a5700000",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.25.self_attn.q_proj.bias": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    1536
+   ],
+   "stride": [
+    1
+   ],
+   "numel": 1536,
+   "element_bytes": 2,
+   "storage_bytes": 3072,
+   "storage_ptr": "0x7be1aea00",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.25.self_attn.k_proj.weight": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    256,
+    1536
+   ],
+   "stride": [
+    1536,
+    1
+   ],
+   "numel": 393216,
+   "element_bytes": 2,
+   "storage_bytes": 786432,
+   "storage_ptr": "0x7c0400000",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.25.self_attn.k_proj.bias": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    256
+   ],
+   "stride": [
+    1
+   ],
+   "numel": 256,
+   "element_bytes": 2,
+   "storage_bytes": 512,
+   "storage_ptr": "0x7be1ae800",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.25.self_attn.v_proj.weight": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    256,
+    1536
+   ],
+   "stride": [
+    1536,
+    1
+   ],
+   "numel": 393216,
+   "element_bytes": 2,
+   "storage_bytes": 786432,
+   "storage_ptr": "0x7c04c0000",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.25.self_attn.v_proj.bias": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    256
+   ],
+   "stride": [
+    1
+   ],
+   "numel": 256,
+   "element_bytes": 2,
+   "storage_bytes": 512,
+   "storage_ptr": "0x7be1af600",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.25.self_attn.o_proj.weight": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    1536,
+    1536
+   ],
+   "stride": [
+    1536,
+    1
+   ],
+   "numel": 2359296,
+   "element_bytes": 2,
+   "storage_bytes": 4718592,
+   "storage_ptr": "0x7a5280000",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.25.mlp.gate_proj.weight": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    8960,
+    1536
+   ],
+   "stride": [
+    1536,
+    1
+   ],
+   "numel": 13762560,
+   "element_bytes": 2,
+   "storage_bytes": 27525120,
+   "storage_ptr": "0x7a1e00000",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.25.mlp.up_proj.weight": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    8960,
+    1536
+   ],
+   "stride": [
+    1536,
+    1
+   ],
+   "numel": 13762560,
+   "element_bytes": 2,
+   "storage_bytes": 27525120,
+   "storage_ptr": "0x7a3840000",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.25.mlp.down_proj.weight": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    1536,
+    8960
+   ],
+   "stride": [
+    8960,
+    1
+   ],
+   "numel": 13762560,
+   "element_bytes": 2,
+   "storage_bytes": 27525120,
+   "storage_ptr": "0x7a03c0000",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.25.input_layernorm.weight": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    1536
+   ],
+   "stride": [
+    1
+   ],
+   "numel": 1536,
+   "element_bytes": 2,
+   "storage_bytes": 3072,
+   "storage_ptr": "0x7be1ad000",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.25.post_attention_layernorm.weight": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    1536
+   ],
+   "stride": [
+    1
+   ],
+   "numel": 1536,
+   "element_bytes": 2,
+   "storage_bytes": 3072,
+   "storage_ptr": "0x7be1adc00",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.26.self_attn.q_proj.weight": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    1536,
+    1536
+   ],
+   "stride": [
+    1536,
+    1
+   ],
+   "numel": 2359296,
+   "element_bytes": 2,
+   "storage_bytes": 4718592,
+   "storage_ptr": "0x7aaec0000",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.26.self_attn.q_proj.bias": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    1536
+   ],
+   "stride": [
+    1
+   ],
+   "numel": 1536,
+   "element_bytes": 2,
+   "storage_bytes": 3072,
+   "storage_ptr": "0x7be1b1200",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.26.self_attn.k_proj.weight": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    256,
+    1536
+   ],
+   "stride": [
+    1536,
+    1
+   ],
+   "numel": 393216,
+   "element_bytes": 2,
+   "storage_bytes": 786432,
+   "storage_ptr": "0x7c0600000",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.26.self_attn.k_proj.bias": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    256
+   ],
+   "stride": [
+    1
+   ],
+   "numel": 256,
+   "element_bytes": 2,
+   "storage_bytes": 512,
+   "storage_ptr": "0x7be1b1000",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.26.self_attn.v_proj.weight": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    256,
+    1536
+   ],
+   "stride": [
+    1536,
+    1
+   ],
+   "numel": 393216,
+   "element_bytes": 2,
+   "storage_bytes": 786432,
+   "storage_ptr": "0x7c06c0000",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.26.self_attn.v_proj.bias": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    256
+   ],
+   "stride": [
+    1
+   ],
+   "numel": 256,
+   "element_bytes": 2,
+   "storage_bytes": 512,
+   "storage_ptr": "0x7be1b1e00",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.26.self_attn.o_proj.weight": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    1536,
+    1536
+   ],
+   "stride": [
+    1536,
+    1
+   ],
+   "numel": 2359296,
+   "element_bytes": 2,
+   "storage_bytes": 4718592,
+   "storage_ptr": "0x7aaa40000",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.26.mlp.gate_proj.weight": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    8960,
+    1536
+   ],
+   "stride": [
+    1536,
+    1
+   ],
+   "numel": 13762560,
+   "element_bytes": 2,
+   "storage_bytes": 27525120,
+   "storage_ptr": "0x7a75c0000",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.26.mlp.up_proj.weight": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    8960,
+    1536
+   ],
+   "stride": [
+    1536,
+    1
+   ],
+   "numel": 13762560,
+   "element_bytes": 2,
+   "storage_bytes": 27525120,
+   "storage_ptr": "0x7a9000000",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.26.mlp.down_proj.weight": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    1536,
+    8960
+   ],
+   "stride": [
+    8960,
+    1
+   ],
+   "numel": 13762560,
+   "element_bytes": 2,
+   "storage_bytes": 27525120,
+   "storage_ptr": "0x7a5b80000",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.26.input_layernorm.weight": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    1536
+   ],
+   "stride": [
+    1
+   ],
+   "numel": 1536,
+   "element_bytes": 2,
+   "storage_bytes": 3072,
+   "storage_ptr": "0x7be1af800",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.26.post_attention_layernorm.weight": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    1536
+   ],
+   "stride": [
+    1
+   ],
+   "numel": 1536,
+   "element_bytes": 2,
+   "storage_bytes": 3072,
+   "storage_ptr": "0x7be1b0400",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.27.self_attn.q_proj.weight": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    1536,
+    1536
+   ],
+   "stride": [
+    1536,
+    1
+   ],
+   "numel": 2359296,
+   "element_bytes": 2,
+   "storage_bytes": 4718592,
+   "storage_ptr": "0x7b0680000",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.27.self_attn.q_proj.bias": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    1536
+   ],
+   "stride": [
+    1
+   ],
+   "numel": 1536,
+   "element_bytes": 2,
+   "storage_bytes": 3072,
+   "storage_ptr": "0x7be1b3a00",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.27.self_attn.k_proj.weight": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    256,
+    1536
+   ],
+   "stride": [
+    1536,
+    1
+   ],
+   "numel": 393216,
+   "element_bytes": 2,
+   "storage_bytes": 786432,
+   "storage_ptr": "0x7c0800000",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.27.self_attn.k_proj.bias": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    256
+   ],
+   "stride": [
+    1
+   ],
+   "numel": 256,
+   "element_bytes": 2,
+   "storage_bytes": 512,
+   "storage_ptr": "0x7be1b3800",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.27.self_attn.v_proj.weight": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    256,
+    1536
+   ],
+   "stride": [
+    1536,
+    1
+   ],
+   "numel": 393216,
+   "element_bytes": 2,
+   "storage_bytes": 786432,
+   "storage_ptr": "0x7c08c0000",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.27.self_attn.v_proj.bias": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    256
+   ],
+   "stride": [
+    1
+   ],
+   "numel": 256,
+   "element_bytes": 2,
+   "storage_bytes": 512,
+   "storage_ptr": "0x7be1b4600",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.27.self_attn.o_proj.weight": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    1536,
+    1536
+   ],
+   "stride": [
+    1536,
+    1
+   ],
+   "numel": 2359296,
+   "element_bytes": 2,
+   "storage_bytes": 4718592,
+   "storage_ptr": "0x7b0200000",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.27.mlp.gate_proj.weight": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    8960,
+    1536
+   ],
+   "stride": [
+    1536,
+    1
+   ],
+   "numel": 13762560,
+   "element_bytes": 2,
+   "storage_bytes": 27525120,
+   "storage_ptr": "0x7acd80000",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.27.mlp.up_proj.weight": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    8960,
+    1536
+   ],
+   "stride": [
+    1536,
+    1
+   ],
+   "numel": 13762560,
+   "element_bytes": 2,
+   "storage_bytes": 27525120,
+   "storage_ptr": "0x7ae7c0000",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.27.mlp.down_proj.weight": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    1536,
+    8960
+   ],
+   "stride": [
+    8960,
+    1
+   ],
+   "numel": 13762560,
+   "element_bytes": 2,
+   "storage_bytes": 27525120,
+   "storage_ptr": "0x7ab340000",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.27.input_layernorm.weight": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    1536
+   ],
+   "stride": [
+    1
+   ],
+   "numel": 1536,
+   "element_bytes": 2,
+   "storage_bytes": 3072,
+   "storage_ptr": "0x7be1b2000",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.layers.27.post_attention_layernorm.weight": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    1536
+   ],
+   "stride": [
+    1
+   ],
+   "numel": 1536,
+   "element_bytes": 2,
+   "storage_bytes": 3072,
+   "storage_ptr": "0x7be1b2c00",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "model.norm.weight": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    1536
+   ],
+   "stride": [
+    1
+   ],
+   "numel": 1536,
+   "element_bytes": 2,
+   "storage_bytes": 3072,
+   "storage_ptr": "0x7be1c6000",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  },
+  "lm_head.weight": {
+   "dtype": "torch.bfloat16",
+   "device": "cuda:0",
+   "shape": [
+    151936,
+    1536
+   ],
+   "stride": [
+    1536,
+    1
+   ],
+   "numel": 233373696,
+   "element_bytes": 2,
+   "storage_bytes": 466747392,
+   "storage_ptr": "0x705e00000",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  }
+ },
+ "buffers": {
+  "model.rotary_emb.inv_freq": {
+   "dtype": "torch.float32",
+   "device": "cuda:0",
+   "shape": [
+    64
+   ],
+   "stride": [
+    1
+   ],
+   "numel": 64,
+   "element_bytes": 4,
+   "storage_bytes": 256,
+   "storage_ptr": "0x7be1c6c00",
+   "contiguous": true,
+   "cuda_memory_type": 2,
+   "is_managed": 0,
+   "device_ordinal": 0
+  }
+ }
+}

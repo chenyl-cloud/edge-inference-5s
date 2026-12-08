@@ -1,0 +1,192 @@
+{
+  "check": "GPU cache-path evidence consistency",
+  "context_cap": 4096,
+  "measurements": {
+    "plain-01": {
+      "bf16": {
+        "input_sha256": "49cf32aff2c60d6782aa88dcb579d156bd879414c07c43eec61eb97989f47975",
+        "output_ids": [
+          18010,
+          13,
+          220,
+          785
+        ],
+        "layers": 28,
+        "parameters_checked": 339,
+        "buffers_checked": 1,
+        "prefill": {
+          "bytes": 117325824,
+          "components": {
+            "dense_or_residual": 117325824
+          },
+          "live_device_allocations": 56
+        },
+        "boundary": {
+          "bytes": 117440512,
+          "components": {
+            "dense_or_residual": 117440512
+          },
+          "live_device_allocations": 56
+        },
+        "peak_allocated_bytes": 3953079808,
+        "peak_reserved_bytes": 4068474880,
+        "nvidia_smi_samples": 22,
+        "device_sampled_peak_MiB": 4016,
+        "temperature_range_C": [
+          41,
+          49
+        ]
+      },
+      "hqq4": {
+        "input_sha256": "49cf32aff2c60d6782aa88dcb579d156bd879414c07c43eec61eb97989f47975",
+        "output_ids": [
+          18010,
+          13,
+          13,
+          279
+        ],
+        "layers": 28,
+        "parameters_checked": 339,
+        "buffers_checked": 1,
+        "prefill": {
+          "bytes": 32997888,
+          "components": {
+            "packed": 29331456,
+            "scale": 1833216,
+            "zero": 1833216
+          },
+          "live_device_allocations": 168
+        },
+        "boundary": {
+          "bytes": 33112576,
+          "components": {
+            "dense_or_residual": 114688,
+            "packed": 29331456,
+            "scale": 1833216,
+            "zero": 1833216
+          },
+          "live_device_allocations": 224
+        },
+        "peak_allocated_bytes": 3868403200,
+        "peak_reserved_bytes": 3978297344,
+        "nvidia_smi_samples": 30,
+        "device_sampled_peak_MiB": 3930,
+        "temperature_range_C": [
+          42,
+          51
+        ]
+      }
+    },
+    "trace-01": {
+      "bf16": {
+        "input_sha256": "49cf32aff2c60d6782aa88dcb579d156bd879414c07c43eec61eb97989f47975",
+        "output_ids": [
+          18010,
+          13,
+          220,
+          785
+        ],
+        "layers": 28,
+        "parameters_checked": 339,
+        "buffers_checked": 1,
+        "prefill": {
+          "bytes": 117325824,
+          "components": {
+            "dense_or_residual": 117325824
+          },
+          "live_device_allocations": 56
+        },
+        "boundary": {
+          "bytes": 117440512,
+          "components": {
+            "dense_or_residual": 117440512
+          },
+          "live_device_allocations": 56
+        },
+        "peak_allocated_bytes": 3953079808,
+        "peak_reserved_bytes": 4068474880,
+        "nvidia_smi_samples": 28,
+        "device_sampled_peak_MiB": 4016,
+        "temperature_range_C": [
+          45,
+          57
+        ],
+        "dispatch": {
+          "op_rows": 7868,
+          "regions": {
+            "model": 3416,
+            "attention": 4060,
+            "cache": 392
+          },
+          "selected_ops": {
+            "cache_cat": 280,
+            "attention": 140
+          },
+          "cuda_event_intervals": 280,
+          "observed_non_cuda_tensors": 0,
+          "is_nonzero_scalar_checks": {}
+        }
+      },
+      "hqq4": {
+        "input_sha256": "49cf32aff2c60d6782aa88dcb579d156bd879414c07c43eec61eb97989f47975",
+        "output_ids": [
+          18010,
+          13,
+          13,
+          279
+        ],
+        "layers": 28,
+        "parameters_checked": 339,
+        "buffers_checked": 1,
+        "prefill": {
+          "bytes": 32997888,
+          "components": {
+            "packed": 29331456,
+            "scale": 1833216,
+            "zero": 1833216
+          },
+          "live_device_allocations": 168
+        },
+        "boundary": {
+          "bytes": 33112576,
+          "components": {
+            "dense_or_residual": 114688,
+            "packed": 29331456,
+            "scale": 1833216,
+            "zero": 1833216
+          },
+          "live_device_allocations": 224
+        },
+        "peak_allocated_bytes": 3868403200,
+        "peak_reserved_bytes": 3978297344,
+        "nvidia_smi_samples": 37,
+        "device_sampled_peak_MiB": 3906,
+        "temperature_range_C": [
+          46,
+          53
+        ],
+        "dispatch": {
+          "op_rows": 31340,
+          "regions": {
+            "model": 3416,
+            "attention": 4060,
+            "cache": 616,
+            "quantize": 20784,
+            "dequantize": 2464
+          },
+          "selected_ops": {
+            "pack": 56,
+            "attention": 140,
+            "unpack": 224,
+            "cache_cat": 448
+          },
+          "cuda_event_intervals": 560,
+          "observed_non_cuda_tensors": 0,
+          "is_nonzero_scalar_checks": {
+            "quantize": 775
+          }
+        }
+      }
+    }
+  }
+}

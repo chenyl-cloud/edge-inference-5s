@@ -1,0 +1,1682 @@
+[
+ {
+  "phase": "prefill",
+  "layer": 0,
+  "region": "cache",
+  "cuda_event_ms": 0.20313599705696106
+ },
+ {
+  "phase": "prefill",
+  "layer": 0,
+  "region": "attention",
+  "cuda_event_ms": 172.34278869628906
+ },
+ {
+  "phase": "prefill",
+  "layer": 1,
+  "region": "cache",
+  "cuda_event_ms": 0.07612799853086472
+ },
+ {
+  "phase": "prefill",
+  "layer": 1,
+  "region": "attention",
+  "cuda_event_ms": 3.8368000984191895
+ },
+ {
+  "phase": "prefill",
+  "layer": 2,
+  "region": "cache",
+  "cuda_event_ms": 0.0764480009675026
+ },
+ {
+  "phase": "prefill",
+  "layer": 2,
+  "region": "attention",
+  "cuda_event_ms": 3.8348159790039062
+ },
+ {
+  "phase": "prefill",
+  "layer": 3,
+  "region": "cache",
+  "cuda_event_ms": 0.07606399804353714
+ },
+ {
+  "phase": "prefill",
+  "layer": 3,
+  "region": "attention",
+  "cuda_event_ms": 3.838304042816162
+ },
+ {
+  "phase": "prefill",
+  "layer": 4,
+  "region": "cache",
+  "cuda_event_ms": 0.07606399804353714
+ },
+ {
+  "phase": "prefill",
+  "layer": 4,
+  "region": "attention",
+  "cuda_event_ms": 3.8318400382995605
+ },
+ {
+  "phase": "prefill",
+  "layer": 5,
+  "region": "cache",
+  "cuda_event_ms": 0.05711999908089638
+ },
+ {
+  "phase": "prefill",
+  "layer": 5,
+  "region": "attention",
+  "cuda_event_ms": 3.7714240550994873
+ },
+ {
+  "phase": "prefill",
+  "layer": 6,
+  "region": "cache",
+  "cuda_event_ms": 0.05881600081920624
+ },
+ {
+  "phase": "prefill",
+  "layer": 6,
+  "region": "attention",
+  "cuda_event_ms": 3.764256000518799
+ },
+ {
+  "phase": "prefill",
+  "layer": 7,
+  "region": "cache",
+  "cuda_event_ms": 0.060736000537872314
+ },
+ {
+  "phase": "prefill",
+  "layer": 7,
+  "region": "attention",
+  "cuda_event_ms": 3.7674560546875
+ },
+ {
+  "phase": "prefill",
+  "layer": 8,
+  "region": "cache",
+  "cuda_event_ms": 0.05632000043988228
+ },
+ {
+  "phase": "prefill",
+  "layer": 8,
+  "region": "attention",
+  "cuda_event_ms": 3.7631680965423584
+ },
+ {
+  "phase": "prefill",
+  "layer": 9,
+  "region": "cache",
+  "cuda_event_ms": 0.05734400078654289
+ },
+ {
+  "phase": "prefill",
+  "layer": 9,
+  "region": "attention",
+  "cuda_event_ms": 3.775871992111206
+ },
+ {
+  "phase": "prefill",
+  "layer": 10,
+  "region": "cache",
+  "cuda_event_ms": 0.05955199897289276
+ },
+ {
+  "phase": "prefill",
+  "layer": 10,
+  "region": "attention",
+  "cuda_event_ms": 3.781696081161499
+ },
+ {
+  "phase": "prefill",
+  "layer": 11,
+  "region": "cache",
+  "cuda_event_ms": 0.056352000683546066
+ },
+ {
+  "phase": "prefill",
+  "layer": 11,
+  "region": "attention",
+  "cuda_event_ms": 3.790879964828491
+ },
+ {
+  "phase": "prefill",
+  "layer": 12,
+  "region": "cache",
+  "cuda_event_ms": 0.05728000029921532
+ },
+ {
+  "phase": "prefill",
+  "layer": 12,
+  "region": "attention",
+  "cuda_event_ms": 3.793440103530884
+ },
+ {
+  "phase": "prefill",
+  "layer": 13,
+  "region": "cache",
+  "cuda_event_ms": 0.06083200126886368
+ },
+ {
+  "phase": "prefill",
+  "layer": 13,
+  "region": "attention",
+  "cuda_event_ms": 3.7940480709075928
+ },
+ {
+  "phase": "prefill",
+  "layer": 14,
+  "region": "cache",
+  "cuda_event_ms": 0.060127999633550644
+ },
+ {
+  "phase": "prefill",
+  "layer": 14,
+  "region": "attention",
+  "cuda_event_ms": 3.777600049972534
+ },
+ {
+  "phase": "prefill",
+  "layer": 15,
+  "region": "cache",
+  "cuda_event_ms": 0.05737600103020668
+ },
+ {
+  "phase": "prefill",
+  "layer": 15,
+  "region": "attention",
+  "cuda_event_ms": 3.7744319438934326
+ },
+ {
+  "phase": "prefill",
+  "layer": 16,
+  "region": "cache",
+  "cuda_event_ms": 0.05740800127387047
+ },
+ {
+  "phase": "prefill",
+  "layer": 16,
+  "region": "attention",
+  "cuda_event_ms": 3.782304048538208
+ },
+ {
+  "phase": "prefill",
+  "layer": 17,
+  "region": "cache",
+  "cuda_event_ms": 0.056352000683546066
+ },
+ {
+  "phase": "prefill",
+  "layer": 17,
+  "region": "attention",
+  "cuda_event_ms": 3.7860159873962402
+ },
+ {
+  "phase": "prefill",
+  "layer": 18,
+  "region": "cache",
+  "cuda_event_ms": 0.061503998935222626
+ },
+ {
+  "phase": "prefill",
+  "layer": 18,
+  "region": "attention",
+  "cuda_event_ms": 3.7918078899383545
+ },
+ {
+  "phase": "prefill",
+  "layer": 19,
+  "region": "cache",
+  "cuda_event_ms": 0.05632000043988228
+ },
+ {
+  "phase": "prefill",
+  "layer": 19,
+  "region": "attention",
+  "cuda_event_ms": 3.7747199535369873
+ },
+ {
+  "phase": "prefill",
+  "layer": 20,
+  "region": "cache",
+  "cuda_event_ms": 0.060575999319553375
+ },
+ {
+  "phase": "prefill",
+  "layer": 20,
+  "region": "attention",
+  "cuda_event_ms": 3.7815680503845215
+ },
+ {
+  "phase": "prefill",
+  "layer": 21,
+  "region": "cache",
+  "cuda_event_ms": 0.05859199911355972
+ },
+ {
+  "phase": "prefill",
+  "layer": 21,
+  "region": "attention",
+  "cuda_event_ms": 3.7813119888305664
+ },
+ {
+  "phase": "prefill",
+  "layer": 22,
+  "region": "cache",
+  "cuda_event_ms": 0.056671999394893646
+ },
+ {
+  "phase": "prefill",
+  "layer": 22,
+  "region": "attention",
+  "cuda_event_ms": 3.7795839309692383
+ },
+ {
+  "phase": "prefill",
+  "layer": 23,
+  "region": "cache",
+  "cuda_event_ms": 0.057023998349905014
+ },
+ {
+  "phase": "prefill",
+  "layer": 23,
+  "region": "attention",
+  "cuda_event_ms": 3.783616065979004
+ },
+ {
+  "phase": "prefill",
+  "layer": 24,
+  "region": "cache",
+  "cuda_event_ms": 0.057472001761198044
+ },
+ {
+  "phase": "prefill",
+  "layer": 24,
+  "region": "attention",
+  "cuda_event_ms": 3.7816638946533203
+ },
+ {
+  "phase": "prefill",
+  "layer": 25,
+  "region": "cache",
+  "cuda_event_ms": 0.05711999908089638
+ },
+ {
+  "phase": "prefill",
+  "layer": 25,
+  "region": "attention",
+  "cuda_event_ms": 3.784320116043091
+ },
+ {
+  "phase": "prefill",
+  "layer": 26,
+  "region": "cache",
+  "cuda_event_ms": 0.057472001761198044
+ },
+ {
+  "phase": "prefill",
+  "layer": 26,
+  "region": "attention",
+  "cuda_event_ms": 3.784224033355713
+ },
+ {
+  "phase": "prefill",
+  "layer": 27,
+  "region": "cache",
+  "cuda_event_ms": 0.05740800127387047
+ },
+ {
+  "phase": "prefill",
+  "layer": 27,
+  "region": "attention",
+  "cuda_event_ms": 3.7817280292510986
+ },
+ {
+  "phase": "decode_1",
+  "layer": 0,
+  "region": "cache",
+  "cuda_event_ms": 0.2553919851779938
+ },
+ {
+  "phase": "decode_1",
+  "layer": 0,
+  "region": "attention",
+  "cuda_event_ms": 11.970208168029785
+ },
+ {
+  "phase": "decode_1",
+  "layer": 1,
+  "region": "cache",
+  "cuda_event_ms": 0.08051200211048126
+ },
+ {
+  "phase": "decode_1",
+  "layer": 1,
+  "region": "attention",
+  "cuda_event_ms": 1.0156160593032837
+ },
+ {
+  "phase": "decode_1",
+  "layer": 2,
+  "region": "cache",
+  "cuda_event_ms": 0.08553600311279297
+ },
+ {
+  "phase": "decode_1",
+  "layer": 2,
+  "region": "attention",
+  "cuda_event_ms": 0.921504020690918
+ },
+ {
+  "phase": "decode_1",
+  "layer": 3,
+  "region": "cache",
+  "cuda_event_ms": 0.0788159966468811
+ },
+ {
+  "phase": "decode_1",
+  "layer": 3,
+  "region": "attention",
+  "cuda_event_ms": 0.8421120047569275
+ },
+ {
+  "phase": "decode_1",
+  "layer": 4,
+  "region": "cache",
+  "cuda_event_ms": 0.07023999840021133
+ },
+ {
+  "phase": "decode_1",
+  "layer": 4,
+  "region": "attention",
+  "cuda_event_ms": 0.8368639945983887
+ },
+ {
+  "phase": "decode_1",
+  "layer": 5,
+  "region": "cache",
+  "cuda_event_ms": 0.06963200122117996
+ },
+ {
+  "phase": "decode_1",
+  "layer": 5,
+  "region": "attention",
+  "cuda_event_ms": 0.8307200074195862
+ },
+ {
+  "phase": "decode_1",
+  "layer": 6,
+  "region": "cache",
+  "cuda_event_ms": 0.08691199868917465
+ },
+ {
+  "phase": "decode_1",
+  "layer": 6,
+  "region": "attention",
+  "cuda_event_ms": 0.919871985912323
+ },
+ {
+  "phase": "decode_1",
+  "layer": 7,
+  "region": "cache",
+  "cuda_event_ms": 0.08367999643087387
+ },
+ {
+  "phase": "decode_1",
+  "layer": 7,
+  "region": "attention",
+  "cuda_event_ms": 0.9531199932098389
+ },
+ {
+  "phase": "decode_1",
+  "layer": 8,
+  "region": "cache",
+  "cuda_event_ms": 0.09673599898815155
+ },
+ {
+  "phase": "decode_1",
+  "layer": 8,
+  "region": "attention",
+  "cuda_event_ms": 0.8673279881477356
+ },
+ {
+  "phase": "decode_1",
+  "layer": 9,
+  "region": "cache",
+  "cuda_event_ms": 0.08755200356245041
+ },
+ {
+  "phase": "decode_1",
+  "layer": 9,
+  "region": "attention",
+  "cuda_event_ms": 0.9788479804992676
+ },
+ {
+  "phase": "decode_1",
+  "layer": 10,
+  "region": "cache",
+  "cuda_event_ms": 0.11798399686813354
+ },
+ {
+  "phase": "decode_1",
+  "layer": 10,
+  "region": "attention",
+  "cuda_event_ms": 1.0043200254440308
+ },
+ {
+  "phase": "decode_1",
+  "layer": 11,
+  "region": "cache",
+  "cuda_event_ms": 0.09273599833250046
+ },
+ {
+  "phase": "decode_1",
+  "layer": 11,
+  "region": "attention",
+  "cuda_event_ms": 0.891327977180481
+ },
+ {
+  "phase": "decode_1",
+  "layer": 12,
+  "region": "cache",
+  "cuda_event_ms": 0.0793600007891655
+ },
+ {
+  "phase": "decode_1",
+  "layer": 12,
+  "region": "attention",
+  "cuda_event_ms": 1.027232050895691
+ },
+ {
+  "phase": "decode_1",
+  "layer": 13,
+  "region": "cache",
+  "cuda_event_ms": 0.06563200056552887
+ },
+ {
+  "phase": "decode_1",
+  "layer": 13,
+  "region": "attention",
+  "cuda_event_ms": 0.9344000220298767
+ },
+ {
+  "phase": "decode_1",
+  "layer": 14,
+  "region": "cache",
+  "cuda_event_ms": 0.08687999844551086
+ },
+ {
+  "phase": "decode_1",
+  "layer": 14,
+  "region": "attention",
+  "cuda_event_ms": 0.9907839894294739
+ },
+ {
+  "phase": "decode_1",
+  "layer": 15,
+  "region": "cache",
+  "cuda_event_ms": 0.07503999769687653
+ },
+ {
+  "phase": "decode_1",
+  "layer": 15,
+  "region": "attention",
+  "cuda_event_ms": 0.8560960292816162
+ },
+ {
+  "phase": "decode_1",
+  "layer": 16,
+  "region": "cache",
+  "cuda_event_ms": 0.052671998739242554
+ },
+ {
+  "phase": "decode_1",
+  "layer": 16,
+  "region": "attention",
+  "cuda_event_ms": 0.935808002948761
+ },
+ {
+  "phase": "decode_1",
+  "layer": 17,
+  "region": "cache",
+  "cuda_event_ms": 0.07846400141716003
+ },
+ {
+  "phase": "decode_1",
+  "layer": 17,
+  "region": "attention",
+  "cuda_event_ms": 0.9195520281791687
+ },
+ {
+  "phase": "decode_1",
+  "layer": 18,
+  "region": "cache",
+  "cuda_event_ms": 0.0737600028514862
+ },
+ {
+  "phase": "decode_1",
+  "layer": 18,
+  "region": "attention",
+  "cuda_event_ms": 0.8160960078239441
+ },
+ {
+  "phase": "decode_1",
+  "layer": 19,
+  "region": "cache",
+  "cuda_event_ms": 0.07945600152015686
+ },
+ {
+  "phase": "decode_1",
+  "layer": 19,
+  "region": "attention",
+  "cuda_event_ms": 1.3316479921340942
+ },
+ {
+  "phase": "decode_1",
+  "layer": 20,
+  "region": "cache",
+  "cuda_event_ms": 0.07593599706888199
+ },
+ {
+  "phase": "decode_1",
+  "layer": 20,
+  "region": "attention",
+  "cuda_event_ms": 0.8995199799537659
+ },
+ {
+  "phase": "decode_1",
+  "layer": 21,
+  "region": "cache",
+  "cuda_event_ms": 0.09331200271844864
+ },
+ {
+  "phase": "decode_1",
+  "layer": 21,
+  "region": "attention",
+  "cuda_event_ms": 1.5809600353240967
+ },
+ {
+  "phase": "decode_1",
+  "layer": 22,
+  "region": "cache",
+  "cuda_event_ms": 0.13225600123405457
+ },
+ {
+  "phase": "decode_1",
+  "layer": 22,
+  "region": "attention",
+  "cuda_event_ms": 0.8748160004615784
+ },
+ {
+  "phase": "decode_1",
+  "layer": 23,
+  "region": "cache",
+  "cuda_event_ms": 0.07635200023651123
+ },
+ {
+  "phase": "decode_1",
+  "layer": 23,
+  "region": "attention",
+  "cuda_event_ms": 1.015712022781372
+ },
+ {
+  "phase": "decode_1",
+  "layer": 24,
+  "region": "cache",
+  "cuda_event_ms": 0.07491199672222137
+ },
+ {
+  "phase": "decode_1",
+  "layer": 24,
+  "region": "attention",
+  "cuda_event_ms": 0.8384000062942505
+ },
+ {
+  "phase": "decode_1",
+  "layer": 25,
+  "region": "cache",
+  "cuda_event_ms": 0.07119999825954437
+ },
+ {
+  "phase": "decode_1",
+  "layer": 25,
+  "region": "attention",
+  "cuda_event_ms": 0.810368001461029
+ },
+ {
+  "phase": "decode_1",
+  "layer": 26,
+  "region": "cache",
+  "cuda_event_ms": 0.08668799698352814
+ },
+ {
+  "phase": "decode_1",
+  "layer": 26,
+  "region": "attention",
+  "cuda_event_ms": 0.9417600035667419
+ },
+ {
+  "phase": "decode_1",
+  "layer": 27,
+  "region": "cache",
+  "cuda_event_ms": 0.07411199808120728
+ },
+ {
+  "phase": "decode_1",
+  "layer": 27,
+  "region": "attention",
+  "cuda_event_ms": 0.8560640215873718
+ },
+ {
+  "phase": "decode_2",
+  "layer": 0,
+  "region": "cache",
+  "cuda_event_ms": 0.478303998708725
+ },
+ {
+  "phase": "decode_2",
+  "layer": 0,
+  "region": "attention",
+  "cuda_event_ms": 1.6293760538101196
+ },
+ {
+  "phase": "decode_2",
+  "layer": 1,
+  "region": "cache",
+  "cuda_event_ms": 0.10208000242710114
+ },
+ {
+  "phase": "decode_2",
+  "layer": 1,
+  "region": "attention",
+  "cuda_event_ms": 0.9912959933280945
+ },
+ {
+  "phase": "decode_2",
+  "layer": 2,
+  "region": "cache",
+  "cuda_event_ms": 0.0772159993648529
+ },
+ {
+  "phase": "decode_2",
+  "layer": 2,
+  "region": "attention",
+  "cuda_event_ms": 0.9265919923782349
+ },
+ {
+  "phase": "decode_2",
+  "layer": 3,
+  "region": "cache",
+  "cuda_event_ms": 0.0828159973025322
+ },
+ {
+  "phase": "decode_2",
+  "layer": 3,
+  "region": "attention",
+  "cuda_event_ms": 1.0121920108795166
+ },
+ {
+  "phase": "decode_2",
+  "layer": 4,
+  "region": "cache",
+  "cuda_event_ms": 0.09971199929714203
+ },
+ {
+  "phase": "decode_2",
+  "layer": 4,
+  "region": "attention",
+  "cuda_event_ms": 0.900160014629364
+ },
+ {
+  "phase": "decode_2",
+  "layer": 5,
+  "region": "cache",
+  "cuda_event_ms": 0.09772799909114838
+ },
+ {
+  "phase": "decode_2",
+  "layer": 5,
+  "region": "attention",
+  "cuda_event_ms": 0.9264960289001465
+ },
+ {
+  "phase": "decode_2",
+  "layer": 6,
+  "region": "cache",
+  "cuda_event_ms": 0.11833599954843521
+ },
+ {
+  "phase": "decode_2",
+  "layer": 6,
+  "region": "attention",
+  "cuda_event_ms": 0.8977599740028381
+ },
+ {
+  "phase": "decode_2",
+  "layer": 7,
+  "region": "cache",
+  "cuda_event_ms": 0.08035200089216232
+ },
+ {
+  "phase": "decode_2",
+  "layer": 7,
+  "region": "attention",
+  "cuda_event_ms": 0.9243839979171753
+ },
+ {
+  "phase": "decode_2",
+  "layer": 8,
+  "region": "cache",
+  "cuda_event_ms": 0.07593599706888199
+ },
+ {
+  "phase": "decode_2",
+  "layer": 8,
+  "region": "attention",
+  "cuda_event_ms": 0.8959360122680664
+ },
+ {
+  "phase": "decode_2",
+  "layer": 9,
+  "region": "cache",
+  "cuda_event_ms": 0.07360000163316727
+ },
+ {
+  "phase": "decode_2",
+  "layer": 9,
+  "region": "attention",
+  "cuda_event_ms": 0.8427519798278809
+ },
+ {
+  "phase": "decode_2",
+  "layer": 10,
+  "region": "cache",
+  "cuda_event_ms": 0.2240000069141388
+ },
+ {
+  "phase": "decode_2",
+  "layer": 10,
+  "region": "attention",
+  "cuda_event_ms": 2.5563840866088867
+ },
+ {
+  "phase": "decode_2",
+  "layer": 11,
+  "region": "cache",
+  "cuda_event_ms": 0.09232000261545181
+ },
+ {
+  "phase": "decode_2",
+  "layer": 11,
+  "region": "attention",
+  "cuda_event_ms": 1.0176000595092773
+ },
+ {
+  "phase": "decode_2",
+  "layer": 12,
+  "region": "cache",
+  "cuda_event_ms": 0.07804799824953079
+ },
+ {
+  "phase": "decode_2",
+  "layer": 12,
+  "region": "attention",
+  "cuda_event_ms": 0.8384320139884949
+ },
+ {
+  "phase": "decode_2",
+  "layer": 13,
+  "region": "cache",
+  "cuda_event_ms": 0.08006399869918823
+ },
+ {
+  "phase": "decode_2",
+  "layer": 13,
+  "region": "attention",
+  "cuda_event_ms": 1.0370880365371704
+ },
+ {
+  "phase": "decode_2",
+  "layer": 14,
+  "region": "cache",
+  "cuda_event_ms": 0.07555200159549713
+ },
+ {
+  "phase": "decode_2",
+  "layer": 14,
+  "region": "attention",
+  "cuda_event_ms": 0.8885120153427124
+ },
+ {
+  "phase": "decode_2",
+  "layer": 15,
+  "region": "cache",
+  "cuda_event_ms": 0.07212799787521362
+ },
+ {
+  "phase": "decode_2",
+  "layer": 15,
+  "region": "attention",
+  "cuda_event_ms": 0.8728320002555847
+ },
+ {
+  "phase": "decode_2",
+  "layer": 16,
+  "region": "cache",
+  "cuda_event_ms": 0.05385600030422211
+ },
+ {
+  "phase": "decode_2",
+  "layer": 16,
+  "region": "attention",
+  "cuda_event_ms": 0.856544017791748
+ },
+ {
+  "phase": "decode_2",
+  "layer": 17,
+  "region": "cache",
+  "cuda_event_ms": 0.0904960036277771
+ },
+ {
+  "phase": "decode_2",
+  "layer": 17,
+  "region": "attention",
+  "cuda_event_ms": 0.8236479759216309
+ },
+ {
+  "phase": "decode_2",
+  "layer": 18,
+  "region": "cache",
+  "cuda_event_ms": 0.05711999908089638
+ },
+ {
+  "phase": "decode_2",
+  "layer": 18,
+  "region": "attention",
+  "cuda_event_ms": 1.0057920217514038
+ },
+ {
+  "phase": "decode_2",
+  "layer": 19,
+  "region": "cache",
+  "cuda_event_ms": 0.07494399696588516
+ },
+ {
+  "phase": "decode_2",
+  "layer": 19,
+  "region": "attention",
+  "cuda_event_ms": 0.9262080192565918
+ },
+ {
+  "phase": "decode_2",
+  "layer": 20,
+  "region": "cache",
+  "cuda_event_ms": 0.08883199840784073
+ },
+ {
+  "phase": "decode_2",
+  "layer": 20,
+  "region": "attention",
+  "cuda_event_ms": 0.8481600284576416
+ },
+ {
+  "phase": "decode_2",
+  "layer": 21,
+  "region": "cache",
+  "cuda_event_ms": 0.07868800312280655
+ },
+ {
+  "phase": "decode_2",
+  "layer": 21,
+  "region": "attention",
+  "cuda_event_ms": 0.9452800154685974
+ },
+ {
+  "phase": "decode_2",
+  "layer": 22,
+  "region": "cache",
+  "cuda_event_ms": 0.07468800246715546
+ },
+ {
+  "phase": "decode_2",
+  "layer": 22,
+  "region": "attention",
+  "cuda_event_ms": 0.850816011428833
+ },
+ {
+  "phase": "decode_2",
+  "layer": 23,
+  "region": "cache",
+  "cuda_event_ms": 0.07545600086450577
+ },
+ {
+  "phase": "decode_2",
+  "layer": 23,
+  "region": "attention",
+  "cuda_event_ms": 1.4021120071411133
+ },
+ {
+  "phase": "decode_2",
+  "layer": 24,
+  "region": "cache",
+  "cuda_event_ms": 0.07497599720954895
+ },
+ {
+  "phase": "decode_2",
+  "layer": 24,
+  "region": "attention",
+  "cuda_event_ms": 0.9499520063400269
+ },
+ {
+  "phase": "decode_2",
+  "layer": 25,
+  "region": "cache",
+  "cuda_event_ms": 0.08956799656152725
+ },
+ {
+  "phase": "decode_2",
+  "layer": 25,
+  "region": "attention",
+  "cuda_event_ms": 0.9481599926948547
+ },
+ {
+  "phase": "decode_2",
+  "layer": 26,
+  "region": "cache",
+  "cuda_event_ms": 0.07430399954319
+ },
+ {
+  "phase": "decode_2",
+  "layer": 26,
+  "region": "attention",
+  "cuda_event_ms": 1.0449600219726562
+ },
+ {
+  "phase": "decode_2",
+  "layer": 27,
+  "region": "cache",
+  "cuda_event_ms": 0.09216000139713287
+ },
+ {
+  "phase": "decode_2",
+  "layer": 27,
+  "region": "attention",
+  "cuda_event_ms": 0.8701120018959045
+ },
+ {
+  "phase": "decode_3",
+  "layer": 0,
+  "region": "cache",
+  "cuda_event_ms": 0.0772479996085167
+ },
+ {
+  "phase": "decode_3",
+  "layer": 0,
+  "region": "attention",
+  "cuda_event_ms": 1.0522880554199219
+ },
+ {
+  "phase": "decode_3",
+  "layer": 1,
+  "region": "cache",
+  "cuda_event_ms": 0.07135999947786331
+ },
+ {
+  "phase": "decode_3",
+  "layer": 1,
+  "region": "attention",
+  "cuda_event_ms": 0.8637120127677917
+ },
+ {
+  "phase": "decode_3",
+  "layer": 2,
+  "region": "cache",
+  "cuda_event_ms": 0.08972799777984619
+ },
+ {
+  "phase": "decode_3",
+  "layer": 2,
+  "region": "attention",
+  "cuda_event_ms": 1.111583948135376
+ },
+ {
+  "phase": "decode_3",
+  "layer": 3,
+  "region": "cache",
+  "cuda_event_ms": 0.09318400174379349
+ },
+ {
+  "phase": "decode_3",
+  "layer": 3,
+  "region": "attention",
+  "cuda_event_ms": 0.8898559808731079
+ },
+ {
+  "phase": "decode_3",
+  "layer": 4,
+  "region": "cache",
+  "cuda_event_ms": 0.06428799778223038
+ },
+ {
+  "phase": "decode_3",
+  "layer": 4,
+  "region": "attention",
+  "cuda_event_ms": 0.8880000114440918
+ },
+ {
+  "phase": "decode_3",
+  "layer": 5,
+  "region": "cache",
+  "cuda_event_ms": 0.07225599884986877
+ },
+ {
+  "phase": "decode_3",
+  "layer": 5,
+  "region": "attention",
+  "cuda_event_ms": 0.853056013584137
+ },
+ {
+  "phase": "decode_3",
+  "layer": 6,
+  "region": "cache",
+  "cuda_event_ms": 0.07091200351715088
+ },
+ {
+  "phase": "decode_3",
+  "layer": 6,
+  "region": "attention",
+  "cuda_event_ms": 0.902176022529602
+ },
+ {
+  "phase": "decode_3",
+  "layer": 7,
+  "region": "cache",
+  "cuda_event_ms": 0.06355199962854385
+ },
+ {
+  "phase": "decode_3",
+  "layer": 7,
+  "region": "attention",
+  "cuda_event_ms": 0.9442239999771118
+ },
+ {
+  "phase": "decode_3",
+  "layer": 8,
+  "region": "cache",
+  "cuda_event_ms": 0.07206399738788605
+ },
+ {
+  "phase": "decode_3",
+  "layer": 8,
+  "region": "attention",
+  "cuda_event_ms": 0.8428800106048584
+ },
+ {
+  "phase": "decode_3",
+  "layer": 9,
+  "region": "cache",
+  "cuda_event_ms": 0.0719359964132309
+ },
+ {
+  "phase": "decode_3",
+  "layer": 9,
+  "region": "attention",
+  "cuda_event_ms": 1.1374399662017822
+ },
+ {
+  "phase": "decode_3",
+  "layer": 10,
+  "region": "cache",
+  "cuda_event_ms": 0.07919999957084656
+ },
+ {
+  "phase": "decode_3",
+  "layer": 10,
+  "region": "attention",
+  "cuda_event_ms": 0.9170560240745544
+ },
+ {
+  "phase": "decode_3",
+  "layer": 11,
+  "region": "cache",
+  "cuda_event_ms": 0.09910400211811066
+ },
+ {
+  "phase": "decode_3",
+  "layer": 11,
+  "region": "attention",
+  "cuda_event_ms": 1.157312035560608
+ },
+ {
+  "phase": "decode_3",
+  "layer": 12,
+  "region": "cache",
+  "cuda_event_ms": 0.07878399640321732
+ },
+ {
+  "phase": "decode_3",
+  "layer": 12,
+  "region": "attention",
+  "cuda_event_ms": 0.9536640048027039
+ },
+ {
+  "phase": "decode_3",
+  "layer": 13,
+  "region": "cache",
+  "cuda_event_ms": 0.5174720287322998
+ },
+ {
+  "phase": "decode_3",
+  "layer": 13,
+  "region": "attention",
+  "cuda_event_ms": 1.5244159698486328
+ },
+ {
+  "phase": "decode_3",
+  "layer": 14,
+  "region": "cache",
+  "cuda_event_ms": 0.07993599772453308
+ },
+ {
+  "phase": "decode_3",
+  "layer": 14,
+  "region": "attention",
+  "cuda_event_ms": 0.9125440120697021
+ },
+ {
+  "phase": "decode_3",
+  "layer": 15,
+  "region": "cache",
+  "cuda_event_ms": 0.10963200032711029
+ },
+ {
+  "phase": "decode_3",
+  "layer": 15,
+  "region": "attention",
+  "cuda_event_ms": 0.8940479755401611
+ },
+ {
+  "phase": "decode_3",
+  "layer": 16,
+  "region": "cache",
+  "cuda_event_ms": 0.07475200295448303
+ },
+ {
+  "phase": "decode_3",
+  "layer": 16,
+  "region": "attention",
+  "cuda_event_ms": 0.9936000108718872
+ },
+ {
+  "phase": "decode_3",
+  "layer": 17,
+  "region": "cache",
+  "cuda_event_ms": 0.0851840004324913
+ },
+ {
+  "phase": "decode_3",
+  "layer": 17,
+  "region": "attention",
+  "cuda_event_ms": 0.9932799935340881
+ },
+ {
+  "phase": "decode_3",
+  "layer": 18,
+  "region": "cache",
+  "cuda_event_ms": 0.09596800059080124
+ },
+ {
+  "phase": "decode_3",
+  "layer": 18,
+  "region": "attention",
+  "cuda_event_ms": 0.8699520230293274
+ },
+ {
+  "phase": "decode_3",
+  "layer": 19,
+  "region": "cache",
+  "cuda_event_ms": 0.07568000257015228
+ },
+ {
+  "phase": "decode_3",
+  "layer": 19,
+  "region": "attention",
+  "cuda_event_ms": 1.0171200037002563
+ },
+ {
+  "phase": "decode_3",
+  "layer": 20,
+  "region": "cache",
+  "cuda_event_ms": 0.07081600278615952
+ },
+ {
+  "phase": "decode_3",
+  "layer": 20,
+  "region": "attention",
+  "cuda_event_ms": 0.9142079949378967
+ },
+ {
+  "phase": "decode_3",
+  "layer": 21,
+  "region": "cache",
+  "cuda_event_ms": 0.0727040022611618
+ },
+ {
+  "phase": "decode_3",
+  "layer": 21,
+  "region": "attention",
+  "cuda_event_ms": 0.8398399949073792
+ },
+ {
+  "phase": "decode_3",
+  "layer": 22,
+  "region": "cache",
+  "cuda_event_ms": 0.07596799731254578
+ },
+ {
+  "phase": "decode_3",
+  "layer": 22,
+  "region": "attention",
+  "cuda_event_ms": 0.9754559993743896
+ },
+ {
+  "phase": "decode_3",
+  "layer": 23,
+  "region": "cache",
+  "cuda_event_ms": 0.0798719972372055
+ },
+ {
+  "phase": "decode_3",
+  "layer": 23,
+  "region": "attention",
+  "cuda_event_ms": 1.1987839937210083
+ },
+ {
+  "phase": "decode_3",
+  "layer": 24,
+  "region": "cache",
+  "cuda_event_ms": 0.07407999783754349
+ },
+ {
+  "phase": "decode_3",
+  "layer": 24,
+  "region": "attention",
+  "cuda_event_ms": 0.8608319759368896
+ },
+ {
+  "phase": "decode_3",
+  "layer": 25,
+  "region": "cache",
+  "cuda_event_ms": 0.09436800330877304
+ },
+ {
+  "phase": "decode_3",
+  "layer": 25,
+  "region": "attention",
+  "cuda_event_ms": 1.2419840097427368
+ },
+ {
+  "phase": "decode_3",
+  "layer": 26,
+  "region": "cache",
+  "cuda_event_ms": 0.09171199798583984
+ },
+ {
+  "phase": "decode_3",
+  "layer": 26,
+  "region": "attention",
+  "cuda_event_ms": 0.9461119771003723
+ },
+ {
+  "phase": "decode_3",
+  "layer": 27,
+  "region": "cache",
+  "cuda_event_ms": 0.07360000163316727
+ },
+ {
+  "phase": "decode_3",
+  "layer": 27,
+  "region": "attention",
+  "cuda_event_ms": 0.8699520230293274
+ },
+ {
+  "phase": "boundary",
+  "layer": 0,
+  "region": "cache",
+  "cuda_event_ms": 0.07929600030183792
+ },
+ {
+  "phase": "boundary",
+  "layer": 0,
+  "region": "attention",
+  "cuda_event_ms": 1.1084480285644531
+ },
+ {
+  "phase": "boundary",
+  "layer": 1,
+  "region": "cache",
+  "cuda_event_ms": 0.07491199672222137
+ },
+ {
+  "phase": "boundary",
+  "layer": 1,
+  "region": "attention",
+  "cuda_event_ms": 0.8979840278625488
+ },
+ {
+  "phase": "boundary",
+  "layer": 2,
+  "region": "cache",
+  "cuda_event_ms": 0.09532800316810608
+ },
+ {
+  "phase": "boundary",
+  "layer": 2,
+  "region": "attention",
+  "cuda_event_ms": 0.927232027053833
+ },
+ {
+  "phase": "boundary",
+  "layer": 3,
+  "region": "cache",
+  "cuda_event_ms": 0.0724480003118515
+ },
+ {
+  "phase": "boundary",
+  "layer": 3,
+  "region": "attention",
+  "cuda_event_ms": 1.0097919702529907
+ },
+ {
+  "phase": "boundary",
+  "layer": 4,
+  "region": "cache",
+  "cuda_event_ms": 0.04825599864125252
+ },
+ {
+  "phase": "boundary",
+  "layer": 4,
+  "region": "attention",
+  "cuda_event_ms": 0.8515840172767639
+ },
+ {
+  "phase": "boundary",
+  "layer": 5,
+  "region": "cache",
+  "cuda_event_ms": 0.10486400127410889
+ },
+ {
+  "phase": "boundary",
+  "layer": 5,
+  "region": "attention",
+  "cuda_event_ms": 1.1513279676437378
+ },
+ {
+  "phase": "boundary",
+  "layer": 6,
+  "region": "cache",
+  "cuda_event_ms": 0.11187200248241425
+ },
+ {
+  "phase": "boundary",
+  "layer": 6,
+  "region": "attention",
+  "cuda_event_ms": 0.9182080030441284
+ },
+ {
+  "phase": "boundary",
+  "layer": 7,
+  "region": "cache",
+  "cuda_event_ms": 0.07593599706888199
+ },
+ {
+  "phase": "boundary",
+  "layer": 7,
+  "region": "attention",
+  "cuda_event_ms": 1.1409599781036377
+ },
+ {
+  "phase": "boundary",
+  "layer": 8,
+  "region": "cache",
+  "cuda_event_ms": 0.07516799867153168
+ },
+ {
+  "phase": "boundary",
+  "layer": 8,
+  "region": "attention",
+  "cuda_event_ms": 0.9427199959754944
+ },
+ {
+  "phase": "boundary",
+  "layer": 9,
+  "region": "cache",
+  "cuda_event_ms": 0.11273600161075592
+ },
+ {
+  "phase": "boundary",
+  "layer": 9,
+  "region": "attention",
+  "cuda_event_ms": 0.9749760031700134
+ },
+ {
+  "phase": "boundary",
+  "layer": 10,
+  "region": "cache",
+  "cuda_event_ms": 0.07036799937486649
+ },
+ {
+  "phase": "boundary",
+  "layer": 10,
+  "region": "attention",
+  "cuda_event_ms": 0.9198399782180786
+ },
+ {
+  "phase": "boundary",
+  "layer": 11,
+  "region": "cache",
+  "cuda_event_ms": 0.09190399944782257
+ },
+ {
+  "phase": "boundary",
+  "layer": 11,
+  "region": "attention",
+  "cuda_event_ms": 0.8542079925537109
+ },
+ {
+  "phase": "boundary",
+  "layer": 12,
+  "region": "cache",
+  "cuda_event_ms": 0.0796160027384758
+ },
+ {
+  "phase": "boundary",
+  "layer": 12,
+  "region": "attention",
+  "cuda_event_ms": 0.8797439932823181
+ },
+ {
+  "phase": "boundary",
+  "layer": 13,
+  "region": "cache",
+  "cuda_event_ms": 0.07241600006818771
+ },
+ {
+  "phase": "boundary",
+  "layer": 13,
+  "region": "attention",
+  "cuda_event_ms": 0.830784022808075
+ },
+ {
+  "phase": "boundary",
+  "layer": 14,
+  "region": "cache",
+  "cuda_event_ms": 0.07088000327348709
+ },
+ {
+  "phase": "boundary",
+  "layer": 14,
+  "region": "attention",
+  "cuda_event_ms": 0.9074239730834961
+ },
+ {
+  "phase": "boundary",
+  "layer": 15,
+  "region": "cache",
+  "cuda_event_ms": 0.0764160007238388
+ },
+ {
+  "phase": "boundary",
+  "layer": 15,
+  "region": "attention",
+  "cuda_event_ms": 0.9178239703178406
+ },
+ {
+  "phase": "boundary",
+  "layer": 16,
+  "region": "cache",
+  "cuda_event_ms": 0.08755200356245041
+ },
+ {
+  "phase": "boundary",
+  "layer": 16,
+  "region": "attention",
+  "cuda_event_ms": 0.8560960292816162
+ },
+ {
+  "phase": "boundary",
+  "layer": 17,
+  "region": "cache",
+  "cuda_event_ms": 0.09478399902582169
+ },
+ {
+  "phase": "boundary",
+  "layer": 17,
+  "region": "attention",
+  "cuda_event_ms": 1.0143040418624878
+ },
+ {
+  "phase": "boundary",
+  "layer": 18,
+  "region": "cache",
+  "cuda_event_ms": 0.0756480023264885
+ },
+ {
+  "phase": "boundary",
+  "layer": 18,
+  "region": "attention",
+  "cuda_event_ms": 0.8983039855957031
+ },
+ {
+  "phase": "boundary",
+  "layer": 19,
+  "region": "cache",
+  "cuda_event_ms": 0.08012799918651581
+ },
+ {
+  "phase": "boundary",
+  "layer": 19,
+  "region": "attention",
+  "cuda_event_ms": 1.0394560098648071
+ },
+ {
+  "phase": "boundary",
+  "layer": 20,
+  "region": "cache",
+  "cuda_event_ms": 0.10870400071144104
+ },
+ {
+  "phase": "boundary",
+  "layer": 20,
+  "region": "attention",
+  "cuda_event_ms": 0.9234880208969116
+ },
+ {
+  "phase": "boundary",
+  "layer": 21,
+  "region": "cache",
+  "cuda_event_ms": 0.104032002389431
+ },
+ {
+  "phase": "boundary",
+  "layer": 21,
+  "region": "attention",
+  "cuda_event_ms": 1.0347199440002441
+ },
+ {
+  "phase": "boundary",
+  "layer": 22,
+  "region": "cache",
+  "cuda_event_ms": 0.07513599842786789
+ },
+ {
+  "phase": "boundary",
+  "layer": 22,
+  "region": "attention",
+  "cuda_event_ms": 0.9040960073471069
+ },
+ {
+  "phase": "boundary",
+  "layer": 23,
+  "region": "cache",
+  "cuda_event_ms": 0.0753600001335144
+ },
+ {
+  "phase": "boundary",
+  "layer": 23,
+  "region": "attention",
+  "cuda_event_ms": 0.8616960048675537
+ },
+ {
+  "phase": "boundary",
+  "layer": 24,
+  "region": "cache",
+  "cuda_event_ms": 0.10745599865913391
+ },
+ {
+  "phase": "boundary",
+  "layer": 24,
+  "region": "attention",
+  "cuda_event_ms": 0.9349759817123413
+ },
+ {
+  "phase": "boundary",
+  "layer": 25,
+  "region": "cache",
+  "cuda_event_ms": 0.07203199714422226
+ },
+ {
+  "phase": "boundary",
+  "layer": 25,
+  "region": "attention",
+  "cuda_event_ms": 0.8900480270385742
+ },
+ {
+  "phase": "boundary",
+  "layer": 26,
+  "region": "cache",
+  "cuda_event_ms": 0.07833600044250488
+ },
+ {
+  "phase": "boundary",
+  "layer": 26,
+  "region": "attention",
+  "cuda_event_ms": 1.220352053642273
+ },
+ {
+  "phase": "boundary",
+  "layer": 27,
+  "region": "cache",
+  "cuda_event_ms": 0.07548800110816956
+ },
+ {
+  "phase": "boundary",
+  "layer": 27,
+  "region": "attention",
+  "cuda_event_ms": 0.9060479998588562
+ }
+]

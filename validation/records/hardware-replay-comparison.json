@@ -1,0 +1,152 @@
+{
+  "plain-01": {
+    "bf16": {
+      "input_sha256_match": true,
+      "output_ids_match": true,
+      "output_ids": [
+        18010,
+        13,
+        220,
+        785
+      ],
+      "prefill_cache_exact_match": true,
+      "boundary_cache_exact_match": true,
+      "boundary_bytes": 117440512,
+      "replay_bad_cuda": 0,
+      "peak_allocated_sealed_bytes": 3953079808,
+      "peak_allocated_replay_bytes": 3953079808,
+      "peak_allocated_exact_match": true,
+      "peak_reserved_sealed_bytes": 4068474880,
+      "peak_reserved_replay_bytes": 4068474880,
+      "peak_reserved_exact_match": true,
+      "replay_step_wall_ms": {
+        "prefill": 810.702,
+        "decode_1": 92.864,
+        "decode_2": 17.584,
+        "decode_3": 17.244,
+        "boundary": 16.98
+      }
+    },
+    "hqq4": {
+      "input_sha256_match": true,
+      "output_ids_match": true,
+      "output_ids": [
+        18010,
+        13,
+        13,
+        279
+      ],
+      "prefill_cache_exact_match": true,
+      "boundary_cache_exact_match": true,
+      "boundary_bytes": 33112576,
+      "replay_bad_cuda": 0,
+      "peak_allocated_sealed_bytes": 3868403200,
+      "peak_allocated_replay_bytes": 3868403200,
+      "peak_allocated_exact_match": true,
+      "peak_reserved_sealed_bytes": 3978297344,
+      "peak_reserved_replay_bytes": 3978297344,
+      "peak_reserved_exact_match": true,
+      "replay_step_wall_ms": {
+        "prefill": 1306.459,
+        "decode_1": 116.007,
+        "decode_2": 21.026,
+        "decode_3": 23.258,
+        "boundary": 20.704
+      }
+    }
+  },
+  "trace-01": {
+    "bf16": {
+      "input_sha256_match": true,
+      "output_ids_match": true,
+      "output_ids": [
+        18010,
+        13,
+        220,
+        785
+      ],
+      "prefill_cache_exact_match": true,
+      "boundary_cache_exact_match": true,
+      "boundary_bytes": 117440512,
+      "replay_bad_cuda": 0,
+      "peak_allocated_sealed_bytes": 3953079808,
+      "peak_allocated_replay_bytes": 3953079808,
+      "peak_allocated_exact_match": true,
+      "peak_reserved_sealed_bytes": 4068474880,
+      "peak_reserved_replay_bytes": 4068474880,
+      "peak_reserved_exact_match": true,
+      "replay_step_wall_ms": {
+        "prefill": 843.212,
+        "decode_1": 123.596,
+        "decode_2": 52.57,
+        "decode_3": 51.298,
+        "boundary": 50.319
+      },
+      "dispatch_sealed": {
+        "rows": 7868,
+        "non_cuda": 0,
+        "sdpa": 140,
+        "pack": 0,
+        "unpack": 0,
+        "is_nonzero": 0
+      },
+      "dispatch_replay": {
+        "rows": 7868,
+        "non_cuda": 0,
+        "sdpa": 140,
+        "pack": 0,
+        "unpack": 0,
+        "is_nonzero": 0
+      },
+      "dispatch_core_match": true,
+      "cuda_events_count_match": true,
+      "cuda_events_all_positive": true
+    },
+    "hqq4": {
+      "input_sha256_match": true,
+      "output_ids_match": true,
+      "output_ids": [
+        18010,
+        13,
+        13,
+        279
+      ],
+      "prefill_cache_exact_match": true,
+      "boundary_cache_exact_match": true,
+      "boundary_bytes": 33112576,
+      "replay_bad_cuda": 0,
+      "peak_allocated_sealed_bytes": 3868403200,
+      "peak_allocated_replay_bytes": 3868403200,
+      "peak_allocated_exact_match": true,
+      "peak_reserved_sealed_bytes": 3978297344,
+      "peak_reserved_replay_bytes": 3978297344,
+      "peak_reserved_exact_match": true,
+      "replay_step_wall_ms": {
+        "prefill": 1660.752,
+        "decode_1": 134.095,
+        "decode_2": 85.988,
+        "decode_3": 81.725,
+        "boundary": 87.738
+      },
+      "dispatch_sealed": {
+        "rows": 31340,
+        "non_cuda": 0,
+        "sdpa": 140,
+        "pack": 56,
+        "unpack": 224,
+        "is_nonzero": 775
+      },
+      "dispatch_replay": {
+        "rows": 31340,
+        "non_cuda": 0,
+        "sdpa": 140,
+        "pack": 56,
+        "unpack": 224,
+        "is_nonzero": 775
+      },
+      "dispatch_core_match": true,
+      "cuda_events_count_match": true,
+      "cuda_events_all_positive": true
+    }
+  }
+}

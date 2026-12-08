@@ -1,0 +1,1014 @@
+{
+  "model_and_backend": {
+    "model_dir": ".cache/model",
+    "model_files": {
+      "README.md": {
+        "exists": true,
+        "bytes": 15994,
+        "bytes_match": true,
+        "sha256_match_sources": true,
+        "sha256_match_config": true
+      },
+      "LICENSE": {
+        "exists": true,
+        "bytes": 1064,
+        "bytes_match": true,
+        "sha256_match_sources": true,
+        "sha256_match_config": true
+      },
+      "config.json": {
+        "exists": true,
+        "bytes": 679,
+        "bytes_match": true,
+        "sha256_match_sources": true,
+        "sha256_match_config": true
+      },
+      "generation_config.json": {
+        "exists": true,
+        "bytes": 181,
+        "bytes_match": true,
+        "sha256_match_sources": true,
+        "sha256_match_config": true
+      },
+      "tokenizer.json": {
+        "exists": true,
+        "bytes": 7031660,
+        "bytes_match": true,
+        "sha256_match_sources": true,
+        "sha256_match_config": true
+      },
+      "tokenizer_config.json": {
+        "exists": true,
+        "bytes": 3071,
+        "bytes_match": true,
+        "sha256_match_sources": true,
+        "sha256_match_config": true
+      },
+      "model.safetensors": {
+        "exists": true,
+        "bytes": 3554214621,
+        "bytes_match": true,
+        "sha256_match_sources": true,
+        "sha256_match_config": true
+      }
+    },
+    "backend_sources": {
+      "transformers": {
+        "transformers/cache_utils.py": {
+          "path": "site-packages/transformers/cache_utils.py",
+          "sha256_match": true
+        },
+        "transformers/models/qwen2/modeling_qwen2.py": {
+          "path": "site-packages/transformers/models/qwen2/modeling_qwen2.py",
+          "sha256_match": true
+        },
+        "transformers/integrations/sdpa_attention.py": {
+          "path": "site-packages/transformers/integrations/sdpa_attention.py",
+          "sha256_match": true
+        }
+      },
+      "hqq": {
+        "hqq/core/quantize.py": {
+          "path": "site-packages/hqq/core/quantize.py",
+          "sha256_match": true
+        },
+        "hqq/core/optimize.py": {
+          "path": "site-packages/hqq/core/optimize.py",
+          "sha256_match": true
+        },
+        "hqq/core/bitpack.py": {
+          "path": "site-packages/hqq/core/bitpack.py",
+          "sha256_match": true
+        }
+      },
+      "torch": {
+        "torch/version.py": {
+          "path": "<external-runtime>/site-packages/torch/version.py",
+          "sha256_match": true
+        },
+        "torch/nn/attention/__init__.py": {
+          "path": "<external-runtime>/site-packages/torch/nn/attention/__init__.py",
+          "sha256_match": true
+        }
+      }
+    }
+  },
+  "runs": {
+    "plain-01": {
+      "bf16": {
+        "configured_context": 4096,
+        "original_model_context": 131072,
+        "cache_class": "DynamicCache",
+        "cache_offloading": false,
+        "output_ids": [
+          18010,
+          13,
+          220,
+          785
+        ],
+        "output_text": " desk. The",
+        "step_wall_ms": {
+          "prefill": 1003.342,
+          "decode_1": 122.009,
+          "decode_2": 17.16,
+          "decode_3": 17.508,
+          "boundary": 18.626
+        },
+        "total_steps_wall_ms": 1178.645,
+        "peak_allocated_MiB": 3769.9507,
+        "peak_reserved_MiB": 3880.0,
+        "final_allocated_MiB": 3509.9619,
+        "residency": {
+          "num_params": 339,
+          "num_buffers": 1,
+          "param_dtypes": {
+            "torch.bfloat16": 339
+          },
+          "param_devices": {
+            "cuda:0": 339
+          },
+          "buffer_details": {
+            "model.rotary_emb.inv_freq": {
+              "dtype": "torch.float32",
+              "device": "cuda:0",
+              "shape": [
+                64
+              ],
+              "storage_bytes": 256,
+              "cuda_memory_type": 2,
+              "is_managed": 0,
+              "device_ordinal": 0
+            }
+          },
+          "unique_model_storage_bytes": 3554176256,
+          "bad_cuda": []
+        },
+        "prefill_cache": {
+          "layers": 28,
+          "tokens": 4092,
+          "total_bytes": 117325824,
+          "total_MiB": 111.8906,
+          "components_bytes": {
+            "dense_or_residual": 117325824
+          },
+          "components_counts": {
+            "dense_or_residual": 56
+          },
+          "empty_tensors_count": 0,
+          "sample_empty_tensor": null,
+          "duplicate_ptrs": [],
+          "bad_cuda": [],
+          "unique_formats": []
+        },
+        "boundary_cache": {
+          "layers": 28,
+          "tokens": 4096,
+          "total_bytes": 117440512,
+          "total_MiB": 112.0,
+          "components_bytes": {
+            "dense_or_residual": 117440512
+          },
+          "components_counts": {
+            "dense_or_residual": 56
+          },
+          "empty_tensors_count": 0,
+          "sample_empty_tensor": null,
+          "duplicate_ptrs": [],
+          "bad_cuda": [],
+          "unique_formats": []
+        },
+        "telemetry": {
+          "samples": 22,
+          "mem_peak_MiB": 4016,
+          "temp_range_C": [
+            41,
+            49
+          ],
+          "sm_clock_range_MHz": [
+            0,
+            4957
+          ],
+          "power_range_W": [
+            11.15,
+            165.58
+          ],
+          "anomalies": [
+            {
+              "ts": "2026/12/08 18:26:52.055",
+              "sm_MHz": 180,
+              "power_W": 165.58,
+              "pstate": "P0",
+              "mem_MiB": 0
+            },
+            {
+              "ts": "2026/12/08 18:26:52.765",
+              "sm_MHz": 4957,
+              "power_W": 11.39,
+              "pstate": "P2",
+              "mem_MiB": 12
+            },
+            {
+              "ts": "2026/12/08 18:26:52.967",
+              "sm_MHz": 4957,
+              "power_W": 11.26,
+              "pstate": "P2",
+              "mem_MiB": 102
+            }
+          ]
+        }
+      },
+      "hqq4": {
+        "configured_context": 4096,
+        "original_model_context": 131072,
+        "cache_class": "QuantizedCache",
+        "cache_offloading": false,
+        "output_ids": [
+          18010,
+          13,
+          13,
+          279
+        ],
+        "output_text": " desk.. the",
+        "step_wall_ms": {
+          "prefill": 1475.102,
+          "decode_1": 101.95,
+          "decode_2": 21.942,
+          "decode_3": 31.293,
+          "boundary": 23.946
+        },
+        "total_steps_wall_ms": 1654.233,
+        "peak_allocated_MiB": 3689.1968,
+        "peak_reserved_MiB": 3794.0,
+        "final_allocated_MiB": 3429.2358,
+        "residency": {
+          "num_params": 339,
+          "num_buffers": 1,
+          "param_dtypes": {
+            "torch.bfloat16": 339
+          },
+          "param_devices": {
+            "cuda:0": 339
+          },
+          "buffer_details": {
+            "model.rotary_emb.inv_freq": {
+              "dtype": "torch.float32",
+              "device": "cuda:0",
+              "shape": [
+                64
+              ],
+              "storage_bytes": 256,
+              "cuda_memory_type": 2,
+              "is_managed": 0,
+              "device_ordinal": 0
+            }
+          },
+          "unique_model_storage_bytes": 3554176256,
+          "bad_cuda": []
+        },
+        "prefill_cache": {
+          "layers": 28,
+          "tokens": 4092,
+          "total_bytes": 32997888,
+          "total_MiB": 31.4692,
+          "components_bytes": {
+            "packed": 29331456,
+            "scale": 1833216,
+            "zero": 1833216
+          },
+          "components_counts": {
+            "packed": 56,
+            "scale": 56,
+            "zero": 56
+          },
+          "empty_tensors_count": 56,
+          "sample_empty_tensor": [
+            0,
+            "keys",
+            [
+              0
+            ],
+            "torch.bfloat16"
+          ],
+          "duplicate_ptrs": [],
+          "bad_cuda": [],
+          "unique_formats": [
+            [
+              "keys",
+              "4bit_u8",
+              4,
+              1,
+              64,
+              "torch.bfloat16",
+              [
+                1,
+                2,
+                4092,
+                128
+              ]
+            ],
+            [
+              "values",
+              "4bit_u8",
+              4,
+              1,
+              64,
+              "torch.bfloat16",
+              [
+                1,
+                2,
+                4092,
+                128
+              ]
+            ]
+          ]
+        },
+        "boundary_cache": {
+          "layers": 28,
+          "tokens": 4096,
+          "total_bytes": 33112576,
+          "total_MiB": 31.5786,
+          "components_bytes": {
+            "dense_or_residual": 114688,
+            "packed": 29331456,
+            "scale": 1833216,
+            "zero": 1833216
+          },
+          "components_counts": {
+            "dense_or_residual": 56,
+            "packed": 56,
+            "scale": 56,
+            "zero": 56
+          },
+          "empty_tensors_count": 0,
+          "sample_empty_tensor": null,
+          "duplicate_ptrs": [],
+          "bad_cuda": [],
+          "unique_formats": [
+            [
+              "keys",
+              "4bit_u8",
+              4,
+              1,
+              64,
+              "torch.bfloat16",
+              [
+                1,
+                2,
+                4092,
+                128
+              ]
+            ],
+            [
+              "values",
+              "4bit_u8",
+              4,
+              1,
+              64,
+              "torch.bfloat16",
+              [
+                1,
+                2,
+                4092,
+                128
+              ]
+            ]
+          ]
+        },
+        "telemetry": {
+          "samples": 30,
+          "mem_peak_MiB": 3930,
+          "temp_range_C": [
+            42,
+            51
+          ],
+          "sm_clock_range_MHz": [
+            150,
+            20640
+          ],
+          "power_range_W": [
+            10.87,
+            77.64
+          ],
+          "anomalies": [
+            {
+              "ts": "2026/12/08 18:26:57.677",
+              "sm_MHz": 20640,
+              "power_W": 11.32,
+              "pstate": "P2",
+              "mem_MiB": 0
+            },
+            {
+              "ts": "2026/12/08 18:26:57.879",
+              "sm_MHz": 20640,
+              "power_W": 11.1,
+              "pstate": "P2",
+              "mem_MiB": 0
+            }
+          ]
+        }
+      }
+    },
+    "trace-01": {
+      "bf16": {
+        "configured_context": 4096,
+        "original_model_context": 131072,
+        "cache_class": "DynamicCache",
+        "cache_offloading": false,
+        "output_ids": [
+          18010,
+          13,
+          220,
+          785
+        ],
+        "output_text": " desk. The",
+        "step_wall_ms": {
+          "prefill": 910.227,
+          "decode_1": 150.484,
+          "decode_2": 61.932,
+          "decode_3": 59.426,
+          "boundary": 62.438
+        },
+        "total_steps_wall_ms": 1244.507,
+        "peak_allocated_MiB": 3769.9507,
+        "peak_reserved_MiB": 3880.0,
+        "final_allocated_MiB": 3509.9619,
+        "residency": {
+          "num_params": 339,
+          "num_buffers": 1,
+          "param_dtypes": {
+            "torch.bfloat16": 339
+          },
+          "param_devices": {
+            "cuda:0": 339
+          },
+          "buffer_details": {
+            "model.rotary_emb.inv_freq": {
+              "dtype": "torch.float32",
+              "device": "cuda:0",
+              "shape": [
+                64
+              ],
+              "storage_bytes": 256,
+              "cuda_memory_type": 2,
+              "is_managed": 0,
+              "device_ordinal": 0
+            }
+          },
+          "unique_model_storage_bytes": 3554176256,
+          "bad_cuda": []
+        },
+        "prefill_cache": {
+          "layers": 28,
+          "tokens": 4092,
+          "total_bytes": 117325824,
+          "total_MiB": 111.8906,
+          "components_bytes": {
+            "dense_or_residual": 117325824
+          },
+          "components_counts": {
+            "dense_or_residual": 56
+          },
+          "empty_tensors_count": 0,
+          "sample_empty_tensor": null,
+          "duplicate_ptrs": [],
+          "bad_cuda": [],
+          "unique_formats": []
+        },
+        "boundary_cache": {
+          "layers": 28,
+          "tokens": 4096,
+          "total_bytes": 117440512,
+          "total_MiB": 112.0,
+          "components_bytes": {
+            "dense_or_residual": 117440512
+          },
+          "components_counts": {
+            "dense_or_residual": 56
+          },
+          "empty_tensors_count": 0,
+          "sample_empty_tensor": null,
+          "duplicate_ptrs": [],
+          "bad_cuda": [],
+          "unique_formats": []
+        },
+        "telemetry": {
+          "samples": 28,
+          "mem_peak_MiB": 4016,
+          "temp_range_C": [
+            45,
+            57
+          ],
+          "sm_clock_range_MHz": [
+            180,
+            4642
+          ],
+          "power_range_W": [
+            10.9,
+            87.3
+          ],
+          "anomalies": [
+            {
+              "ts": "2026/12/08 18:27:09.953",
+              "sm_MHz": 4642,
+              "power_W": 11.1,
+              "pstate": "P2",
+              "mem_MiB": 12
+            },
+            {
+              "ts": "2026/12/08 18:27:10.155",
+              "sm_MHz": 4642,
+              "power_W": 11.16,
+              "pstate": "P2",
+              "mem_MiB": 102
+            }
+          ]
+        },
+        "dispatch": {
+          "total_rows": 7868,
+          "unique_ops_count": 27,
+          "region_counts": {
+            "model": 3416,
+            "attention": 4060,
+            "cache": 392
+          },
+          "non_cuda_count": 0,
+          "non_cuda_sample": [],
+          "special_ops": {
+            "attention:aten.scaled_dot_product_attention.default": 140,
+            "model:aten.to.dtype": 600,
+            "model:aten.to.dtype_layout": 5
+          },
+          "sdpa_ops": {
+            "attention:aten.scaled_dot_product_attention.default": 140
+          },
+          "pack_phases": {},
+          "unpack_phases": {},
+          "cat_phases": {
+            "prefill": 56,
+            "decode_1": 56,
+            "decode_2": 56,
+            "decode_3": 56,
+            "boundary": 56
+          },
+          "is_nonzero_contexts": {},
+          "quantize_region_ops": {},
+          "dequantize_region_ops": {},
+          "cache_region_ops": {
+            "aten.cat.default": 280,
+            "aten.lift_fresh.default": 56,
+            "aten.detach_.default": 56
+          }
+        },
+        "cuda_events": {
+          "total_events": 280,
+          "non_positive_events": [],
+          "summary": {
+            "boundary/attention": {
+              "count": 28,
+              "sum_ms": 33.097,
+              "min_ms": 0.8341,
+              "max_ms": 2.2235
+            },
+            "boundary/cache": {
+              "count": 28,
+              "sum_ms": 3.159,
+              "min_ms": 0.0453,
+              "max_ms": 0.3211
+            },
+            "decode_1/attention": {
+              "count": 28,
+              "sum_ms": 44.282,
+              "min_ms": 0.8423,
+              "max_ms": 9.9649
+            },
+            "decode_1/cache": {
+              "count": 28,
+              "sum_ms": 3.171,
+              "min_ms": 0.0273,
+              "max_ms": 0.2452
+            },
+            "decode_2/attention": {
+              "count": 28,
+              "sum_ms": 33.826,
+              "min_ms": 0.8185,
+              "max_ms": 1.9076
+            },
+            "decode_2/cache": {
+              "count": 28,
+              "sum_ms": 3.023,
+              "min_ms": 0.0713,
+              "max_ms": 0.2442
+            },
+            "decode_3/attention": {
+              "count": 28,
+              "sum_ms": 32.506,
+              "min_ms": 0.7947,
+              "max_ms": 2.1039
+            },
+            "decode_3/cache": {
+              "count": 28,
+              "sum_ms": 4.166,
+              "min_ms": 0.0528,
+              "max_ms": 1.0517
+            },
+            "prefill/attention": {
+              "count": 28,
+              "sum_ms": 310.836,
+              "min_ms": 3.8348,
+              "max_ms": 206.7564
+            },
+            "prefill/cache": {
+              "count": 28,
+              "sum_ms": 2.448,
+              "min_ms": 0.0679,
+              "max_ms": 0.3655
+            }
+          }
+        }
+      },
+      "hqq4": {
+        "configured_context": 4096,
+        "original_model_context": 131072,
+        "cache_class": "QuantizedCache",
+        "cache_offloading": false,
+        "output_ids": [
+          18010,
+          13,
+          13,
+          279
+        ],
+        "output_text": " desk.. the",
+        "step_wall_ms": {
+          "prefill": 2022.648,
+          "decode_1": 207.592,
+          "decode_2": 101.276,
+          "decode_3": 110.609,
+          "boundary": 107.02
+        },
+        "total_steps_wall_ms": 2549.145,
+        "peak_allocated_MiB": 3689.1968,
+        "peak_reserved_MiB": 3794.0,
+        "final_allocated_MiB": 3429.2358,
+        "residency": {
+          "num_params": 339,
+          "num_buffers": 1,
+          "param_dtypes": {
+            "torch.bfloat16": 339
+          },
+          "param_devices": {
+            "cuda:0": 339
+          },
+          "buffer_details": {
+            "model.rotary_emb.inv_freq": {
+              "dtype": "torch.float32",
+              "device": "cuda:0",
+              "shape": [
+                64
+              ],
+              "storage_bytes": 256,
+              "cuda_memory_type": 2,
+              "is_managed": 0,
+              "device_ordinal": 0
+            }
+          },
+          "unique_model_storage_bytes": 3554176256,
+          "bad_cuda": []
+        },
+        "prefill_cache": {
+          "layers": 28,
+          "tokens": 4092,
+          "total_bytes": 32997888,
+          "total_MiB": 31.4692,
+          "components_bytes": {
+            "packed": 29331456,
+            "scale": 1833216,
+            "zero": 1833216
+          },
+          "components_counts": {
+            "packed": 56,
+            "scale": 56,
+            "zero": 56
+          },
+          "empty_tensors_count": 56,
+          "sample_empty_tensor": [
+            0,
+            "keys",
+            [
+              0
+            ],
+            "torch.bfloat16"
+          ],
+          "duplicate_ptrs": [],
+          "bad_cuda": [],
+          "unique_formats": [
+            [
+              "keys",
+              "4bit_u8",
+              4,
+              1,
+              64,
+              "torch.bfloat16",
+              [
+                1,
+                2,
+                4092,
+                128
+              ]
+            ],
+            [
+              "values",
+              "4bit_u8",
+              4,
+              1,
+              64,
+              "torch.bfloat16",
+              [
+                1,
+                2,
+                4092,
+                128
+              ]
+            ]
+          ]
+        },
+        "boundary_cache": {
+          "layers": 28,
+          "tokens": 4096,
+          "total_bytes": 33112576,
+          "total_MiB": 31.5786,
+          "components_bytes": {
+            "dense_or_residual": 114688,
+            "packed": 29331456,
+            "scale": 1833216,
+            "zero": 1833216
+          },
+          "components_counts": {
+            "dense_or_residual": 56,
+            "packed": 56,
+            "scale": 56,
+            "zero": 56
+          },
+          "empty_tensors_count": 0,
+          "sample_empty_tensor": null,
+          "duplicate_ptrs": [],
+          "bad_cuda": [],
+          "unique_formats": [
+            [
+              "keys",
+              "4bit_u8",
+              4,
+              1,
+              64,
+              "torch.bfloat16",
+              [
+                1,
+                2,
+                4092,
+                128
+              ]
+            ],
+            [
+              "values",
+              "4bit_u8",
+              4,
+              1,
+              64,
+              "torch.bfloat16",
+              [
+                1,
+                2,
+                4092,
+                128
+              ]
+            ]
+          ]
+        },
+        "telemetry": {
+          "samples": 37,
+          "mem_peak_MiB": 3906,
+          "temp_range_C": [
+            46,
+            53
+          ],
+          "sm_clock_range_MHz": [
+            180,
+            11887
+          ],
+          "power_range_W": [
+            10.98,
+            57.69
+          ],
+          "anomalies": [
+            {
+              "ts": "2026/12/08 18:27:18.654",
+              "sm_MHz": 11887,
+              "power_W": 11.14,
+              "pstate": "P2",
+              "mem_MiB": 16
+            },
+            {
+              "ts": "2026/12/08 18:27:18.856",
+              "sm_MHz": 11887,
+              "power_W": 11.04,
+              "pstate": "P2",
+              "mem_MiB": 102
+            }
+          ]
+        },
+        "dispatch": {
+          "total_rows": 31340,
+          "unique_ops_count": 54,
+          "region_counts": {
+            "model": 3416,
+            "attention": 4060,
+            "cache": 616,
+            "quantize": 20784,
+            "dequantize": 2464
+          },
+          "non_cuda_count": 0,
+          "non_cuda_sample": [],
+          "special_ops": {
+            "attention:aten.scaled_dot_product_attention.default": 140,
+            "dequantize:aten.copy_.default": 448,
+            "model:aten.to.dtype": 600,
+            "model:aten.to.dtype_layout": 5,
+            "quantize:aten.is_nonzero.default": 775,
+            "quantize:aten.to.device": 168,
+            "quantize:aten.to.dtype": 999,
+            "quantize:aten.to.dtype_layout": 392
+          },
+          "sdpa_ops": {
+            "attention:aten.scaled_dot_product_attention.default": 140
+          },
+          "pack_phases": {
+            "prefill": 56
+          },
+          "unpack_phases": {
+            "decode_1": 56,
+            "decode_2": 56,
+            "decode_3": 56,
+            "boundary": 56
+          },
+          "cat_phases": {
+            "decode_1": 112,
+            "decode_2": 112,
+            "decode_3": 112,
+            "boundary": 112
+          },
+          "is_nonzero_contexts": {
+            "('prefill', 'quantize', ('cuda:0', 'torch.bool', ()))": 775
+          },
+          "quantize_region_ops": {
+            "aten.sub.Tensor": 3931,
+            "aten.mul.Tensor": 2549,
+            "aten.abs.default": 1606,
+            "aten.to.dtype": 999,
+            "aten.add.Tensor": 831,
+            "aten.round.default": 831,
+            "aten.clamp_.default": 831,
+            "aten.div.Tensor": 775,
+            "aten.pow.Tensor_Scalar": 775,
+            "aten.sub_.Tensor": 775,
+            "aten.clamp_min_.default": 775,
+            "aten.sign.default": 775,
+            "aten.mul_.Tensor": 775,
+            "aten.mean.dim": 775,
+            "aten.mean.default": 775,
+            "aten.lt.Tensor": 775,
+            "aten.is_nonzero.default": 775,
+            "aten.to.dtype_layout": 392,
+            "aten.to.device": 168,
+            "aten.reciprocal.default": 112,
+            "aten.slice.Tensor": 112,
+            "aten.reshape.default": 56,
+            "aten.min.dim": 56,
+            "aten.max.dim": 56,
+            "aten.le.Scalar": 56,
+            "aten.full_like.default": 56,
+            "aten.where.self": 56,
+            "aten.clamp.default": 56,
+            "aten.neg.default": 56,
+            "aten.lift_fresh.default": 56,
+            "aten.detach_.default": 56,
+            "aten.__lshift__.Scalar": 56,
+            "aten.__or__.Tensor": 56
+          },
+          "dequantize_region_ops": {
+            "aten.__and__.Scalar": 448,
+            "aten.slice.Tensor": 448,
+            "aten.copy_.default": 448,
+            "aten.empty.memory_format": 224,
+            "aten.__rshift__.Scalar": 224,
+            "aten.sub.Tensor": 224,
+            "aten.mul.Tensor": 224,
+            "aten.reshape.default": 224
+          },
+          "cache_region_ops": {
+            "aten.cat.default": 448,
+            "aten.lift_fresh.default": 56,
+            "aten.detach_.default": 56,
+            "aten.contiguous.default": 56
+          }
+        },
+        "cuda_events": {
+          "total_events": 560,
+          "non_positive_events": [],
+          "summary": {
+            "boundary/attention": {
+              "count": 28,
+              "sum_ms": 70.601,
+              "min_ms": 1.562,
+              "max_ms": 4.2286
+            },
+            "boundary/cache": {
+              "count": 28,
+              "sum_ms": 33.877,
+              "min_ms": 0.6455,
+              "max_ms": 2.223
+            },
+            "boundary/dequantize": {
+              "count": 56,
+              "sum_ms": 26.749,
+              "min_ms": 0.2446,
+              "max_ms": 1.3972
+            },
+            "decode_1/attention": {
+              "count": 28,
+              "sum_ms": 81.444,
+              "min_ms": 1.4931,
+              "max_ms": 15.3444
+            },
+            "decode_1/cache": {
+              "count": 28,
+              "sum_ms": 33.901,
+              "min_ms": 0.5633,
+              "max_ms": 2.2797
+            },
+            "decode_1/dequantize": {
+              "count": 56,
+              "sum_ms": 27.006,
+              "min_ms": 0.0721,
+              "max_ms": 1.4246
+            },
+            "decode_2/attention": {
+              "count": 28,
+              "sum_ms": 64.33,
+              "min_ms": 0.8961,
+              "max_ms": 4.1135
+            },
+            "decode_2/cache": {
+              "count": 28,
+              "sum_ms": 29.386,
+              "min_ms": 0.5429,
+              "max_ms": 2.1859
+            },
+            "decode_2/dequantize": {
+              "count": 56,
+              "sum_ms": 22.587,
+              "min_ms": 0.1488,
+              "max_ms": 1.5079
+            },
+            "decode_3/attention": {
+              "count": 28,
+              "sum_ms": 71.101,
+              "min_ms": 1.5008,
+              "max_ms": 5.6713
+            },
+            "decode_3/cache": {
+              "count": 28,
+              "sum_ms": 34.19,
+              "min_ms": 0.4907,
+              "max_ms": 2.7537
+            },
+            "decode_3/dequantize": {
+              "count": 56,
+              "sum_ms": 26.774,
+              "min_ms": 0.0563,
+              "max_ms": 1.1308
+            },
+            "prefill/attention": {
+              "count": 28,
+              "sum_ms": 1427.286,
+              "min_ms": 27.6458,
+              "max_ms": 390.6968
+            },
+            "prefill/cache": {
+              "count": 28,
+              "sum_ms": 1118.307,
+              "min_ms": 23.7795,
+              "max_ms": 186.2901
+            },
+            "prefill/quantize": {
+              "count": 56,
+              "sum_ms": 1113.292,
+              "min_ms": 7.9932,
+              "max_ms": 177.3087
+            }
+          }
+        }
+      }
+    }
+  },
+  "kv_reduction_ratio": 0.718048,
+  "kv_reduction_pct": 71.8048
+}

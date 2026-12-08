@@ -1,0 +1,15 @@
+{
+  "g1/config.json": "fd67af3d996ab3865c87470ae772453ba4a186fe3c51217021ab51eae5a0145d",
+  "g2/common.py": "c9c6db104969dc893ce91b97fe4f9926e49daf4f6db44280afb6f7e73c5be0c3",
+  "g2/design.py": "70d2f0fdfe6117f0457d2ae547159d92318d90e9b72237f65e6d72f0d6669073",
+  "g2/engine.py": "7c6d05fe4baa1a74bbcd81f50c0c5a04d302494d5bf452142c13a3ccd89c34a9",
+  "g2/freeze.py": "e15ce7bc2678b490cc5ed3591c81c59411d68189d8f07ca82eeca213ee01cc98",
+  "g2/run.py": "4d385be891dbb76f0f03fd2ca046a2515ddef9d0038db5c6e6b908b9d6f1f529",
+  "g2/design.json": "4e5a275dc1132570273736cfca15138e0198cadbed36ac416eea94899866d53e",
+  "g2/analysis-plan.md": "b88feb0eb69ae061d2d30d40ae3f594c95c37994d1d1046076f005f1bc330e76",
+  "runs/G2-20261208/ruler-source.json": "e3a3cef24a55d42e836ca84c1c05efa6b2e34cf4ed964f247ce8afc121dd9d7e",
+  "runs/G2-20261208/frozen.json": "81d26abab1c2b297fc83f96c32322b2ee4da033509c39fda1c9a0f268d1811d4",
+  "runs/G2-20261208/formal-design/gold.jsonl": "3c17c02bd3fd1a5c5560bddd62c8124648ecebe80ad3d8ce302e3d27b810f2e2",
+  "runs/G2-20261208/formal-design/public.jsonl": "6827ce0544620547b82b8e43431c48246c415c61ec6e27556aee806e7d5d92b1",
+  "runs/G2-20261208/formal-design/schedule.json": "86eb85c027942ed3829e0a06802276d7ded57eab44ae81fae5940f12c63edf6e"
+}

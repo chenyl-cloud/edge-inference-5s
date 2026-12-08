@@ -1,0 +1,113 @@
+{
+  "argv": [
+    "g2/run.py",
+    "formal",
+    "runs/G2-20261208/formal-01"
+  ],
+  "phase": "formal",
+  "config": {
+    "task": "RULER niah_multikey_2",
+    "checkpoint": "g1/config.json",
+    "common_cap": 4096,
+    "deadline_ns": 5000000000,
+    "max_new_tokens": 24,
+    "chunk_lines": 4,
+    "overlap_lines": 1,
+    "top_k": 1,
+    "retrieval_input_cap": 512,
+    "bm25_k1": 1.2,
+    "bm25_b": 0.75,
+    "temperature_C": [
+      25,
+      75
+    ],
+    "main_lengths": [
+      1024,
+      2048,
+      4096
+    ],
+    "policy_overflow_length": 4608,
+    "dev_capacity_lengths": [
+      8192,
+      16384,
+      32768
+    ],
+    "candidate_k": [
+      1,
+      2
+    ],
+    "n_per_formal_cell": 4,
+    "order_seed": 2691208,
+    "design": "Two independent formal panels, disjoint seeds and within-band evidence depths; Williams orders within each cell. Main: 3 lengths x 3 positions x 4 documents x 2 panels, 4 configurations each. Independently reported overflow stress arm at 4608. Upper capacity probes use common temporary diagnostic cap 32768; if HQQ full finishes on time at a BF16 full OOM point, confirm that size in a fresh extension panel.",
+    "restart_rule": "Save first result; abort a contaminated block before another request, restart entire block in a new process and retain original and retest separately. One first assignment per primary denominator; do not replace timeout or OOM by diagnostic completion.",
+    "depths": {
+      "dev": [
+        [
+          0.08,
+          0.15
+        ],
+        [
+          0.46,
+          0.53
+        ],
+        [
+          0.87,
+          0.95
+        ]
+      ],
+      "formal_a": [
+        [
+          0.17,
+          0.24
+        ],
+        [
+          0.38,
+          0.45
+        ],
+        [
+          0.71,
+          0.78
+        ]
+      ],
+      "formal_b": [
+        [
+          0.25,
+          0.32
+        ],
+        [
+          0.55,
+          0.62
+        ],
+        [
+          0.79,
+          0.86
+        ]
+      ]
+    },
+    "low_only_candidates": [],
+    "predeclared_representative": "formal_a-4096-middle-0",
+    "frozen_at_utc": "2026-12-08T11:18:55.438047+00:00",
+    "threshold_definition": "4096 common deployment limit for main and policy-stress arms; measured extension only where actual BF16 OOM and HQQ full prompt completes by 5 seconds",
+    "dev_summary_sha256": "38e48db2f41c857f3e193719fe348768bef0ecb373bd62bf1d7d8623ef1d9a32"
+  },
+  "versions": {
+    "torch": "2.8.0+cu128",
+    "transformers": "4.57.6",
+    "hqq": "0.2.8.post1",
+    "wonderwords": "2.2.0"
+  },
+  "gpu": "NVIDIA GeForce RTX 5060 Laptop GPU",
+  "model": "deepseek-ai/DeepSeek-R1-Distill-Qwen-1.5B",
+  "revision": "ad9f0ae0864d7fbcd1cd905e3c6c5b069cc8b562",
+  "model_assets_verified": true,
+  "code_sha256": {
+    "g2/freeze.py": "cd9b39674b517e4e6a977e08ea6e2c95f091834d562172301330cc78efb94608",
+    "g2/engine.py": "46ebb7b57a7fe49196d894c0cd33ab983446693b774000e06c43cc5e5332ed0b",
+    "g2/design.py": "5ab875d53e1ba4d26da09fadf7441b714573a4bbc3e0a66ea12444fbf4042a77",
+    "g2/common.py": "e45293dcce63046c564385fa08bbad63f3362753858d725dc3fb7ee20f0edb0e",
+    "g2/run.py": "790c22272e6c055bf4f714f076f31a4983e617c723555c05f46953bf7c72ab9b"
+  },
+  "power_scheme_start": "电源方案 GUID: 381b4222-f694-41f0-9685-ff5bb260df2e  (平衡)",
+  "wall_utc": "2026-12-08T11:20:16.985092+00:00",
+  "time_clock": "namespace(implementation='clock_gettime(CLOCK_MONOTONIC)', monotonic=True, adjustable=False, resolution=1e-09)"
+}

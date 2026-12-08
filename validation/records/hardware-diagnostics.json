@@ -1,0 +1,80 @@
+{
+  "driver_pointer_discrimination": {
+    "cuda_device_tensor": {
+      "device": "cuda:0",
+      "is_pinned": false,
+      "ptr": "0x705e00000",
+      "cuda_memory_type": 2,
+      "is_managed": 0,
+      "device_ordinal": 0
+    },
+    "cpu_pinned_tensor": {
+      "device": "cpu",
+      "is_pinned": true,
+      "ptr": "0x204e00000",
+      "cuda_memory_type": 1,
+      "is_managed": 0,
+      "device_ordinal": 0
+    },
+    "cpu_pageable_tensor": {
+      "device": "cpu",
+      "is_pinned": false,
+      "ptr": "0x634a6efb6c80",
+      "cuda_memory_type": {
+        "cuda_error": 1
+      },
+      "is_managed": {
+        "cuda_error": 1
+      },
+      "device_ordinal": {
+        "cuda_error": 1
+      }
+    }
+  },
+  "cupti_and_flash_sdpa": {
+    "cupti_cuda_events_count": 0,
+    "flash_bf16_gqa_ok": true,
+    "flash_rejects_fp32": true,
+    "fp32_err": "No available kernel. Aborting execution."
+  },
+  "g2_readiness_edge_cases": {
+    "baseline_allocated_bytes": 3562696192,
+    "model_allows_4097_despite_config_cap_4096": true,
+    "after_bf16_del_allocated_bytes": 3562696192,
+    "bf16_exact_release": true,
+    "hqq4_odd_prompt_1001": {
+      "ok": true,
+      "final_kv_tokens": 1002,
+      "after_del_allocated_bytes": 3562696192,
+      "exact_release": true
+    },
+    "hqq4_requant_crossing_residual_odd": {
+      "ok": true,
+      "final_kv_tokens": 1006,
+      "layer0_residual_shape": [
+        1,
+        2,
+        1,
+        128
+      ],
+      "layer0_packed_meta_shape": [
+        1,
+        2,
+        1005,
+        128
+      ],
+      "after_del_allocated_bytes": 3562696192,
+      "exact_release": true
+    },
+    "hqq4_short_prompt_64": {
+      "ok": true,
+      "layer0_packed_meta_shape": [
+        1,
+        2,
+        64,
+        128
+      ],
+      "exact_release": true
+    }
+  }
+}

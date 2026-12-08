@@ -1,0 +1,6 @@
+* text=auto eol=lf
+*.png binary
+*.gz binary
+# Archived evidence keeps its recorded byte representation, including CSV line endings.
+/runs/** -text
+/validation/records/** -text

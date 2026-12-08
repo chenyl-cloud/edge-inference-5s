@@ -1,0 +1,5 @@
+qid,mode,status,total_observed_ms,admission_cache_ms,dynamic_index_retrieval_ms,assembly_tokenization_ms,transfer_ms,prefill_to_first_token_ms,remaining_decode_parse_delivery_ms
+formal_a-4096-middle-0,full_bf16,complete,573.937236,0.147261,0.001114,4.03523,0.529166,413.294379,155.930086
+formal_a-4096-middle-0,full_hqq4,complete,1079.442076,0.368743,0.000986,4.030646,0.520552,818.635558,255.885591
+formal_a-4096-middle-0,bm25_hqq4,complete,625.894566,0.516178,0.659781,0.406784,0.376875,376.901485,247.033463
+formal_a-4096-middle-0,bm25_bf16,complete,221.326839,0.124456,0.841135,0.38018,0.389357,30.633313,188.958398

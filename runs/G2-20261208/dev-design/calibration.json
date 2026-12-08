@@ -1,0 +1,14 @@
+[
+  {
+    "top_k": 1,
+    "retained": 9,
+    "input_token_sum": 1113,
+    "max_input": 130
+  },
+  {
+    "top_k": 2,
+    "retained": 9,
+    "input_token_sum": 1779,
+    "max_input": 212
+  }
+]

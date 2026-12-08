@@ -1,0 +1,6 @@
+['.venv/bin/python', '-B', '-m', 'pip', 'install', '--index-url', 'https://pypi.org/simple', 'wonderwords==2.2.0']
+Collecting wonderwords==2.2.0
+  Downloading wonderwords-2.2.0-py3-none-any.whl (44 kB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 45.0/45.0 KB 159.9 kB/s eta 0:00:00
+Installing collected packages: wonderwords
+Successfully installed wonderwords-2.2.0

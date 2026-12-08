@@ -1,0 +1,80 @@
+{
+  "timestamp": "2026-12-08T18:19:51.821058+08:00",
+  "plan_sha256": "bb6dfdfa836e35d5bbb7d0745cee50c0225655cde8e62f5dc70017ec1ba1d4dd",
+  "commands": [
+    {
+      "argv": [
+        "/bin/pwd",
+        "-P"
+      ],
+      "exit": 0,
+      "output": ".\n"
+    },
+    {
+      "argv": [
+        "uname",
+        "-srmo"
+      ],
+      "exit": 0,
+      "output": "Linux 6.18.33.2-microsoft-standard-WSL2 x86_64 GNU/Linux\n"
+    },
+    {
+      "argv": [
+        "cat",
+        "/etc/os-release"
+      ],
+      "exit": 0,
+      "output": "PRETTY_NAME=\"Ubuntu 22.04.5 LTS\"\nNAME=\"Ubuntu\"\nVERSION_ID=\"22.04\"\nVERSION=\"22.04.5 LTS (Jammy Jellyfish)\"\nVERSION_CODENAME=jammy\nID=ubuntu\nID_LIKE=debian\nHOME_URL=\"https://www.ubuntu.com/\"\nSUPPORT_URL=\"https://help.ubuntu.com/\"\nBUG_REPORT_URL=\"https://bugs.launchpad.net/ubuntu/\"\nPRIVACY_POLICY_URL=\"https://www.ubuntu.com/legal/terms-and-policies/privacy-policy\"\nUBUNTU_CODENAME=jammy\n"
+    },
+    {
+      "argv": [
+        "git",
+        "rev-parse",
+        "HEAD"
+      ],
+      "exit": 0,
+      "output": "90f77569717c1df8a709bb4303995f679d3f74a2\n"
+    },
+    {
+      "argv": [
+        "df",
+        "-h",
+        "."
+      ],
+      "exit": 0,
+      "output": "Filesystem      Size  Used Avail Use% Mounted on\n/dev/sdd       1007G   65G  892G   7% /\n"
+    },
+    {
+      "argv": [
+        "free",
+        "-h"
+      ],
+      "exit": 0,
+      "output": "               total        used        free      shared  buff/cache   available\nMem:            15Gi       412Mi        13Gi       3.0Mi       1.7Gi        14Gi\nSwap:          8.0Gi          0B       8.0Gi\n"
+    },
+    {
+      "argv": [
+        "/usr/lib/wsl/lib/nvidia-smi",
+        "--query-gpu=name,compute_cap,driver_version,memory.total,memory.used,temperature.gpu,clocks.current.sm,clocks.current.memory,pstate,power.draw,power.limit",
+        "--format=csv"
+      ],
+      "exit": 0,
+      "output": "name, compute_cap, driver_version, memory.total [MiB], memory.used [MiB], temperature.gpu, clocks.current.sm [MHz], clocks.current.memory [MHz], pstate, power.draw [W], power.limit [W]\nNVIDIA GeForce RTX 5060 Laptop GPU, 12.0, 616.56, 8151 MiB, 0 MiB, 39, 0 MHz, 11001 MHz, P2, 11.07 W, [N/A]\n"
+    },
+    {
+      "argv": [
+        "/usr/lib/wsl/lib/nvidia-smi"
+      ],
+      "exit": 0,
+      "output": "Tue Dec  8 18:19:54 2026       \n+-----------------------------------------------------------------------------------------+\n| NVIDIA-SMI 615.65.06              KMD Version: 616.56        CUDA UMD Version: 13.4     |\n+-----------------------------------------+------------------------+----------------------+\n| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |\n| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |\n|                                         |                        |               MIG M. |\n|=========================================+========================+======================|\n|   0  NVIDIA GeForce RTX 5060 ...    On  |   00000000:02:00.0 Off |                  N/A |\n| N/A   39C    P2             11W /   95W |       0MiB /   8151MiB |      0%      Default |\n|                                         |                        |                  N/A |\n+-----------------------------------------+------------------------+----------------------+\n\n+-----------------------------------------------------------------------------------------+\n| Processes:                                                                              |\n|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |\n|        ID   ID                                                               Usage      |\n|=========================================================================================|\n|  No running processes found                                                             |\n+-----------------------------------------------------------------------------------------+\n"
+    },
+    {
+      "argv": [
+        "python3",
+        "--version"
+      ],
+      "exit": 0,
+      "output": "Python 3.10.12\n"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "unix_ns": 1796728797145327966,
+  "monotonic_ns": 20956636144132,
+  "wsl_timezone": [
+    "CST",
+    "CST"
+  ],
+  "frozen_commit": "7c539388d33cdf3da630b2a1b872e4322a68721a"
+}

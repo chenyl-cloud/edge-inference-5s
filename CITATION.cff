@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "Please cite the version of the software and research artifact used in your analysis."
+type: software
+title: "Edge Inference under a Five-Second Deadline"
+authors:
+  - name: "Edge Inference under a Five-Second Deadline project contributors"
+version: "1.0.1"
+date-released: "2026-12-08"
+repository-code: "https://github.com/chenyl-cloud/edge-inference-5s"
+url: "https://github.com/chenyl-cloud/edge-inference-5s/releases/tag/v1.0.1"
+license: MIT
+abstract: "Paired evaluation of dynamic BM25 retrieval and key-value cache precision for on-time answer accuracy on a laptop GPU."
+keywords:
+  - edge inference
+  - retrieval
+  - key-value cache
+  - quantization
+  - reproducibility
+contact:
+  - name: "chenyl-cloud"
+    website: "https://github.com/chenyl-cloud"

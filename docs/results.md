@@ -1,0 +1,15 @@
+# Results and interpretation
+
+## GPU evidence and end-to-end accuracy
+
+At the 4,096-token hardware probe, HQQ INT4 reduced persistent KV storage from 112.00 to 31.58 MiB. Both paths used GPU BF16 Flash SDPA. On the paired benchmark, BM25 with BF16 achieved 62/72 on-time correct responses compared with 17/72 for full-context BF16. The advantage was directionally consistent across the two disjoint formal panels. All primary outputs arrived by the deadline. The formal HQQ result therefore reflects answer correctness and format under the tested configuration. [Cache-path report](../runs/G1-20261208/REPORT.md) · [Complete benchmark report](../runs/G2-20261208/REPORT.md)
+
+## Independent checks and numerical diagnostics
+
+An independently implemented audit reconstructed prompt packing, evidence retention, order balance, timing, cache isolation, and each outcome for all 384 assignments. The GPU replay separately reproduced status, actual input length, token IDs, parsing, and exact baseline recovery for all 12 selected requests spanning a primary representative document, an early block, and an admission stress block. Both hardware cache configurations were also replayed with and without tracing. [Benchmark audit](../validation/records/benchmark-audit.json) · [Benchmark replay and numerical records](../validation/records/benchmark-replay-diagnostics.json) · [Hardware replay comparison](../validation/records/hardware-replay-comparison.json)
+
+Across the 168 formal HQQ INT4 responses that reached GPU inference, none contained the seven-digit gold answer as a raw text substring. On a separate 56-token probe, BF16 and HQQ 8-bit returned the expected digits. HQQ 4-bit with the measured axes and group size produced repeated digits. The mean relative reconstruction errors in that probe were 11.93% for keys and 9.38% for values across the 28 layers, with a maximum absolute key value of 408. Other tested 4-bit axis settings also changed the generated answer. These observations support a quantization-error explanation for this implementation and model. The 8-bit observation covers one probe. [Per-layer diagnostics and output tokens](../validation/records/benchmark-replay-diagnostics.json)
+
+## Limits of inference
+
+The corpus uses structured key-value sentences with a unique query key. Dynamic top-1 BM25 preserved the designated evidence in every formal document, so its observed gains characterize a regime of complete evidence retention. Natural-language retrieval with imperfect recall may have different trade-offs. The capacity probes reached the time limit before reaching a measured physical memory limit. GPU measurements use one laptop, one checkpoint, and a fixed HQQ backend. Local client timing excludes external networking. Device-level samples have limited temporal resolution and CUPTI could not provide kernel symbols in the measured WSL environment. [Methods](methods.md) · [Full timing and result tables](../runs/G2-20261208/scored/) · [GPU trace limitations](../runs/G1-20261208/REPORT.md)
